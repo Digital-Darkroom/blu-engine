@@ -1,0 +1,13 @@
+{
+    "name": "blu-engine",
+    "version": "1.0.0",
+    "dependencies": [
+        "vulkan-sdk-components",
+        "glm",
+        "jemalloc",
+        "vulkan-memory-allocator",
+        "glfw3",
+        "tbb",
+        "spdlog"
+    ]
+}

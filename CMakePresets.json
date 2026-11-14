@@ -1,0 +1,270 @@
+{
+    "version": 6,
+    "cmakeMinimumRequired": {
+        "major": 4,
+        "minor": 3,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "base",
+            "hidden": true,
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "generator": "Ninja"
+        },
+        {
+            "name": "tc-linux-x86_64-vulkan",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/linux-x86_64-vulkan.cmake"
+        },
+        {
+            "name": "tc-linux-arm64-vulkan",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/linux-arm64-vulkan.cmake"
+        },
+        {
+            "name": "tc-windows-x86_64-vulkan",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/windows-x86_64-vulkan.cmake"
+        },
+        {
+            "name": "tc-windows-arm64-vulkan",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/windows-arm64-vulkan.cmake"
+        },
+        {
+            "name": "tc-windows-x86_64-dx12",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/windows-x86_64-dx12.cmake"
+        },
+        {
+            "name": "tc-windows-arm64-dx12",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/windows-arm64-dx12.cmake"
+        },
+        {
+            "name": "tc-macos-x86_64-metal",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/macos-x86_64-metal.cmake"
+        },
+        {
+            "name": "tc-macos-arm64-metal",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/macos-arm64-metal.cmake"
+        },
+        {
+            "name": "debug",
+            "hidden": true,
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "ENGINE_SHARED_MODULES": "ON"
+            }
+        },
+        {
+            "name": "release",
+            "hidden": true,
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "ENGINE_SHARED_MODULES": "OFF",
+                "ENGINE_BUILD_EDITOR": "OFF"
+            }
+        },
+        {
+            "name": "linux-x86_64-vulkan-debug",
+            "inherits": [
+                "base",
+                "tc-linux-x86_64-vulkan",
+                "debug"
+            ]
+        },
+        {
+            "name": "linux-x86_64-vulkan-release",
+            "inherits": [
+                "base",
+                "tc-linux-x86_64-vulkan",
+                "release"
+            ]
+        },
+        {
+            "name": "linux-arm64-vulkan-debug",
+            "inherits": [
+                "base",
+                "tc-linux-arm64-vulkan",
+                "debug"
+            ]
+        },
+        {
+            "name": "linux-arm64-vulkan-release",
+            "inherits": [
+                "base",
+                "tc-linux-arm64-vulkan",
+                "release"
+            ]
+        },
+        {
+            "name": "windows-x86_64-vulkan-debug",
+            "inherits": [
+                "base",
+                "tc-windows-x86_64-vulkan",
+                "debug"
+            ]
+        },
+        {
+            "name": "windows-x86_64-vulkan-release",
+            "inherits": [
+                "base",
+                "tc-windows-x86_64-vulkan",
+                "release"
+            ]
+        },
+        {
+            "name": "windows-arm64-vulkan-debug",
+            "inherits": [
+                "base",
+                "tc-windows-arm64-vulkan",
+                "debug"
+            ]
+        },
+        {
+            "name": "windows-arm64-vulkan-release",
+            "inherits": [
+                "base",
+                "tc-windows-arm64-vulkan",
+                "release"
+            ]
+        },
+        {
+            "name": "windows-x86_64-dx12-debug",
+            "inherits": [
+                "base",
+                "tc-windows-x86_64-dx12",
+                "debug"
+            ]
+        },
+        {
+            "name": "windows-x86_64-dx12-release",
+            "inherits": [
+                "base",
+                "tc-windows-x86_64-dx12",
+                "release"
+            ]
+        },
+        {
+            "name": "windows-arm64-dx12-debug",
+            "inherits": [
+                "base",
+                "tc-windows-arm64-dx12",
+                "debug"
+            ]
+        },
+        {
+            "name": "windows-arm64-dx12-release",
+            "inherits": [
+                "base",
+                "tc-windows-arm64-dx12",
+                "release"
+            ]
+        },
+        {
+            "name": "macos-x86_64-metal-debug",
+            "inherits": [
+                "base",
+                "tc-macos-x86_64-metal",
+                "debug"
+            ]
+        },
+        {
+            "name": "macos-x86_64-metal-release",
+            "inherits": [
+                "base",
+                "tc-macos-x86_64-metal",
+                "release"
+            ]
+        },
+        {
+            "name": "macos-arm64-metal-debug",
+            "inherits": [
+                "base",
+                "tc-macos-arm64-metal",
+                "debug"
+            ]
+        },
+        {
+            "name": "macos-arm64-metal-release",
+            "inherits": [
+                "base",
+                "tc-macos-arm64-metal",
+                "release"
+            ]
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "linux-x86_64-vulkan-debug",
+            "configurePreset": "linux-x86_64-vulkan-debug"
+        },
+        {
+            "name": "linux-x86_64-vulkan-release",
+            "configurePreset": "linux-x86_64-vulkan-release"
+        },
+        {
+            "name": "linux-arm64-vulkan-debug",
+            "configurePreset": "linux-arm64-vulkan-debug"
+        },
+        {
+            "name": "linux-arm64-vulkan-release",
+            "configurePreset": "linux-arm64-vulkan-release"
+        },
+        {
+            "name": "windows-x86_64-vulkan-debug",
+            "configurePreset": "windows-x86_64-vulkan-debug"
+        },
+        {
+            "name": "windows-x86_64-vulkan-release",
+            "configurePreset": "windows-x86_64-vulkan-release"
+        },
+        {
+            "name": "windows-arm64-vulkan-debug",
+            "configurePreset": "windows-arm64-vulkan-debug"
+        },
+        {
+            "name": "windows-arm64-vulkan-release",
+            "configurePreset": "windows-arm64-vulkan-release"
+        },
+        {
+            "name": "windows-x86_64-dx12-debug",
+            "configurePreset": "windows-x86_64-dx12-debug"
+        },
+        {
+            "name": "windows-x86_64-dx12-release",
+            "configurePreset": "windows-x86_64-dx12-release"
+        },
+        {
+            "name": "windows-arm64-dx12-debug",
+            "configurePreset": "windows-arm64-dx12-debug"
+        },
+        {
+            "name": "windows-arm64-dx12-release",
+            "configurePreset": "windows-arm64-dx12-release"
+        },
+        {
+            "name": "macos-x86_64-metal-debug",
+            "configurePreset": "macos-x86_64-metal-debug"
+        },
+        {
+            "name": "macos-x86_64-metal-release",
+            "configurePreset": "macos-x86_64-metal-release"
+        },
+        {
+            "name": "macos-arm64-metal-debug",
+            "configurePreset": "macos-arm64-metal-debug"
+        },
+        {
+            "name": "macos-arm64-metal-release",
+            "configurePreset": "macos-arm64-metal-release"
+        }
+    ],
+    "testPresets": [
+        
+    ]
+}
