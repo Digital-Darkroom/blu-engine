@@ -6,4 +6,4 @@ set(CMAKE_CXX_COMPILER clang++)
 
 set(ENGINE_RHI "metal")
 
-include(${CMAKE_SOURCE_DIR}/vcpkg/scripts/buildsystems/vcpkg.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake)

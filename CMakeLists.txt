@@ -13,11 +13,6 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 list(APPEND CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/cmake)
 
-file(CREATE_LINK
-    ${CMAKE_BINARY_DIR}/compile_commands.json
-    ${CMAKE_SOURCE_DIR}/compile_commands.json
-    SYMBOLIC)
-
 set(ENGINE_RHI "vulkan" CACHE STRING "graphics backend")
 set_property(CACHE ENGINE_RHI PROPERTY STRINGS dx12 vulkan metal)
 option(ENGINE_SHARED_MODULES "Build modules as shared libraries" OFF)
@@ -27,10 +22,10 @@ include(EngineModule)
 include(Dependencies)
 
 add_subdirectory(engine/core)
-add_subdirectory(engine/rhi)
-add_subdirectory(engine/render)
-add_subdirectory(engine/scene)
-add_subdirectory(engine/assets)
+# add_subdirectory(engine/rhi)
+# add_subdirectory(engine/render)
+# add_subdirectory(engine/scene)
+# add_subdirectory(engine/assets)
 add_subdirectory(engine/runtime)
-add_subdirectory(editor)
+# add_subdirectory(editor)
 add_subdirectory(applications/mx-simulator)

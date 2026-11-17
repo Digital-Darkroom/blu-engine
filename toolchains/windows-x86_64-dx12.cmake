@@ -6,4 +6,4 @@ set(CMAKE_CXX_COMPILER cl)
 
 set(ENGINE_RHI "dx12")
 
-include(${CMAKE_SOURCE_DIR}/vcpkg/scripts/buildsystems/vcpkg.cmake)
+include(${CMAKE_CURRENT_LIST_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake)

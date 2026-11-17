@@ -1,4 +1,3 @@
 engine_add_module(core
-    SOURCES src/Logger.cpp)
-
-target_compile_definitions(engine::core PRIVATE SPDLOG_HEADER_ONLY)
+    SOURCES src/Logger.cpp src/StepTimer.cpp
+    PRIVATE_DEPS spdlog::spdlog)
