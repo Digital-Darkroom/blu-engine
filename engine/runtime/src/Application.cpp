@@ -1,5 +1,6 @@
 #include <Application.hpp>
 #include <Logger.hpp>
+#include <Platform.hpp>
 #include <StepTimer.hpp>
 
 namespace Engine {
@@ -7,6 +8,14 @@ namespace Engine {
 
     int Application::run() {
         Logger::init({});
+
+        Platform platform;
+
+        if (!platform.init()) {
+            Logger::error("Failed to initialize platform");
+            Logger::shutdown();
+            return 1;
+        }
 
         if (!init()) {
             Logger::error("Failed to initialize");
@@ -18,6 +27,8 @@ namespace Engine {
         StepTimer timer(config.tickRate);
 
         while (running) {
+            // TODO add poll events
+
             timer.advance();
 
             while (timer.shouldTick()) {
@@ -29,6 +40,7 @@ namespace Engine {
         }
 
         shutdown();
+        platform.cleanUp();
         Logger::shutdown();
 
         return 0;

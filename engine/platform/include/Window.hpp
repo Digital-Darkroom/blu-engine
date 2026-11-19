@@ -1,0 +1,31 @@
+#pragma once
+
+#include <cstdint>
+#include <string>
+
+struct SDL_Window;
+
+namespace Engine {
+    class Window {
+    public:
+        struct Config {
+            std::string title = "";
+            uint32_t width = 800;
+            uint32_t height = 600;
+            bool resizable = true;
+            bool highDpi = true;
+        };
+
+    private:
+        Config config;
+        SDL_Window* window = nullptr;
+        uint32_t windowId = 0;
+
+    public:
+        explicit Window(const Config& config) : config(config) {}
+
+        bool init();
+
+        void cleanUp();
+    };
+} // namespace Engine

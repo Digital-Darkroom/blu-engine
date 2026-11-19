@@ -21,11 +21,17 @@ option(ENGINE_BUILD_EDITOR "Build the editor" ON)
 include(EngineModule)
 include(Dependencies)
 
+add_compile_definitions(
+    ENGINE_VERSION="${VERSION}"
+    ENGINE_RHI_BACKEND="${ENGINE_RHI}"
+)
+
 add_subdirectory(engine/core)
 # add_subdirectory(engine/rhi)
 # add_subdirectory(engine/render)
 # add_subdirectory(engine/scene)
 # add_subdirectory(engine/assets)
+add_subdirectory(engine/platform)
 add_subdirectory(engine/runtime)
 # add_subdirectory(editor)
 add_subdirectory(applications/mx-simulator)

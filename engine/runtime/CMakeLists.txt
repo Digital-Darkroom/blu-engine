@@ -1,3 +1,3 @@
 engine_add_module(runtime
     SOURCES src/Application.cpp
-    PUBLIC_DEPS engine::core)
+    PRIVATE_DEPS engine::core engine::platform)

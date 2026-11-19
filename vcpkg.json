@@ -6,7 +6,7 @@
         "glm",
         "jemalloc",
         "vulkan-memory-allocator",
-        "glfw3",
+        "sdl3",
         "tbb",
         "spdlog"
     ]

@@ -4,6 +4,8 @@
 bool MXSimApplication::init() {
     Engine::Logger::info("Hello, World!");
 
+    window.init();
+
     return true;
 }
 
@@ -13,4 +15,4 @@ void MXSimApplication::update() {}
 
 void MXSimApplication::render() {}
 
-void MXSimApplication::shutdown() {}
+void MXSimApplication::shutdown() { window.cleanUp(); }
