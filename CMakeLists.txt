@@ -22,13 +22,16 @@ include(EngineModule)
 include(Dependencies)
 
 add_compile_definitions(
-    ENGINE_VERSION="${VERSION}"
+    ENGINE_VERSION="${PROJECT_VERSION}"
+    ENGINE_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
+    ENGINE_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+    ENGINE_VERSION_PATCH=${PROJECT_VERSION_PATCH}
     ENGINE_RHI_BACKEND="${ENGINE_RHI}"
 )
 
 add_subdirectory(engine/core)
-# add_subdirectory(engine/rhi)
-# add_subdirectory(engine/render)
+add_subdirectory(engine/rhi)
+add_subdirectory(engine/render)
 # add_subdirectory(engine/scene)
 # add_subdirectory(engine/assets)
 add_subdirectory(engine/platform)

@@ -5,6 +5,8 @@ namespace Engine {
     public:
         bool init();
 
+        bool pollEvents();
+
         void cleanUp();
     };
 } // namespace Engine

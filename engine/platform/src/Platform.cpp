@@ -1,9 +1,10 @@
 #include <Logger.hpp>
 #include <Platform.hpp>
+#include <SDL3/SDL_error.h>
+#include <SDL3/SDL_events.h>
 #include <SDL3/SDL_init.h>
-#include "SDL3/SDL_error.h"
-#include "SDL3/SDL_stdinc.h"
-#include "SDL3/SDL_video.h"
+#include <SDL3/SDL_stdinc.h>
+#include <SDL3/SDL_video.h>
 
 namespace Engine {
     /**
@@ -21,6 +22,25 @@ namespace Engine {
     }
 
     /**
+     * @brief Polls SDL events
+     *
+     * @return False if requested to close else true
+     */
+    bool Platform::pollEvents() {
+        SDL_Event event;
+
+        while (SDL_PollEvent(&event)) {
+            switch (event.type) {
+                case SDL_EVENT_QUIT:
+                case SDL_EVENT_WINDOW_CLOSE_REQUESTED:
+                    return false;
+            }
+        }
+
+        return true;
+    }
+
+    /**
      * @brief Cleans up SDL
      *
      * @note Cleanup all SDL windows before running
@@ -31,7 +51,7 @@ namespace Engine {
         SDL_free(openWindows);
 
         if (openWindowCount > 0)
-            Logger::debug("Windows still open on platform shutdown");
+            Logger::debug("Window(s) still open on platform shutdown");
 
         SDL_Quit();
     }

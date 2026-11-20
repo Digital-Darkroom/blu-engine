@@ -2,9 +2,11 @@
 #include <MXSimApplication.hpp>
 
 bool MXSimApplication::init() {
-    Engine::Logger::info("Hello, World!");
-
     window.init();
+    renderer.init({.applicationName = "MX Simulator",
+                   .applicationVersionMajor = 1,
+                   .applicationVersionMinor = 0,
+                   .applicationVersionPatch = 0});
 
     return true;
 }

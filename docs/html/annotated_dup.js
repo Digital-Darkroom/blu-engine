@@ -5,6 +5,10 @@ var annotated_dup =
         [ "Config", "structEngine_1_1Logger_1_1Config.html", null ]
       ] ],
       [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
+      [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
+      [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
+      [ "Renderer", "classEngine_1_1Renderer.html", "classEngine_1_1Renderer" ],
+      [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
       [ "Application", "classEngine_1_1Application.html", "classEngine_1_1Application" ]
     ] ]
 ];

@@ -27,7 +27,8 @@ namespace Engine {
         StepTimer timer(config.tickRate);
 
         while (running) {
-            // TODO add poll events
+            if (!platform.pollEvents())
+                requestQuit();
 
             timer.advance();
 

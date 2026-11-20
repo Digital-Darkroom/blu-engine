@@ -1,11 +1,13 @@
 #pragma once
 
 #include <Application.hpp>
+#include <Renderer.hpp>
 #include <Window.hpp>
 
 class MXSimApplication : public Engine::Application {
 private:
     Engine::Window window;
+    Engine::Renderer renderer;
 
 public:
     explicit MXSimApplication(Config config) :

@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['reset_0',['reset',['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer']]]
+  ['impl_0',['Impl',['../structEngine_1_1Instance_1_1Impl.html',1,'Engine::Instance']]],
+  ['init_1',['init',['../classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919',1,'Engine::Platform::init()'],['../classEngine_1_1Window.html#a835b2d5c255624ede4c56fd9dd25231d',1,'Engine::Window::init()']]],
+  ['instance_2',['Instance',['../classEngine_1_1Instance.html',1,'Engine']]],
+  ['instanceinfo_3',['InstanceInfo',['../structEngine_1_1Instance_1_1InstanceInfo.html',1,'Engine::Instance']]]
 ];
