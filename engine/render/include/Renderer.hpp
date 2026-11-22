@@ -5,6 +5,7 @@
 
 namespace Engine {
     class Instance;
+    class Device;
 
     class Renderer {
     public:
@@ -17,6 +18,7 @@ namespace Engine {
 
     private:
         std::unique_ptr<Instance> instance;
+        std::unique_ptr<Device> device;
 
     public:
         Renderer();

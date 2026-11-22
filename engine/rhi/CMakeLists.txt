@@ -3,7 +3,7 @@ set(RHI_BACKEND_DEPS)
 
 # TODO add all RHIs
 if(ENGINE_RHI STREQUAL "vulkan")
-    set(RHI_SOURCES src/vulkan/instance/VulkanInstance.cpp)
+    set(RHI_SOURCES src/vulkan/instance/VulkanInstance.cpp src/vulkan/device/VulkanDevice.cpp src/vulkan/instance/VulkanInstance.hpp src/vulkan/device/VulkanDevice.hpp)
     set(RHI_BACKEND_DEPS Vulkan::Vulkan)
 elseif(ENGINE_RHI STREQUAL "dx12")
     set(RHI_SOURCES src/dx12/instance/Dx12Instance.cpp)

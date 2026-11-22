@@ -107,18 +107,27 @@ Instance &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Instan
 &#160;</td><td class="memItemRight"><b>Instance</b> (Instance &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a2af313ae0dc528dda00af8f5fc8572ec" id="r_a2af313ae0dc528dda00af8f5fc8572ec"><td class="memItemLeft"><a id="a2af313ae0dc528dda00af8f5fc8572ec" name="a2af313ae0dc528dda00af8f5fc8572ec"></a>
 Instance &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Instance &amp;&amp;)=delete</td></tr>
-<tr class="memitem:a1b4028cf2e1c0ddd287601c396554adc" id="r_a1b4028cf2e1c0ddd287601c396554adc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b4028cf2e1c0ddd287601c396554adc">createInstance</a> (const <a class="el" href="structEngine_1_1Instance_1_1InstanceInfo.html">InstanceInfo</a> &amp;instanceInfo)</td></tr>
-<tr class="memdesc:a1b4028cf2e1c0ddd287601c396554adc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan instance.  <br /></td></tr>
+<tr class="memitem:a11169bee19a62094f1d99fd0635ebc87" id="r_a11169bee19a62094f1d99fd0635ebc87"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a11169bee19a62094f1d99fd0635ebc87">createInstance</a> (const <a class="el" href="structEngine_1_1Instance_1_1InstanceInfo.html">InstanceInfo</a> &amp;instanceInfo)</td></tr>
+<tr class="memdesc:a11169bee19a62094f1d99fd0635ebc87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan instance.  <br /></td></tr>
+<tr class="memitem:a6a539440a4509a7830bf4d2873b5cf2a" id="r_a6a539440a4509a7830bf4d2873b5cf2a"><td class="memItemLeft"><a id="a6a539440a4509a7830bf4d2873b5cf2a" name="a6a539440a4509a7830bf4d2873b5cf2a"></a>
+<a class="el" href="structEngine_1_1Instance_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
+<tr class="memitem:a88ccfed0d1eb2edc4c94acda70aac3d7" id="r_a88ccfed0d1eb2edc4c94acda70aac3d7"><td class="memItemLeft"><a id="a88ccfed0d1eb2edc4c94acda70aac3d7" name="a88ccfed0d1eb2edc4c94acda70aac3d7"></a>
+const <a class="el" href="structEngine_1_1Instance_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a520fa05e0bf58785da428f7a0241eee2" id="r_a520fa05e0bf58785da428f7a0241eee2"><td class="memItemLeft"><a id="a520fa05e0bf58785da428f7a0241eee2" name="a520fa05e0bf58785da428f7a0241eee2"></a>
+class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a1b4028cf2e1c0ddd287601c396554adc" name="a1b4028cf2e1c0ddd287601c396554adc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1b4028cf2e1c0ddd287601c396554adc">&#9670;&#160;</a></span>createInstance()</h2>
+<a id="a11169bee19a62094f1d99fd0635ebc87" name="a11169bee19a62094f1d99fd0635ebc87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11169bee19a62094f1d99fd0635ebc87">&#9670;&#160;</a></span>createInstance()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void Engine::Instance::createInstance </td>
+          <td class="memname">bool Engine::Instance::createInstance </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structEngine_1_1Instance_1_1InstanceInfo.html">InstanceInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instanceInfo</em></span></td><td>)</td>
           <td></td>
@@ -129,10 +138,11 @@ Instance &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Instance &am
 <p>Creates Vulkan instance. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">instanceInfo</td><td>Create info for Vulkan instance </td></tr>
+    <tr><td class="paramname">instanceInfo</td><td>Create info for Vulkan instance</td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
 
 </div>
 </div>

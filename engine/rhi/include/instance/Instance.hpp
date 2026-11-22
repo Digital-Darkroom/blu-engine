@@ -5,6 +5,8 @@
 
 namespace Engine {
     class Instance {
+        friend class Device;
+
     public:
         struct InstanceInfo {
             const char* applicationName = "Blu Engine";

@@ -1,5 +1,6 @@
 <map id="engine/rhi/src" name="engine/rhi/src">
-<area shape="rect" id="node2" href="dir_684abca6dc0326d6b6d719303d81386c.html" title="vulkan" alt="" coords="101,64,160,91"/>
-<area shape="rect" id="clust2" href="dir_a675dfcadaa72e1b35a120376e5e8cb1.html" alt="" coords="27,53,171,101"/>
-<area shape="rect" id="clust1" href="dir_46bae50ec1f8241f22f1d852f0961d6b.html" title="rhi" alt="" coords="16,16,181,112"/>
+<area shape="rect" id="node2" href="dir_99fe81f1c01812ad629d3c4a6ed30af3.html" title="dx12" alt="" coords="101,64,150,91"/>
+<area shape="rect" id="node3" href="dir_684abca6dc0326d6b6d719303d81386c.html" title="vulkan" alt="" coords="174,64,234,91"/>
+<area shape="rect" id="clust2" href="dir_a675dfcadaa72e1b35a120376e5e8cb1.html" alt="" coords="27,53,244,101"/>
+<area shape="rect" id="clust1" href="dir_46bae50ec1f8241f22f1d852f0961d6b.html" title="rhi" alt="" coords="16,16,255,112"/>
 </map>

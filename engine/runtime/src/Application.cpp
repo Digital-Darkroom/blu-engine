@@ -2,11 +2,14 @@
 #include <Logger.hpp>
 #include <Platform.hpp>
 #include <StepTimer.hpp>
+#include <mimalloc.h>
 
 namespace Engine {
     Application::~Application() = default;
 
     int Application::run() {
+        (void) mi_version(); // make sure mimalloc gets compiled
+
         Logger::init({});
 
         Platform platform;

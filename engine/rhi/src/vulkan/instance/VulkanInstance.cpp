@@ -1,11 +1,14 @@
+#include "vulkan/instance/VulkanInstance.hpp"
 #include <Logger.hpp>
 #include <SDL3/SDL_stdinc.h>
 #include <SDL3/SDL_vulkan.h>
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
+#include <device/Device.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
+#include <utility>
 #include <vector>
 #include <vulkan/vk_platform.h>
 #include <vulkan/vulkan.hpp>
@@ -50,12 +53,6 @@ namespace Engine {
             });
         }
     } // namespace
-
-    struct Instance::Impl {
-        vk::raii::Context context;
-        vk::raii::Instance instace = nullptr;
-        vk::raii::DebugUtilsMessengerEXT debugMessenger = nullptr;
-    };
 
     Instance::Instance() = default;
 
@@ -140,10 +137,10 @@ namespace Engine {
                     .ppEnabledExtensionNames = enabledExtensions.data(),
             };
 
-            newImpl->instace = vk::raii::Instance(newImpl->context, createInfo);
+            newImpl->instance = vk::raii::Instance(newImpl->context, createInfo);
 
             if (useDebugUtils)
-                newImpl->debugMessenger = vk::raii::DebugUtilsMessengerEXT(newImpl->instace, debugCreateInfo);
+                newImpl->debugMessenger = vk::raii::DebugUtilsMessengerEXT(newImpl->instance, debugCreateInfo);
 
             impl = std::move(newImpl);
 

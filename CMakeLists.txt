@@ -21,6 +21,8 @@ option(ENGINE_BUILD_EDITOR "Build the editor" ON)
 include(EngineModule)
 include(Dependencies)
 
+link_libraries($<IF:$<AND:$<BOOL:${ENGINE_SHARED_MODULES}>,$<TARGET_EXISTS:mimalloc>>,mimalloc,$<IF:$<TARGET_EXISTS:mimalloc-static>,mimalloc-static,mimalloc>>)
+
 add_compile_definitions(
     ENGINE_VERSION="${PROJECT_VERSION}"
     ENGINE_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}

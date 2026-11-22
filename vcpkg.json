@@ -3,6 +3,10 @@
     "version": "1.0.0",
     "dependencies": [
         "directx-headers",
+        {
+            "name": "dstorage",
+            "platform": "windows"
+        },
         "vulkan-headers",
         {
             "name": "vulkan-loader",
@@ -13,7 +17,12 @@
             ]
         },
         "glm",
-        "jemalloc",
+        {
+            "name": "mimalloc",
+            "features": [
+                "override"
+            ]
+        },
         "vulkan-memory-allocator",
         {
             "name": "sdl3",
