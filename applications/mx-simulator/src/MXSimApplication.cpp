@@ -15,6 +15,4 @@ void MXSimApplication::tick() {}
 
 void MXSimApplication::update() {}
 
-void MXSimApplication::render() {}
-
 void MXSimApplication::shutdown() { window.cleanUp(); }

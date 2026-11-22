@@ -11,6 +11,11 @@ namespace Engine {
             uint32_t applicationVersionMajor = 1;
             uint32_t applicationVersionMinor = 0;
             uint32_t applicationVersionPatch = 0;
+#ifndef NDEBUG
+            bool enableValidation = true;
+#else
+            bool enableValidation = false;
+#endif
         };
 
     private:
@@ -28,6 +33,10 @@ namespace Engine {
         Instance(Instance&&) = delete;
         Instance& operator=(Instance&&) = delete;
 
-        void createInstance(const InstanceInfo& instanceInfo);
+        bool createInstance(const InstanceInfo& instanceInfo);
+
+        Impl* getImpl() { return impl.get(); }
+
+        const Impl* getImpl() const { return impl.get(); }
     };
 } // namespace Engine

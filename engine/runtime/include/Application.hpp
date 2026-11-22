@@ -29,8 +29,6 @@ namespace Engine {
 
         virtual void update() {}
 
-        virtual void render() {}
-
         virtual void shutdown() {}
     };
 } // namespace Engine

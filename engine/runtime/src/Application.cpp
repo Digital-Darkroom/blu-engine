@@ -37,7 +37,6 @@ namespace Engine {
             }
 
             update();
-            render();
         }
 
         shutdown();

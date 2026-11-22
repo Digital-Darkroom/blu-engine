@@ -2,11 +2,27 @@
     "name": "blu-engine",
     "version": "1.0.0",
     "dependencies": [
-        "vulkan-sdk-components",
+        "directx-headers",
+        "vulkan-headers",
+        {
+            "name": "vulkan-loader",
+            "features": [
+                "wayland",
+                "xcb",
+                "xlib"
+            ]
+        },
         "glm",
         "jemalloc",
         "vulkan-memory-allocator",
-        "sdl3",
+        {
+            "name": "sdl3",
+            "features": [
+                "vulkan",
+                "wayland",
+                "x11"
+            ]
+        },
         "tbb",
         "spdlog"
     ]

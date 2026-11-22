@@ -21,7 +21,5 @@ private:
 
     void update() override;
 
-    void render() override;
-
     void shutdown() override;
 };
