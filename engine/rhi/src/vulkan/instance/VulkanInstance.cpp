@@ -99,7 +99,7 @@ namespace Engine {
                     enabledExtensions.push_back(VK_EXT_DEBUG_UTILS_EXTENSION_NAME);
                     useDebugUtils = true;
                 } else
-                    Logger::error("Validation requested, but validation layer is not installed");
+                    Logger::warn("Validation requested, but validation layer is not installed");
             }
 
             vk::InstanceCreateFlags flags{};

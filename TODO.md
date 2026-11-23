@@ -27,9 +27,9 @@
 
 ### DirectX 12
 
-- [-] Instance
-- [ ] Physical device
-- [ ] Logical device
+- [x] Instance
+- [x] Physical device
+- [x] Logical device
 - [ ] Window surface
 - [ ] Swapchain
 - [ ] Graphics pipeline

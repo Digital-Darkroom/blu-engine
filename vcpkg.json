@@ -2,37 +2,61 @@
     "name": "blu-engine",
     "version": "1.0.0",
     "dependencies": [
-        "directx-headers",
-        {
-            "name": "dstorage",
-            "platform": "windows"
-        },
-        "vulkan-headers",
-        {
-            "name": "vulkan-loader",
-            "features": [
-                "wayland",
-                "xcb",
-                "xlib"
-            ]
-        },
         "glm",
+        "tbb",
+        "spdlog",
         {
             "name": "mimalloc",
             "features": [
                 "override"
             ]
         },
-        "vulkan-memory-allocator",
+        "sdl3",
         {
             "name": "sdl3",
             "features": [
-                "vulkan",
                 "wayland",
                 "x11"
+            ],
+            "platform": "linux"
+        }
+    ],
+    "features": {
+        "vulkan": {
+            "description": "Vulkan RHI backend",
+            "dependencies": [
+                "vulkan-headers",
+                "vulkan-loader",
+                "vulkan-memory-allocator",
+                {
+                    "name": "sdl3",
+                    "features": [
+                        "vulkan"
+                    ]
+                },
+                {
+                    "name": "vulkan-loader",
+                    "features": [
+                        "wayland",
+                        "xcb",
+                        "xlib"
+                    ],
+                    "platform": "linux"
+                }
             ]
         },
-        "tbb",
-        "spdlog"
-    ]
+        "dx12": {
+            "description": "DirectX 12 RHI backend",
+            "dependencies": [
+                {
+                    "name": "directx-headers",
+                    "platform": "windows"
+                },
+                {
+                    "name": "dstorage",
+                    "platform": "windows"
+                }
+            ]
+        }
+    }
 }

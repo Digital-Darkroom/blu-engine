@@ -6,4 +6,6 @@ set(CMAKE_CXX_COMPILER cl)
 
 set(ENGINE_RHI "dx12")
 
+list(APPEND VCPKG_MANIFEST_FEATURES "dx12")
+
 include(${CMAKE_CURRENT_LIST_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake)
