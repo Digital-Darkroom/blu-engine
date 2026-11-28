@@ -8,7 +8,7 @@
 - [x] Instance
 - [x] Physical device
 - [x] Logical device
-- [ ] Window surface
+- [x] Window surface
 - [ ] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers
@@ -19,7 +19,7 @@
 - [x] Instance
 - [x] Physical device
 - [x] Logical device
-- [ ] Window surface
+- [x] Window surface
 - [ ] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers
@@ -30,7 +30,7 @@
 - [x] Instance
 - [x] Physical device
 - [x] Logical device
-- [ ] Window surface
+~~- [ ] Window surface~~ *DX 12 doesn't use window surface*
 - [ ] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers

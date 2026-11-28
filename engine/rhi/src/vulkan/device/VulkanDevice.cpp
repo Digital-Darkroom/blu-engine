@@ -103,19 +103,25 @@ namespace Engine {
                 std::vector<vk::QueueFamilyProperties> queueFamilyProperties =
                         deviceImpl->physicalDevice.getQueueFamilyProperties();
 
-                auto graphicsQueueFamilyProperty =
-                        std::ranges::find_if(queueFamilyProperties, [](auto const& queueFamilyProperty) {
-                            return (queueFamilyProperty.queueFlags & vk::QueueFlagBits::eGraphics) !=
-                                   static_cast<vk::QueueFlags>(0);
-                        });
+                uint32_t queueIndex = ~0;
 
-                auto graphicsIndex = static_cast<uint32_t>(
-                        std::distance(queueFamilyProperties.begin(), graphicsQueueFamilyProperty));
+                for (uint32_t qfpIndex = 0; qfpIndex < queueFamilyProperties.size(); qfpIndex++) {
+                    if ((queueFamilyProperties[qfpIndex].queueFlags & vk::QueueFlagBits::eGraphics) &&
+                        deviceImpl->physicalDevice.getSurfaceSupportKHR(qfpIndex, instanceImpl->surface)) {
+                        queueIndex = qfpIndex;
+                        break;
+                    }
+                }
+
+                if (queueIndex == ~0) {
+                    Logger::error("Couldn't find a graphics or present queue");
+                    return false;
+                }
 
                 float queuePriority = 1;
 
                 vk::DeviceQueueCreateInfo deviceQueueCreateInfo{
-                        .queueFamilyIndex = graphicsIndex, .queueCount = 1, .pQueuePriorities = &queuePriority};
+                        .queueFamilyIndex = queueIndex, .queueCount = 1, .pQueuePriorities = &queuePriority};
 
                 vk::StructureChain<vk::PhysicalDeviceFeatures2, vk::PhysicalDeviceVulkan11Features,
                                    vk::PhysicalDeviceVulkan13Features,
@@ -135,7 +141,7 @@ namespace Engine {
                                                       .ppEnabledExtensionNames = requiredDeviceExtension.data()};
 
                 deviceImpl->device = vk::raii::Device(deviceImpl->physicalDevice, deviceCreateInfo);
-                deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, graphicsIndex, 0);
+                deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, queueIndex, 0);
 
                 impl = std::move(deviceImpl);
 

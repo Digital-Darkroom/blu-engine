@@ -4,11 +4,13 @@
 #include <memory>
 
 namespace Engine {
+    class Window;
     class Instance {
         friend class Device;
 
     public:
         struct InstanceInfo {
+            Window& window;
             const char* applicationName = "Blu Engine";
             uint32_t applicationVersionMajor = 1;
             uint32_t applicationVersionMinor = 0;

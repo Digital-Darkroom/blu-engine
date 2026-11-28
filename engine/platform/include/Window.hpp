@@ -27,5 +27,9 @@ namespace Engine {
         bool init();
 
         void cleanUp();
+
+        SDL_Window* getWindow() { return window; }
+
+        const SDL_Window* getWindow() const { return window; }
     };
 } // namespace Engine

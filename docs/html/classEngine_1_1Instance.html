@@ -108,7 +108,7 @@ Instance &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Instan
 <tr class="memitem:a2af313ae0dc528dda00af8f5fc8572ec" id="r_a2af313ae0dc528dda00af8f5fc8572ec"><td class="memItemLeft"><a id="a2af313ae0dc528dda00af8f5fc8572ec" name="a2af313ae0dc528dda00af8f5fc8572ec"></a>
 Instance &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Instance &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a11169bee19a62094f1d99fd0635ebc87" id="r_a11169bee19a62094f1d99fd0635ebc87"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a11169bee19a62094f1d99fd0635ebc87">createInstance</a> (const <a class="el" href="structEngine_1_1Instance_1_1InstanceInfo.html">InstanceInfo</a> &amp;instanceInfo)</td></tr>
-<tr class="memdesc:a11169bee19a62094f1d99fd0635ebc87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan instance.  <br /></td></tr>
+<tr class="memdesc:a11169bee19a62094f1d99fd0635ebc87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DX12 instance.  <br /></td></tr>
 <tr class="memitem:a6a539440a4509a7830bf4d2873b5cf2a" id="r_a6a539440a4509a7830bf4d2873b5cf2a"><td class="memItemLeft"><a id="a6a539440a4509a7830bf4d2873b5cf2a" name="a6a539440a4509a7830bf4d2873b5cf2a"></a>
 <a class="el" href="structEngine_1_1Instance_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
 <tr class="memitem:a88ccfed0d1eb2edc4c94acda70aac3d7" id="r_a88ccfed0d1eb2edc4c94acda70aac3d7"><td class="memItemLeft"><a id="a88ccfed0d1eb2edc4c94acda70aac3d7" name="a88ccfed0d1eb2edc4c94acda70aac3d7"></a>
@@ -135,7 +135,16 @@ class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates Vulkan instance. </p>
+<p>Creates DX12 instance. </p>
+<p>Creates Vulkan instance.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instanceInfo</td><td>Info for instance creation</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>name and version is not required for DirectX 12</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>False on failure</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">instanceInfo</td><td>Create info for Vulkan instance</td></tr>
@@ -148,6 +157,7 @@ class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>engine/rhi/include/instance/<a class="el" href="Instance_8hpp_source.html">Instance.hpp</a></li>
+<li>engine/rhi/src/dx12/instance/<b>Dx12Instance.cpp</b></li>
 <li>engine/rhi/src/vulkan/instance/<b>VulkanInstance.cpp</b></li>
 </ul>
 </div><!-- contents -->

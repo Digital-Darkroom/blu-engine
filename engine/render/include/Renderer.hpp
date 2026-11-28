@@ -6,10 +6,12 @@
 namespace Engine {
     class Instance;
     class Device;
+    class Window;
 
     class Renderer {
     public:
         struct Config {
+            Window& window;
             const char* applicationName = "Blu Engine";
             uint32_t applicationVersionMajor = 1;
             uint32_t applicationVersionMinor = 0;
@@ -29,6 +31,8 @@ namespace Engine {
         Renderer(Renderer&&) = delete;
         Renderer& operator=(Renderer&&) = delete;
 
-        void init(const Config& config);
+        bool init(const Config& config);
+        void syncScene();
+        void renderFrame();
     };
 } // namespace Engine

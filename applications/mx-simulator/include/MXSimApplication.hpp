@@ -1,18 +1,14 @@
 #pragma once
 
 #include <Application.hpp>
-#include <Renderer.hpp>
-#include <Window.hpp>
 
 class MXSimApplication : public Engine::Application {
-private:
-    Engine::Window window;
-    Engine::Renderer renderer;
-
 public:
-    explicit MXSimApplication(Config config) :
-        Engine::Application(config),
-        window(Engine::Window::Config{.title = "MX Simulator", .width = 800, .height = 600}) {}
+    explicit MXSimApplication() :
+        Engine::Application({.title = ("MX Simulator"),
+                             .versionMajor = VERSION_MAJOR,
+                             .versionMinor = VERSION_MINOR,
+                             .versionPatch = VERSION_PATCH}) {}
 
 private:
     bool init() override;

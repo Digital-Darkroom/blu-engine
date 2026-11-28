@@ -2,6 +2,7 @@
 #include <Logger.hpp>
 #include <SDL3/SDL_stdinc.h>
 #include <SDL3/SDL_vulkan.h>
+#include <Window.hpp>
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
@@ -51,6 +52,18 @@ namespace Engine {
             return std::any_of(extensions.begin(), extensions.end(), [name](const vk::ExtensionProperties& extension) {
                 return strcmp(extension.extensionName, name) == 0;
             });
+        }
+
+        bool createWindowSurface(Window& window, vk::raii::Instance& instance, vk::raii::SurfaceKHR& surface) {
+            VkSurfaceKHR _surface;
+
+            if (!SDL_Vulkan_CreateSurface(window.getWindow(), *instance, nullptr, &_surface)) {
+                Logger::error("Failed to create window surface");
+                return false;
+            }
+
+            surface = vk::raii::SurfaceKHR(instance, _surface);
+            return true;
         }
     } // namespace
 
@@ -138,6 +151,11 @@ namespace Engine {
             };
 
             newImpl->instance = vk::raii::Instance(newImpl->context, createInfo);
+
+            bool result = createWindowSurface(instanceInfo.window, newImpl->instance, newImpl->surface);
+
+            if (!result)
+                return false;
 
             if (useDebugUtils)
                 newImpl->debugMessenger = vk::raii::DebugUtilsMessengerEXT(newImpl->instance, debugCreateInfo);

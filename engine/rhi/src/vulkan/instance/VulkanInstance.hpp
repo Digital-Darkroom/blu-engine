@@ -8,5 +8,6 @@ namespace Engine {
         vk::raii::Context context;
         vk::raii::Instance instance = nullptr;
         vk::raii::DebugUtilsMessengerEXT debugMessenger = nullptr;
+        vk::raii::SurfaceKHR surface = nullptr;
     };
 } // namespace Engine

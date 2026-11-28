@@ -107,7 +107,7 @@ Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Device &
 <tr class="memitem:ab3e4e1103406d2d2db5cc6689e794271" id="r_ab3e4e1103406d2d2db5cc6689e794271"><td class="memItemLeft"><a id="ab3e4e1103406d2d2db5cc6689e794271" name="ab3e4e1103406d2d2db5cc6689e794271"></a>
 Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Device &amp;&amp;)=delete</td></tr>
 <tr class="memitem:af1e62911bf207d33fa7f3f6c2d38c989" id="r_af1e62911bf207d33fa7f3f6c2d38c989"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af1e62911bf207d33fa7f3f6c2d38c989">createDevice</a> (const <a class="el" href="classEngine_1_1Instance.html">Instance</a> &amp;instance)</td></tr>
-<tr class="memdesc:af1e62911bf207d33fa7f3f6c2d38c989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Picks physical device and creates logical device.  <br /></td></tr>
+<tr class="memdesc:af1e62911bf207d33fa7f3f6c2d38c989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
 <tr class="memitem:a26aa788d77ff9865c9a798a5ce80cc91" id="r_a26aa788d77ff9865c9a798a5ce80cc91"><td class="memItemLeft"><a id="a26aa788d77ff9865c9a798a5ce80cc91" name="a26aa788d77ff9865c9a798a5ce80cc91"></a>
 <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
 <tr class="memitem:ab28d24d54257fda13619b9ba59dc7043" id="r_ab28d24d54257fda13619b9ba59dc7043"><td class="memItemLeft"><a id="ab28d24d54257fda13619b9ba59dc7043" name="ab28d24d54257fda13619b9ba59dc7043"></a>
@@ -129,13 +129,23 @@ const <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;<
       </table>
 </div><div class="memdoc">
 
-<p>Picks physical device and creates logical device. </p>
-<dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
+<p>Creates DirectX adapter and selects device. </p>
+<p>Picks physical device and creates logical device.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">instance</td><td>DirectX instance object </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>False on failure</dd>
+<dd>
+False on failure </dd></dl>
 
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>engine/rhi/include/device/<a class="el" href="Device_8hpp_source.html">Device.hpp</a></li>
+<li>engine/rhi/src/dx12/device/<b>Dx12Device.cpp</b></li>
 <li>engine/rhi/src/vulkan/device/<b>VulkanDevice.cpp</b></li>
 </ul>
 </div><!-- contents -->

@@ -1,10 +1,25 @@
 #include <Application.hpp>
 #include <Logger.hpp>
 #include <Platform.hpp>
+#include <Renderer.hpp>
 #include <StepTimer.hpp>
+#include <Window.hpp>
 #include <mimalloc.h>
 
 namespace Engine {
+    struct Application::Impl {
+        explicit Impl(const Application::Config& config) :
+            window({
+                    .title = config.title,
+            }) {}
+
+        Platform platform;
+        Window window;
+        Renderer renderer;
+    };
+
+    Application::Application(Config config) : impl(std::make_unique<Impl>(config)), config(config) {}
+
     Application::~Application() = default;
 
     int Application::run() {
@@ -12,10 +27,24 @@ namespace Engine {
 
         Logger::init({});
 
-        Platform platform;
-
-        if (!platform.init()) {
+        if (!impl->platform.init()) {
             Logger::error("Failed to initialize platform");
+            Logger::shutdown();
+            return 1;
+        }
+
+        if (!impl->window.init()) {
+            Logger::error("Failed to initialize window");
+            Logger::shutdown();
+            return 1;
+        }
+
+        if (!impl->renderer.init({.window = impl->window,
+                                  .applicationName = config.title.c_str(),
+                                  .applicationVersionMajor = config.versionMajor,
+                                  .applicationVersionMinor = config.versionMinor,
+                                  .applicationVersionPatch = config.versionPatch})) {
+            Logger::error("Failed to initialize renderer");
             Logger::shutdown();
             return 1;
         }
@@ -30,7 +59,7 @@ namespace Engine {
         StepTimer timer(config.tickRate);
 
         while (running) {
-            if (!platform.pollEvents())
+            if (!impl->platform.pollEvents())
                 requestQuit();
 
             timer.advance();
@@ -40,10 +69,13 @@ namespace Engine {
             }
 
             update();
+
+            impl->renderer.syncScene();
+            impl->renderer.renderFrame();
         }
 
         shutdown();
-        platform.cleanUp();
+        impl->platform.cleanUp();
         Logger::shutdown();
 
         return 0;

@@ -14,6 +14,6 @@ endif()
 
 engine_add_module(rhi
     SOURCES ${RHI_SOURCES} 
-    PRIVATE_DEPS engine::core SDL3::SDL3 ${RHI_BACKEND_DEPS})
+    PRIVATE_DEPS engine::core SDL3::SDL3 engine::platform ${RHI_BACKEND_DEPS})
 
 target_compile_definitions(engine_rhi PRIVATE ${RHI_COMPILE_DEFS})
