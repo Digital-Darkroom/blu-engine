@@ -9,7 +9,7 @@
 - [x] Physical device
 - [x] Logical device
 - [x] Window surface
-- [ ] Swapchain
+- [x] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers
 - [ ] Rendering and presentation
@@ -20,7 +20,7 @@
 - [x] Physical device
 - [x] Logical device
 - [x] Window surface
-- [ ] Swapchain
+- [x] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers
 - [ ] Rendering and presentation

@@ -1,12 +1,14 @@
 #pragma once
 
 #include <cstdint>
+#include <display/Swapchain.hpp>
 #include <memory>
 
 namespace Engine {
     class Window;
     class Instance {
         friend class Device;
+        friend class Swapchain;
 
     public:
         struct InstanceInfo {

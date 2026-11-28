@@ -1,0 +1,138 @@
+#include "vulkan/display/VulkanSwapchain.hpp"
+#include <Logger.hpp>
+#include <SDL3/SDL_video.h>
+#include <Window.hpp>
+#include <device/Device.hpp>
+#include <display/Swapchain.hpp>
+#include <instance/Instance.hpp>
+#include <vector>
+#include <vulkan/vulkan.hpp>
+#include <vulkan/vulkan_raii.hpp>
+#include "vulkan/device/VulkanDevice.hpp"
+#include "vulkan/instance/VulkanInstance.hpp"
+
+namespace Engine {
+    namespace {
+        vk::SurfaceFormatKHR chooseSurfaceFormat(const std::vector<vk::SurfaceFormatKHR>& availableFormats) {
+            auto pick = [&](vk::Format format, vk::ColorSpaceKHR colorSpaceKhr) {
+                for (const auto& f: availableFormats) {
+                    if (f.format == format && f.colorSpace == colorSpaceKhr)
+                        return std::optional<vk::SurfaceFormatKHR>(f);
+                }
+
+                return std::optional<vk::SurfaceFormatKHR>();
+            };
+
+            if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eBt2020LinearEXT))
+                return *f;
+
+            if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eDisplayNativeAMD))
+                return *f;
+
+            if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10St2084EXT))
+                return *f;
+
+            if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10HlgEXT))
+                return *f;
+
+            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eDisplayP3NonlinearEXT))
+                return *f;
+
+            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eExtendedSrgbNonlinearEXT))
+                return *f;
+
+            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eSrgbNonlinear))
+                return *f;
+
+            Logger::warn("No preferable surface format found");
+            return availableFormats.front();
+        }
+
+
+        vk::PresentModeKHR choosePresentMode(bool vsync, const std::vector<vk::PresentModeKHR>& availablePresentMode) {
+            if (vsync)
+                return vk::PresentModeKHR::eFifo;
+
+            return std::ranges::any_of(
+                           availablePresentMode,
+                           [](const vk::PresentModeKHR value) { return vk::PresentModeKHR::eMailbox == value; })
+                           ? vk::PresentModeKHR::eMailbox
+                           : vk::PresentModeKHR::eImmediate;
+        }
+
+        vk::Extent2D chooseSurfaceExtent(Window& window, const vk::SurfaceCapabilitiesKHR& capabilities) {
+            if (capabilities.currentExtent.width != std::numeric_limits<uint32_t>::max())
+                return capabilities.currentExtent;
+
+            int width, height;
+
+            SDL_GetWindowSizeInPixels(window.getWindow(), &width, &height);
+
+            return {std::clamp<uint32_t>(width, capabilities.minImageExtent.width, capabilities.maxImageExtent.width),
+                    std::clamp<uint32_t>(height, capabilities.minImageExtent.height,
+                                         capabilities.maxImageExtent.height)};
+        }
+
+        uint32_t chooseMinImageCount(const vk::SurfaceCapabilitiesKHR& surfaceCapabilities) {
+            auto minImageCount = std::max(3u, surfaceCapabilities.minImageCount);
+
+            if ((0 < surfaceCapabilities.maxImageCount) && (surfaceCapabilities.maxImageCount < minImageCount))
+                minImageCount = surfaceCapabilities.maxImageCount;
+
+            return minImageCount;
+        }
+    } // namespace
+
+    Swapchain::Swapchain() = default;
+
+    Swapchain::~Swapchain() = default;
+
+    /**
+     * @brief Creates Vulkan swapchain
+     *
+     * @param swapchainInfo Swapchain create info
+     * @return False on failure
+     */
+    bool Swapchain::createSwapchain(const SwapchainInfo& swapchainInfo) {
+        const Device::Impl* deviceImpl = swapchainInfo.device.getImpl();
+        const Instance::Impl* instanceImpl = swapchainInfo.instance.getImpl();
+
+        auto newImpl = std::make_unique<Impl>();
+
+        auto surfaceCapabilities = deviceImpl->physicalDevice.getSurfaceCapabilitiesKHR(instanceImpl->surface);
+
+        std::vector<vk::SurfaceFormatKHR> availableFormats =
+                deviceImpl->physicalDevice.getSurfaceFormatsKHR(instanceImpl->surface);
+
+        std::vector<vk::PresentModeKHR> availablePresentModes =
+                deviceImpl->physicalDevice.getSurfacePresentModesKHR(instanceImpl->surface);
+
+        newImpl->swapchainExtent = chooseSurfaceExtent(swapchainInfo.window, surfaceCapabilities);
+
+        uint32_t minImageCount = chooseMinImageCount(surfaceCapabilities);
+
+        newImpl->swapchainSurfaceFormat = chooseSurfaceFormat(availableFormats);
+
+        vk::SwapchainCreateInfoKHR swapChainCreateInfo{
+                .surface = instanceImpl->surface,
+                .minImageCount = minImageCount,
+                .imageFormat = newImpl->swapchainSurfaceFormat.format,
+                .imageColorSpace = newImpl->swapchainSurfaceFormat.colorSpace,
+                .imageExtent = newImpl->swapchainExtent,
+                .imageArrayLayers = 1,
+                .imageUsage = vk::ImageUsageFlagBits::eColorAttachment,
+                .imageSharingMode = vk::SharingMode::eExclusive,
+                .preTransform = surfaceCapabilities.currentTransform,
+                .compositeAlpha = vk::CompositeAlphaFlagBitsKHR::eOpaque,
+                .presentMode = choosePresentMode(swapchainInfo.vsync, availablePresentModes),
+                .clipped = true,
+                .oldSwapchain = nullptr};
+
+        newImpl->swapchain = vk::raii::SwapchainKHR(deviceImpl->device, swapChainCreateInfo);
+        newImpl->swapchainImages = newImpl->swapchain.getImages();
+
+        impl = std::move(newImpl);
+
+        return true;
+    }
+} // namespace Engine

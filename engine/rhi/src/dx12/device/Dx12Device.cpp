@@ -22,8 +22,8 @@ namespace Engine {
      * @param instance DirectX instance object
      * @return False on failure
      */
-    bool Device::createDevice(const Instance& instance) {
-        const Instance::Impl* instanceImpl = instance.getImpl();
+    bool Device::createDevice(const DeviceInfo& deviceInfo) {
+        const Instance::Impl* instanceImpl = deviceInfo.instance.getImpl();
         auto deviceImpl = std::make_unique<Device::Impl>();
 
         Microsoft::WRL::ComPtr<IDXGIAdapter4> candidate;

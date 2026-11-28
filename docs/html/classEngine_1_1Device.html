@@ -94,6 +94,7 @@ $(function(){initNavTree('classEngine_1_1Device.html','','classEngine_1_1Device-
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:DeviceInfo" id="r_DeviceInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -106,16 +107,21 @@ Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Device &
 &#160;</td><td class="memItemRight"><b>Device</b> (Device &amp;&amp;)=delete</td></tr>
 <tr class="memitem:ab3e4e1103406d2d2db5cc6689e794271" id="r_ab3e4e1103406d2d2db5cc6689e794271"><td class="memItemLeft"><a id="ab3e4e1103406d2d2db5cc6689e794271" name="ab3e4e1103406d2d2db5cc6689e794271"></a>
 Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Device &amp;&amp;)=delete</td></tr>
-<tr class="memitem:af1e62911bf207d33fa7f3f6c2d38c989" id="r_af1e62911bf207d33fa7f3f6c2d38c989"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af1e62911bf207d33fa7f3f6c2d38c989">createDevice</a> (const <a class="el" href="classEngine_1_1Instance.html">Instance</a> &amp;instance)</td></tr>
-<tr class="memdesc:af1e62911bf207d33fa7f3f6c2d38c989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
+<tr class="memitem:a8add1dc26c791998699397be78da85e1" id="r_a8add1dc26c791998699397be78da85e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8add1dc26c791998699397be78da85e1">createDevice</a> (const <a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a> &amp;deviceInfo)</td></tr>
+<tr class="memdesc:a8add1dc26c791998699397be78da85e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
 <tr class="memitem:a26aa788d77ff9865c9a798a5ce80cc91" id="r_a26aa788d77ff9865c9a798a5ce80cc91"><td class="memItemLeft"><a id="a26aa788d77ff9865c9a798a5ce80cc91" name="a26aa788d77ff9865c9a798a5ce80cc91"></a>
 <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
 <tr class="memitem:ab28d24d54257fda13619b9ba59dc7043" id="r_ab28d24d54257fda13619b9ba59dc7043"><td class="memItemLeft"><a id="ab28d24d54257fda13619b9ba59dc7043" name="ab28d24d54257fda13619b9ba59dc7043"></a>
 const <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a2420518f1639a43d38fd830ce4de7d3e" id="r_a2420518f1639a43d38fd830ce4de7d3e"><td class="memItemLeft"><a id="a2420518f1639a43d38fd830ce4de7d3e" name="a2420518f1639a43d38fd830ce4de7d3e"></a>
+class&#160;</td><td class="memItemRight"><b>Swapchain</b></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="af1e62911bf207d33fa7f3f6c2d38c989" name="af1e62911bf207d33fa7f3f6c2d38c989"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af1e62911bf207d33fa7f3f6c2d38c989">&#9670;&#160;</a></span>createDevice()</h2>
+<a id="a8add1dc26c791998699397be78da85e1" name="a8add1dc26c791998699397be78da85e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8add1dc26c791998699397be78da85e1">&#9670;&#160;</a></span>createDevice()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -123,7 +129,7 @@ const <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;<
         <tr>
           <td class="memname">bool Engine::Device::createDevice </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="classEngine_1_1Instance.html">Instance</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instance</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>deviceInfo</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>

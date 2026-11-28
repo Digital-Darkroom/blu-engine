@@ -1,7 +1,13 @@
 function(engine_add_module name)
   cmake_parse_arguments(PARSE_ARGV 1 M "" "" "SOURCES;PUBLIC_DEPS;PRIVATE_DEPS")
 
-  add_library(engine_${name} STATIC ${M_SOURCES})
+  if(ENGINE_SHARED_MODULES)
+    set(LIB_TYPE SHARED)
+  else()
+    set(LIB_TYPE STATIC)
+  endif()
+
+  add_library(engine_${name} ${LIB_TYPE} ${M_SOURCES})
   add_library(engine::${name} ALIAS engine_${name})
 
   target_include_directories(engine_${name}

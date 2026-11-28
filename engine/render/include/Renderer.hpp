@@ -7,6 +7,7 @@ namespace Engine {
     class Instance;
     class Device;
     class Window;
+    class Swapchain;
 
     class Renderer {
     public:
@@ -21,6 +22,7 @@ namespace Engine {
     private:
         std::unique_ptr<Instance> instance;
         std::unique_ptr<Device> device;
+        std::unique_ptr<Swapchain> swapChain;
 
     public:
         Renderer();

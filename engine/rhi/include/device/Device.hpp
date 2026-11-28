@@ -1,10 +1,18 @@
 #pragma once
 
+#include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
 
 namespace Engine {
     class Device {
+        friend class Swapchain;
+
+    public:
+        struct DeviceInfo {
+            Instance& instance;
+        };
+
     private:
         struct Impl;
 
@@ -20,7 +28,7 @@ namespace Engine {
         Device(Device&&) = delete;
         Device& operator=(Device&&) = delete;
 
-        bool createDevice(const Instance& instance);
+        bool createDevice(const DeviceInfo& deviceInfo);
 
         Impl* getImpl() { return impl.get(); }
 
