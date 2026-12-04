@@ -1,10 +1,10 @@
-#include <Logger.hpp>
 #include <Platform.hpp>
 #include <SDL3/SDL_error.h>
 #include <SDL3/SDL_events.h>
 #include <SDL3/SDL_init.h>
 #include <SDL3/SDL_stdinc.h>
 #include <SDL3/SDL_video.h>
+#include <log/Logger.hpp>
 
 namespace Engine {
     /**

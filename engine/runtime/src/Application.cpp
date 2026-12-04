@@ -1,10 +1,10 @@
 #include <Application.hpp>
-#include <Logger.hpp>
 #include <Platform.hpp>
 #include <Renderer.hpp>
-#include <StepTimer.hpp>
 #include <Window.hpp>
+#include <log/Logger.hpp>
 #include <mimalloc.h>
+#include <time/StepTimer.hpp>
 
 namespace Engine {
     struct Application::Impl {

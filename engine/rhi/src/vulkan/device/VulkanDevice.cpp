@@ -1,12 +1,17 @@
 #include "vulkan/device/VulkanDevice.hpp"
-#include <Logger.hpp>
 #include <cstdint>
 #include <device/Device.hpp>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <map>
 #include <memory>
 #include <vulkan/vulkan_raii.hpp>
+#include "command/CommandList.hpp"
+#include "display/Swapchain.hpp"
+#include "vulkan/command/VulkanCommandList.hpp"
+#include "vulkan/display/VulkanSwapchain.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
+#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -63,7 +68,7 @@ namespace Engine {
             return false;
         }
 
-        std::multimap<uint32_t, vk::raii::PhysicalDevice> candidates;
+        std::multimap<uint64_t, vk::raii::PhysicalDevice> candidates;
 
         for (auto device: physicalDevices) {
             if (!isSuitable(device))
@@ -94,7 +99,7 @@ namespace Engine {
             candidates.insert(std::make_pair(score, device));
         }
 
-        if (!candidates.empty() && candidates.rbegin()->first > 0) {
+        if (!candidates.empty()) {
             try {
                 auto deviceImpl = std::make_unique<Device::Impl>();
 
@@ -103,25 +108,26 @@ namespace Engine {
                 std::vector<vk::QueueFamilyProperties> queueFamilyProperties =
                         deviceImpl->physicalDevice.getQueueFamilyProperties();
 
-                uint32_t queueIndex = ~0;
+                deviceImpl->queueIndex = ~0;
 
                 for (uint32_t qfpIndex = 0; qfpIndex < queueFamilyProperties.size(); qfpIndex++) {
                     if ((queueFamilyProperties[qfpIndex].queueFlags & vk::QueueFlagBits::eGraphics) &&
                         deviceImpl->physicalDevice.getSurfaceSupportKHR(qfpIndex, instanceImpl->surface)) {
-                        queueIndex = qfpIndex;
+                        deviceImpl->queueIndex = qfpIndex;
                         break;
                     }
                 }
 
-                if (queueIndex == ~0) {
+                if (deviceImpl->queueIndex == ~0) {
                     Logger::error("Couldn't find a graphics or present queue");
                     return false;
                 }
 
                 float queuePriority = 1;
 
-                vk::DeviceQueueCreateInfo deviceQueueCreateInfo{
-                        .queueFamilyIndex = queueIndex, .queueCount = 1, .pQueuePriorities = &queuePriority};
+                vk::DeviceQueueCreateInfo deviceQueueCreateInfo{.queueFamilyIndex = deviceImpl->queueIndex,
+                                                                .queueCount = 1,
+                                                                .pQueuePriorities = &queuePriority};
 
                 vk::StructureChain<vk::PhysicalDeviceFeatures2, vk::PhysicalDeviceVulkan11Features,
                                    vk::PhysicalDeviceVulkan13Features,
@@ -141,7 +147,7 @@ namespace Engine {
                                                       .ppEnabledExtensionNames = requiredDeviceExtension.data()};
 
                 deviceImpl->device = vk::raii::Device(deviceImpl->physicalDevice, deviceCreateInfo);
-                deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, queueIndex, 0);
+                deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, deviceImpl->queueIndex, 0);
 
                 impl = std::move(deviceImpl);
 
@@ -155,4 +161,55 @@ namespace Engine {
             return false;
         }
     }
+
+    /**
+     * @brief Submits command list to graphics queue
+     *
+     * @param submitInfo Submit info
+     * @return False on failure
+     */
+    bool Device::submit(const SubmitInfo& submitInfo) {
+        const CommandList::Impl* commandListImpl = submitInfo.commandList.getImpl();
+
+        try {
+            vk::CommandBuffer commandBuffer = *commandListImpl->commandBuffer;
+
+            vk::SubmitInfo submitInfo{.commandBufferCount = 1, .pCommandBuffers = &commandBuffer};
+
+            impl->graphicsQueue.submit(submitInfo, nullptr);
+            return true;
+        } catch (const vk::SystemError& error) {
+            Logger::error("{}", error.what());
+            return false;
+        }
+    }
+
+    /**
+     * @brief Presents acquired swapchain image
+     *
+     * @param presentInfo Present info
+     * @return False on failure
+     */
+    bool Device::present(const PresentInfo& presentInfo) {
+        const Swapchain::Impl* swapchainImpl = presentInfo.swapchain.getImpl();
+
+        try {
+            vk::SwapchainKHR swapchain = *swapchainImpl->swapchain;
+
+            vk::PresentInfoKHR presentInfoKHR{
+                    .swapchainCount = 1, .pSwapchains = &swapchain, .pImageIndices = &presentInfo.imageIndex};
+
+            const vk::Result result = impl->graphicsQueue.presentKHR(presentInfoKHR);
+
+            return result == vk::Result::eSuboptimalKHR || result == vk::Result::eSuccess;
+        } catch (const vk::SystemError& error) {
+            Logger::error("{}", error.what());
+            return false;
+        }
+    }
+
+    /**
+     * @brief Blocks until all submitted work is done
+     */
+    void Device::waitIdle() { impl->device.waitIdle(); }
 } // namespace Engine

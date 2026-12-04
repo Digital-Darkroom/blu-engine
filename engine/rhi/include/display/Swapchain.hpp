@@ -1,5 +1,6 @@
 #pragma once
 
+#include <command/CommandList.hpp>
 #include <memory>
 
 namespace Engine {
@@ -8,6 +9,9 @@ namespace Engine {
     class Instance;
 
     class Swapchain {
+        friend class CommandList;
+        friend class Device;
+
     public:
         struct SwapchainInfo {
             Device& device;
@@ -32,6 +36,8 @@ namespace Engine {
         Swapchain& operator=(Swapchain&&) = delete;
 
         bool createSwapchain(const SwapchainInfo& swapchainInfo);
+
+        uint32_t acquireNextImage();
 
         Impl* getImpl() { return impl.get(); }
 

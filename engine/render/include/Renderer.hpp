@@ -3,6 +3,8 @@
 #include <cstdint>
 #include <memory>
 
+#define FRAMES_IN_FLIGHT 3
+
 namespace Engine {
     class Instance;
     class Device;

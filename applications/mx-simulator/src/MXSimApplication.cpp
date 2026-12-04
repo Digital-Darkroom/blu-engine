@@ -1,5 +1,5 @@
-#include <Logger.hpp>
 #include <MXSimApplication.hpp>
+#include <log/Logger.hpp>
 
 bool MXSimApplication::init() { return true; }
 

@@ -1,11 +1,11 @@
 #include "dx12/device/Dx12Device.hpp"
-#include <Logger.hpp>
 #include <combaseapi.h>
 #include <d3d12.h>
 #include <d3dcommon.h>
 #include <device/Device.hpp>
 #include <dxgi1_6.h>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <winerror.h>
 #include <winnt.h>
 #include <wrl/client.h>

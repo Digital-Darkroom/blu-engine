@@ -1,6 +1,8 @@
 find_package(SDL3 CONFIG REQUIRED)
 find_package(spdlog CONFIG REQUIRED)
 find_package(mimalloc CONFIG REQUIRED)
+find_package(glm CONFIG REQUIRED)
+find_package(TBB CONFIG REQUIRED)
 
 if(ENGINE_RHI STREQUAL "vulkan")
     find_package(Vulkan REQUIRED)

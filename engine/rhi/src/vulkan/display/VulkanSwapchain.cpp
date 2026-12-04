@@ -1,15 +1,17 @@
 #include "vulkan/display/VulkanSwapchain.hpp"
-#include <Logger.hpp>
 #include <SDL3/SDL_video.h>
 #include <Window.hpp>
+#include <cstdint>
 #include <device/Device.hpp>
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
+#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -41,7 +43,7 @@ namespace Engine {
             if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eExtendedSrgbNonlinearEXT))
                 return *f;
 
-            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eSrgbNonlinear))
+            if (auto f = pick(vk::Format::eB8G8R8A8Srgb, vk::ColorSpaceKHR::eSrgbNonlinear))
                 return *f;
 
             Logger::warn("No preferable surface format found");
@@ -53,11 +55,13 @@ namespace Engine {
             if (vsync)
                 return vk::PresentModeKHR::eFifo;
 
-            return std::ranges::any_of(
-                           availablePresentMode,
-                           [](const vk::PresentModeKHR value) { return vk::PresentModeKHR::eMailbox == value; })
-                           ? vk::PresentModeKHR::eMailbox
-                           : vk::PresentModeKHR::eImmediate;
+            if (std::ranges::find(availablePresentMode, vk::PresentModeKHR::eMailbox) != availablePresentMode.end())
+                return vk::PresentModeKHR::eMailbox;
+
+            if (std::ranges::find(availablePresentMode, vk::PresentModeKHR::eImmediate) != availablePresentMode.end())
+                return vk::PresentModeKHR::eImmediate;
+
+            return vk::PresentModeKHR::eFifo;
         }
 
         vk::Extent2D chooseSurfaceExtent(Window& window, const vk::SurfaceCapabilitiesKHR& capabilities) {
@@ -80,6 +84,25 @@ namespace Engine {
                 minImageCount = surfaceCapabilities.maxImageCount;
 
             return minImageCount;
+        }
+
+        void createImageViews(const std::vector<vk::Image>& swapchainImages, const vk::SurfaceFormatKHR& surfaceFormat,
+                              std::vector<vk::raii::ImageView>& swapchainImageViews, const vk::raii::Device& device) {
+            assert(swapchainImageViews.empty());
+
+            vk::ImageViewCreateInfo imageViewCreateInfo{
+                    .viewType = vk::ImageViewType::e2D,
+                    .format = surfaceFormat.format,
+                    .subresourceRange = {
+                            .aspectMask = vk::ImageAspectFlagBits::eColor, .levelCount = 1, .layerCount = 1}};
+
+            imageViewCreateInfo.components = {vk::ComponentSwizzle::eIdentity, vk::ComponentSwizzle::eIdentity,
+                                              vk::ComponentSwizzle::eIdentity, vk::ComponentSwizzle::eIdentity};
+
+            for (auto& image: swapchainImages) {
+                imageViewCreateInfo.image = image;
+                swapchainImageViews.emplace_back(device, imageViewCreateInfo);
+            }
         }
     } // namespace
 
@@ -131,8 +154,33 @@ namespace Engine {
         newImpl->swapchain = vk::raii::SwapchainKHR(deviceImpl->device, swapChainCreateInfo);
         newImpl->swapchainImages = newImpl->swapchain.getImages();
 
+        createImageViews(newImpl->swapchainImages, newImpl->swapchainSurfaceFormat, newImpl->swapchainImageViews,
+                         deviceImpl->device);
+
         impl = std::move(newImpl);
 
         return true;
+    }
+
+    /**
+     * @brief Acquires next image index from swapchain
+     *
+     * @return Image index
+     */
+    uint32_t Swapchain::acquireNextImage() {
+        try {
+            auto [result, imageIndex] = impl->swapchain.acquireNextImage(
+                    UINT64_MAX, nullptr, nullptr); // TODO replace first nullptr with semaphore
+
+            if (result == vk::Result::eErrorOutOfDateKHR) {
+                // TODO add recreation of swapchain
+                return 0;
+            }
+
+            return imageIndex;
+        } catch (const vk::SystemError& error) {
+            Logger::error("{}", error.what());
+            return 0;
+        }
     }
 } // namespace Engine
