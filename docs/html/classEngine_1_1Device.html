@@ -95,6 +95,8 @@ $(function(){initNavTree('classEngine_1_1Device.html','','classEngine_1_1Device-
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:DeviceInfo" id="r_DeviceInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a></td></tr>
+<tr class="memitem:SubmitInfo" id="r_SubmitInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1SubmitInfo.html">SubmitInfo</a></td></tr>
+<tr class="memitem:PresentInfo" id="r_PresentInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -109,6 +111,13 @@ Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Device &
 Device &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Device &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a8add1dc26c791998699397be78da85e1" id="r_a8add1dc26c791998699397be78da85e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8add1dc26c791998699397be78da85e1">createDevice</a> (const <a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a> &amp;deviceInfo)</td></tr>
 <tr class="memdesc:a8add1dc26c791998699397be78da85e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
+<tr class="memitem:a9ed303e1fe1a80735aa85a923c1d9640" id="r_a9ed303e1fe1a80735aa85a923c1d9640"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9ed303e1fe1a80735aa85a923c1d9640">submit</a> (const <a class="el" href="structEngine_1_1Device_1_1SubmitInfo.html">SubmitInfo</a> &amp;submitInfo)</td></tr>
+<tr class="memdesc:a9ed303e1fe1a80735aa85a923c1d9640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submits command list to graphics queue.  <br /></td></tr>
+<tr class="memitem:a43eb423bce12c74e23a553c3d0e97796" id="r_a43eb423bce12c74e23a553c3d0e97796"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a43eb423bce12c74e23a553c3d0e97796">present</a> (const <a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a> &amp;presentInfo)</td></tr>
+<tr class="memdesc:a43eb423bce12c74e23a553c3d0e97796"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presents acquired swapchain image.  <br /></td></tr>
+<tr class="memitem:a0e72b8d8d2a24e3d5a9e2d4bd43f388b" id="r_a0e72b8d8d2a24e3d5a9e2d4bd43f388b"><td class="memItemLeft"><a id="a0e72b8d8d2a24e3d5a9e2d4bd43f388b" name="a0e72b8d8d2a24e3d5a9e2d4bd43f388b"></a>
+void&#160;</td><td class="memItemRight"><b>waitIdle</b> ()</td></tr>
+<tr class="memdesc:a0e72b8d8d2a24e3d5a9e2d4bd43f388b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until all submitted work is done. <br /></td></tr>
 <tr class="memitem:a26aa788d77ff9865c9a798a5ce80cc91" id="r_a26aa788d77ff9865c9a798a5ce80cc91"><td class="memItemLeft"><a id="a26aa788d77ff9865c9a798a5ce80cc91" name="a26aa788d77ff9865c9a798a5ce80cc91"></a>
 <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
 <tr class="memitem:ab28d24d54257fda13619b9ba59dc7043" id="r_ab28d24d54257fda13619b9ba59dc7043"><td class="memItemLeft"><a id="ab28d24d54257fda13619b9ba59dc7043" name="ab28d24d54257fda13619b9ba59dc7043"></a>
@@ -118,6 +127,8 @@ const <a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;<
 Friends</h2></td></tr>
 <tr class="memitem:a2420518f1639a43d38fd830ce4de7d3e" id="r_a2420518f1639a43d38fd830ce4de7d3e"><td class="memItemLeft"><a id="a2420518f1639a43d38fd830ce4de7d3e" name="a2420518f1639a43d38fd830ce4de7d3e"></a>
 class&#160;</td><td class="memItemRight"><b>Swapchain</b></td></tr>
+<tr class="memitem:a7a4ba63b8c8ef563c010b950ed024f33" id="r_a7a4ba63b8c8ef563c010b950ed024f33"><td class="memItemLeft"><a id="a7a4ba63b8c8ef563c010b950ed024f33" name="a7a4ba63b8c8ef563c010b950ed024f33"></a>
+class&#160;</td><td class="memItemRight"><b>CommandList</b></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a8add1dc26c791998699397be78da85e1" name="a8add1dc26c791998699397be78da85e1"></a>
@@ -146,6 +157,58 @@ class&#160;</td><td class="memItemRight"><b>Swapchain</b></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>False on failure</dd>
 <dd>
 False on failure </dd></dl>
+
+</div>
+</div>
+<a id="a43eb423bce12c74e23a553c3d0e97796" name="a43eb423bce12c74e23a553c3d0e97796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43eb423bce12c74e23a553c3d0e97796">&#9670;&#160;</a></span>present()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Engine::Device::present </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>presentInfo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Presents acquired swapchain image. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">presentInfo</td><td>Present info </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
+
+</div>
+</div>
+<a id="a9ed303e1fe1a80735aa85a923c1d9640" name="a9ed303e1fe1a80735aa85a923c1d9640"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ed303e1fe1a80735aa85a923c1d9640">&#9670;&#160;</a></span>submit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Engine::Device::submit </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structEngine_1_1Device_1_1SubmitInfo.html">SubmitInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>submitInfo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Submits command list to graphics queue. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">submitInfo</td><td>Submit info </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
 
 </div>
 </div>

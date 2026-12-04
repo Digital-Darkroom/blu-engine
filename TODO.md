@@ -3,7 +3,9 @@
 
 ## Core subsystem
 
-- [ ] Add dynamic library export macro
+- [ ] Logger
+- [ ] Event system
+- [ ] Entity component system
 
 ## RHI subsystem
 
@@ -15,8 +17,8 @@
 - [x] Window surface
 - [x] Swapchain
 - [ ] Graphics pipeline
-- [ ] Command buffers
-- [ ] Rendering and presentation
+- [x] Command buffers
+- [-] Rendering and presentation
 
 ### Vulkan
 
@@ -26,8 +28,8 @@
 - [x] Window surface
 - [x] Swapchain
 - [ ] Graphics pipeline
-- [ ] Command buffers
-- [ ] Rendering and presentation
+- [x] Command buffers
+- [-] Rendering and presentation
 
 ### DirectX 12
 

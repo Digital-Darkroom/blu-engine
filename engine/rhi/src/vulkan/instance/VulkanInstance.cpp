@@ -1,5 +1,4 @@
 #include "vulkan/instance/VulkanInstance.hpp"
-#include <Logger.hpp>
 #include <SDL3/SDL_stdinc.h>
 #include <SDL3/SDL_vulkan.h>
 #include <Window.hpp>
@@ -8,6 +7,7 @@
 #include <cstring>
 #include <device/Device.hpp>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <memory>
 #include <utility>
 #include <vector>

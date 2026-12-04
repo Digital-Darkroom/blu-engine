@@ -18,3 +18,6 @@ test:
 
 package:
 	echo "NOT YET ADDED"
+
+docs:
+	doxygen Doxyfile

@@ -8,6 +8,7 @@ var annotated_dup =
       [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
       [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
       [ "Renderer", "classEngine_1_1Renderer.html", "classEngine_1_1Renderer" ],
+      [ "CommandList", "classEngine_1_1CommandList.html", "classEngine_1_1CommandList" ],
       [ "Device", "classEngine_1_1Device.html", "classEngine_1_1Device" ],
       [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
       [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
