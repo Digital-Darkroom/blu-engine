@@ -37,7 +37,7 @@
 - [x] Physical device
 - [x] Logical device
 - [x] ~~Window surface~~ *DX 12 doesn't use window surface*
-- [ ] Swapchain
+- [x] Swapchain
 - [ ] Graphics pipeline
 - [ ] Command buffers
 - [ ] Rendering and presentation
