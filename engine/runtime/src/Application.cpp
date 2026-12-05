@@ -5,6 +5,10 @@
 #include <log/Logger.hpp>
 #include <mimalloc.h>
 #include <time/StepTimer.hpp>
+#ifdef _WIN32
+#include <mimalloc-new-delete.h>
+#include <mimalloc-override.h>
+#endif
 
 namespace Engine {
     struct Application::Impl {

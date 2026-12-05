@@ -5,11 +5,13 @@
         "glm",
         "tbb",
         "spdlog",
+        "mimalloc",
         {
             "name": "mimalloc",
             "features": [
                 "override"
-            ]
+            ],
+            "platform": "!windows"
         },
         "sdl3",
         {

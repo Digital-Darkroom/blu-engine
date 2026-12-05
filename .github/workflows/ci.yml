@@ -19,35 +19,39 @@ jobs:
         include:
           - os: ubuntu-26.04
             preset: linux-x86_64-vulkan-release
-            triplet: x64-linux-static
+            triplet: x64-linux
 
           - os: ubuntu-26.04-arm
             preset: linux-arm64-vulkan-release
-            triplet: arm64-linux-static
+            triplet: arm64-linux
 
           - os: windows-2025-vs2026
             preset: windows-x86_64-vulkan-release
             triplet: x64-windows-static-md
+            arch: amd64 
 
           - os: windows-11-vs2026-arm
             preset: windows-arm64-vulkan-release
             triplet: arm64-windows-static-md
+            arch: amd64_arm64
           
           - os: windows-2025-vs2026
             preset: windows-x86_64-dx12-release
             triplet: x64-windows-static-md
+            arch: amd64 
 
           - os: windows-11-vs2026-arm
             preset: windows-arm64-dx12-release
             triplet: arm64-windows-static-md
+            arch: amd64_arm64
 
           - os: macos-26-intel
             preset: macos-x86_64-metal-release
-            triplet: x64-osx-static
+            triplet: x64-osx
 
           - os: xcode-27 
             preset: macos-arm64-metal-release
-            triplet: arm64-osx-static
+            triplet: arm64-osx
     
     steps:
       - uses: actions/checkout@v4
@@ -61,6 +65,12 @@ jobs:
           sudo apt-get install -y --no-install-recommends \
             libwayland-dev libx11-dev libxkbcommon-dev libxext-dev libxrandr-dev \
             ninja-build nasm
+
+      - name: Setup MSVC
+        if: runner.os == 'Windows'
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: ${{ matrix.arch }}
 
       - name: Restore vcpkg cache
         uses: actions/cache@v4
