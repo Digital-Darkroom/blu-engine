@@ -1,0 +1,109 @@
+name: ci
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+env:
+  VCPKG_ROOT: ${{ github.workspace }}/vcpkg
+  VCPKG_BINARY_SOURCES: "clear;files,${{ github.workspace }}/vcpkg-cache,readwrite"
+
+jobs:
+  build:
+    name: ${{ matrix.preset }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-26.04
+            preset: linux-x86_64-vulkan-release
+            triplet: x64-linux-static
+
+          - os: ubuntu-26.04-arm
+            preset: linux-arm64-vulkan-release
+            triplet: arm64-linux-static
+
+          - os: windows-2025-vs2026
+            preset: windows-x86_64-vulkan-release
+            triplet: x64-windows-static-md
+
+          - os: windows-11-vs2026-arm
+            preset: windows-arm64-vulkan-release
+            triplet: arm64-windows-static-md
+          
+          - os: windows-2025-vs2026
+            preset: windows-x86_64-dx12-release
+            triplet: x64-windows-static-md
+
+          - os: windows-11-vs2026-arm
+            preset: windows-arm64-dx12-release
+            triplet: arm64-windows-static-md
+
+          - os: macos-26-intel
+            preset: macos-x86_64-metal-release
+            triplet: x64-osx-static
+
+          - os: xcode-27 
+            preset: macos-arm64-metal-release
+            triplet: arm64-osx-static
+    
+    steps:
+      - uses: action/checkout@v4
+        with: 
+          submodules: recursive
+
+      - name: Restore vcpkg cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ env.VCPKG_ROOT }}/installed
+            ${{ github.workspace }}/vcpkg-cache
+          key: vcpkg-${{ matrix.triplet }}-${{ hashFiles('vcpkg.json') }}
+          restore-keys: vcpkg-${{ matrix.triplet }}-
+      
+      - name: Bootstrap vcpkg
+        shell: bash
+        run: |
+          "$VCPKG_ROOT/bootstrap-vcpkg.sh" -disableMetrics
+
+      - name: Configure
+        run: cmake --preset ${{ matrix.preset }} -DVCPKG_TARGET_TRIPLET=${{ matrix.triplet }}
+
+      - name: Build
+        run: cmake --build --preset ${{ matrix.preset }}
+
+      - name: Package
+        shell: bash
+        run: |
+            PREFIX=build/stage/bluEngine-${{ matrix.preset }}
+            cmake --install build/${{ matrix.preset }} --prefix "$PREFIX"
+            mkdir -p build/dist
+            cd build/stage
+            cmake -E tar czf "../dist/bluEngine-${{ matrix.preset }}.tar.gz" \
+              --format=gnutar "bluEngine-${{ matrix.preset }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bluEngine-${{ matrix.preset }}
+          path: build/dist/*.tar.gz
+          retention-days: 14
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/*.tar.gz
+          generate_release_notes: true
+          draft: true

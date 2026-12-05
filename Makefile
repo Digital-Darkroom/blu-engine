@@ -17,7 +17,11 @@ test:
 	echo "NOT YET ADDED"
 
 package:
-	echo "NOT YET ADDED"
+	cmake --install build/$(PRESET) --prefix build/stage/bluEngine-$(PRESET)
+
+	mkdir -p build/dist
+
+	tar -C build/stage -czf build/dist/bluEngine-$(PRESET).tar.gz bluEngine-$(PRESET)	
 
 docs:
 	doxygen Doxyfile
