@@ -12,7 +12,7 @@ jobs:
   build:
     name: ${{ matrix.preset }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 90
+    timeout-minutes: 20 
     strategy:
       fail-fast: false
       matrix:
@@ -53,6 +53,14 @@ jobs:
       - uses: action/checkout@v4
         with: 
           submodules: recursive
+
+      - name: Install build deps
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libwayland-dev libx11-dev libxkbcommon-dev libxext-dev libxrandr-dev \
+            ninja-build nasm
 
       - name: Restore vcpkg cache
         uses: actions/cache@v4
