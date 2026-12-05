@@ -1,12 +1,13 @@
 #pragma once
 
 #include <cstdint>
-#include <device/Device.hpp>
-#include <display/Swapchain.hpp>
 #include <glm/vec4.hpp>
 #include <memory>
 
 namespace Engine {
+    class Swapchain;
+    class Device;
+
     class CommandList {
         friend class Device;
 
@@ -19,7 +20,7 @@ namespace Engine {
         };
 
         struct RenderingInfo {
-            Swapchain* swapchain = nullptr;
+            Swapchain& swapchain;
             uint32_t imageIndex = 0;
             glm::vec4 clearColor;
         };
@@ -35,6 +36,15 @@ namespace Engine {
         std::unique_ptr<Impl> impl;
 
     public:
+        CommandList();
+
+        ~CommandList();
+
+        CommandList(const CommandList&) = delete;
+        CommandList& operator=(const CommandList&) = delete;
+        CommandList(CommandList&&) = delete;
+        CommandList& operator=(CommandList&&) = delete;
+
         bool createCommandList(const CommandListInfo& commandListInfo);
 
         void begin();

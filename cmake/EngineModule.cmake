@@ -11,7 +11,8 @@ function(engine_add_module name)
   add_library(engine::${name} ALIAS engine_${name})
 
   target_include_directories(engine_${name}
-    PUBLIC  ${CMAKE_CURRENT_SOURCE_DIR}/include
+    PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+    PUBLIC $<INSTALL_INTERFACE:include> 
     PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
   if(M_PUBLIC_DEPS)
@@ -19,5 +20,17 @@ function(engine_add_module name)
   endif()
   if(M_PRIVATE_DEPS)
     target_link_libraries(engine_${name} PRIVATE ${M_PRIVATE_DEPS})
+  endif()
+
+  if(NOT CMAKE_BUILD_TYPE STREQUAL "Debug")
+    install(TARGETS engine_${name}
+      EXPORT bluEngineTargets
+      ARCHIVE DESTINATION lib
+      LIBRARY DESTINATION lib
+      RUNTIME DESTINATION bin
+      INCLUDES DESTINATION include
+    )
+
+    install(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/include/ DESTINATION include)
   endif()
 endfunction()

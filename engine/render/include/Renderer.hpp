@@ -2,14 +2,14 @@
 
 #include <cstdint>
 #include <memory>
-
-#define FRAMES_IN_FLIGHT 3
+#include <vector>
 
 namespace Engine {
     class Instance;
     class Device;
     class Window;
     class Swapchain;
+    class CommandList;
 
     class Renderer {
     public:
@@ -25,6 +25,8 @@ namespace Engine {
         std::unique_ptr<Instance> instance;
         std::unique_ptr<Device> device;
         std::unique_ptr<Swapchain> swapChain;
+        std::vector<std::unique_ptr<CommandList>> commandLists;
+        uint32_t frameIndex = 0;
 
     public:
         Renderer();

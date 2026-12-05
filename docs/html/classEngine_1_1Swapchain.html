@@ -108,7 +108,7 @@ Swapchain &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Swapc
 <tr class="memitem:a5ef4630ff8fb5c26b9e13052f63384b3" id="r_a5ef4630ff8fb5c26b9e13052f63384b3"><td class="memItemLeft"><a id="a5ef4630ff8fb5c26b9e13052f63384b3" name="a5ef4630ff8fb5c26b9e13052f63384b3"></a>
 Swapchain &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Swapchain &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a07e9f4eb761983a8d2c9e41c6fe38307" id="r_a07e9f4eb761983a8d2c9e41c6fe38307"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a07e9f4eb761983a8d2c9e41c6fe38307">createSwapchain</a> (const <a class="el" href="structEngine_1_1Swapchain_1_1SwapchainInfo.html">SwapchainInfo</a> &amp;swapchainInfo)</td></tr>
-<tr class="memdesc:a07e9f4eb761983a8d2c9e41c6fe38307"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan swapchain.  <br /></td></tr>
+<tr class="memdesc:a07e9f4eb761983a8d2c9e41c6fe38307"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DX12 swapchain.  <br /></td></tr>
 <tr class="memitem:ae375063d1475592acf8b445eaecaea26" id="r_ae375063d1475592acf8b445eaecaea26"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae375063d1475592acf8b445eaecaea26">acquireNextImage</a> ()</td></tr>
 <tr class="memdesc:ae375063d1475592acf8b445eaecaea26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires next image index from swapchain.  <br /></td></tr>
 <tr class="memitem:a41beb8ba458becbdfba1ab04015de63d" id="r_a41beb8ba458becbdfba1ab04015de63d"><td class="memItemLeft"><a id="a41beb8ba458becbdfba1ab04015de63d" name="a41beb8ba458becbdfba1ab04015de63d"></a>
@@ -159,7 +159,8 @@ class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Creates Vulkan swapchain. </p>
+<p>Creates DX12 swapchain. </p>
+<p>Creates Vulkan swapchain.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">swapchainInfo</td><td><a class="el" href="classEngine_1_1Swapchain.html">Swapchain</a> create info </td></tr>
@@ -172,6 +173,7 @@ class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li>engine/rhi/include/display/<a class="el" href="Swapchain_8hpp_source.html">Swapchain.hpp</a></li>
+<li>engine/rhi/src/dx12/display/<b>Dx12Swapchain.cpp</b></li>
 <li>engine/rhi/src/vulkan/display/<b>VulkanSwapchain.cpp</b></li>
 </ul>
 </div><!-- contents -->

@@ -1,10 +1,13 @@
 #include "vulkan/device/VulkanDevice.hpp"
+#include <algorithm>
 #include <cstdint>
+#include <cstring>
 #include <device/Device.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
 #include <map>
 #include <memory>
+#include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "command/CommandList.hpp"
 #include "display/Swapchain.hpp"
@@ -15,6 +18,14 @@
 
 namespace Engine {
     namespace {
+        bool hasExtension(const vk::raii::PhysicalDevice& device, const char* name) {
+            const auto availableExtensions = device.enumerateDeviceExtensionProperties();
+
+            return std::ranges::any_of(availableExtensions, [name](const vk::ExtensionProperties& extensionProperties) {
+                return strcmp(extensionProperties.extensionName, name) == 0;
+            });
+        }
+
         bool isSuitable(vk::raii::PhysicalDevice const& device) {
             bool supportsVulkan1_4 = device.getProperties().apiVersion >= vk::ApiVersion14;
 
@@ -26,14 +37,9 @@ namespace Engine {
 
             std::vector<const char*> requiredDeviceExtensions = {vk::KHRSwapchainExtensionName};
 
-            auto availableExtensions = device.enumerateDeviceExtensionProperties();
-
-            bool supportsAllRequiredExtensions = std::ranges::all_of(
-                    requiredDeviceExtensions, [&availableExtensions](auto const& requiredDeviceExtension) {
-                        return std::ranges::any_of(
-                                availableExtensions, [requiredDeviceExtension](auto const& availableDeviceExtension) {
-                                    return strcmp(availableDeviceExtension.extensionName, requiredDeviceExtension) == 0;
-                                });
+            bool supportsAllRequiredExtensions =
+                    std::ranges::all_of(requiredDeviceExtensions, [&device](auto const& requiredDeviceExtension) {
+                        return hasExtension(device, requiredDeviceExtension);
                     });
 
             auto features =
@@ -138,6 +144,14 @@ namespace Engine {
                                         {.extendedDynamicState = true}};
 
                 std::vector<const char*> requiredDeviceExtension = {vk::KHRSwapchainExtensionName};
+
+                deviceImpl->hasSwapchainColorSpace =
+                        hasExtension(deviceImpl->physicalDevice, vk::EXTSwapchainColorSpaceExtensionName);
+
+                if (deviceImpl->hasSwapchainColorSpace)
+                    requiredDeviceExtension.push_back(vk::EXTSwapchainColorSpaceExtensionName);
+                else
+                    Logger::warn("Swapchain colorspace extension not available; wide-gamut formats disabled");
 
                 vk::DeviceCreateInfo deviceCreateInfo{.pNext = &featureChain.get<vk::PhysicalDeviceFeatures2>(),
                                                       .queueCreateInfoCount = 1,

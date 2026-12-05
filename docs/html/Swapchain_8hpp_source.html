@@ -93,7 +93,7 @@ $(function(){initNavTree('Swapchain_8hpp_source.html','',''); });
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;command/CommandList.hpp&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span>Engine {</div>
@@ -143,10 +143,10 @@ $(function(){initNavTree('Swapchain_8hpp_source.html','',''); });
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>} <span class="comment">// namespace Engine</span></div>
 <div class="ttc" id="aclassEngine_1_1Device_html"><div class="ttname"><a href="classEngine_1_1Device.html">Engine::Device</a></div><div class="ttdef"><b>Definition</b> Device.hpp:9</div></div>
 <div class="ttc" id="aclassEngine_1_1Instance_html"><div class="ttname"><a href="classEngine_1_1Instance.html">Engine::Instance</a></div><div class="ttdef"><b>Definition</b> Instance.hpp:9</div></div>
-<div class="ttc" id="aclassEngine_1_1Swapchain_html_a07e9f4eb761983a8d2c9e41c6fe38307"><div class="ttname"><a href="classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307">Engine::Swapchain::createSwapchain</a></div><div class="ttdeci">bool createSwapchain(const SwapchainInfo &amp;swapchainInfo)</div><div class="ttdoc">Creates Vulkan swapchain.</div><div class="ttdef"><b>Definition</b> VulkanSwapchain.cpp:119</div></div>
+<div class="ttc" id="aclassEngine_1_1Swapchain_html_a07e9f4eb761983a8d2c9e41c6fe38307"><div class="ttname"><a href="classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307">Engine::Swapchain::createSwapchain</a></div><div class="ttdeci">bool createSwapchain(const SwapchainInfo &amp;swapchainInfo)</div><div class="ttdoc">Creates DX12 swapchain.</div><div class="ttdef"><b>Definition</b> Dx12Swapchain.cpp:49</div></div>
 <div class="ttc" id="aclassEngine_1_1Swapchain_html_ae375063d1475592acf8b445eaecaea26"><div class="ttname"><a href="classEngine_1_1Swapchain.html#ae375063d1475592acf8b445eaecaea26">Engine::Swapchain::acquireNextImage</a></div><div class="ttdeci">uint32_t acquireNextImage()</div><div class="ttdoc">Acquires next image index from swapchain.</div><div class="ttdef"><b>Definition</b> VulkanSwapchain.cpp:170</div></div>
 <div class="ttc" id="aclassEngine_1_1Window_html"><div class="ttname"><a href="classEngine_1_1Window.html">Engine::Window</a></div><div class="ttdef"><b>Definition</b> Window.hpp:9</div></div>
-<div class="ttc" id="astructEngine_1_1Swapchain_1_1Impl_html"><div class="ttname"><a href="structEngine_1_1Swapchain_1_1Impl.html">Engine::Swapchain::Impl</a></div><div class="ttdef"><b>Definition</b> VulkanSwapchain.hpp:10</div></div>
+<div class="ttc" id="astructEngine_1_1Swapchain_1_1Impl_html"><div class="ttname"><a href="structEngine_1_1Swapchain_1_1Impl.html">Engine::Swapchain::Impl</a></div><div class="ttdef"><b>Definition</b> Dx12Swapchain.hpp:10</div></div>
 <div class="ttc" id="astructEngine_1_1Swapchain_1_1SwapchainInfo_html"><div class="ttname"><a href="structEngine_1_1Swapchain_1_1SwapchainInfo.html">Engine::Swapchain::SwapchainInfo</a></div><div class="ttdef"><b>Definition</b> Swapchain.hpp:16</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

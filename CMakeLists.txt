@@ -23,7 +23,7 @@ file(CREATE_LINK
 set(ENGINE_RHI "vulkan" CACHE STRING "graphics backend")
 set_property(CACHE ENGINE_RHI PROPERTY STRINGS dx12 vulkan metal)
 option(ENGINE_SHARED_MODULES "Build modules as shared libraries" OFF)
-option(ENGINE_BUILD_EDITOR "Build the editor" ON)
+option(ENGINE_BUILD_EXAMPLES "Build example program(s)" OFF)
 
 include(EngineModule)
 include(Dependencies)
@@ -45,5 +45,10 @@ add_subdirectory(engine/render)
 # add_subdirectory(engine/assets)
 add_subdirectory(engine/platform)
 add_subdirectory(engine/runtime)
-# add_subdirectory(editor)
-add_subdirectory(applications/mx-simulator)
+
+if(ENGINE_BUILD_EXAMPLES)
+    add_subdirectory(examples)
+endif()
+
+include(Packaging)
+

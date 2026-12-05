@@ -2,10 +2,10 @@
 
 #include <Application.hpp>
 
-class MXSimApplication : public Engine::Application {
+class ExampleApplication : public Engine::Application {
 public:
-    explicit MXSimApplication() :
-        Engine::Application({.title = ("MX Simulator"),
+    explicit ExampleApplication() :
+        Engine::Application({.title = "Test",
                              .versionMajor = VERSION_MAJOR,
                              .versionMinor = VERSION_MINOR,
                              .versionPatch = VERSION_PATCH}) {}

@@ -1,6 +1,6 @@
 PRESET ?= default
 
-.PHONY: all configure build clean test package
+.PHONY: all configure build clean test package docs
 
 all: configure build
 

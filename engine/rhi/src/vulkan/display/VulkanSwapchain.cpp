@@ -15,7 +15,8 @@
 
 namespace Engine {
     namespace {
-        vk::SurfaceFormatKHR chooseSurfaceFormat(const std::vector<vk::SurfaceFormatKHR>& availableFormats) {
+        vk::SurfaceFormatKHR chooseSurfaceFormat(bool hasSwapchainColorSpace,
+                                                 const std::vector<vk::SurfaceFormatKHR>& availableFormats) {
             auto pick = [&](vk::Format format, vk::ColorSpaceKHR colorSpaceKhr) {
                 for (const auto& f: availableFormats) {
                     if (f.format == format && f.colorSpace == colorSpaceKhr)
@@ -25,23 +26,22 @@ namespace Engine {
                 return std::optional<vk::SurfaceFormatKHR>();
             };
 
-            if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eBt2020LinearEXT))
-                return *f;
+            if (hasSwapchainColorSpace) {
+                if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eBt2020LinearEXT))
+                    return *f;
 
-            if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eDisplayNativeAMD))
-                return *f;
+                if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eDisplayNativeAMD))
+                    return *f;
 
-            if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10St2084EXT))
-                return *f;
+                if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10St2084EXT))
+                    return *f;
 
-            if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10HlgEXT))
-                return *f;
+                if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10HlgEXT))
+                    return *f;
 
-            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eDisplayP3NonlinearEXT))
-                return *f;
-
-            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eExtendedSrgbNonlinearEXT))
-                return *f;
+                if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eDisplayP3NonlinearEXT))
+                    return *f;
+            }
 
             if (auto f = pick(vk::Format::eB8G8R8A8Srgb, vk::ColorSpaceKHR::eSrgbNonlinear))
                 return *f;
@@ -134,7 +134,7 @@ namespace Engine {
 
         uint32_t minImageCount = chooseMinImageCount(surfaceCapabilities);
 
-        newImpl->swapchainSurfaceFormat = chooseSurfaceFormat(availableFormats);
+        newImpl->swapchainSurfaceFormat = chooseSurfaceFormat(deviceImpl->hasSwapchainColorSpace, availableFormats);
 
         vk::SwapchainCreateInfoKHR swapChainCreateInfo{
                 .surface = instanceImpl->surface,

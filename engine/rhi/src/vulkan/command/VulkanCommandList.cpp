@@ -33,6 +33,10 @@ namespace Engine {
         }
     } // namespace
 
+    CommandList::CommandList() = default;
+
+    CommandList::~CommandList() = default;
+
     /**
      * @brief Creates Vulkan command pool and buffer
      *
@@ -87,9 +91,9 @@ namespace Engine {
      * @param renderingInfo Rendering info
      */
     void CommandList::beginRendering(const RenderingInfo& renderingInfo) {
-        const Swapchain::Impl* swapchainImpl = renderingInfo.swapchain->getImpl();
+        const Swapchain::Impl* swapchainImpl = renderingInfo.swapchain.getImpl();
 
-        impl->currentSwapChain = renderingInfo.swapchain;
+        impl->currentSwapChain = &renderingInfo.swapchain;
         impl->currentImageIndex = renderingInfo.imageIndex;
 
         const vk::Image image = swapchainImpl->swapchainImages[renderingInfo.imageIndex];
