@@ -12,7 +12,7 @@ jobs:
   build:
     name: ${{ matrix.preset }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 20 
+    timeout-minutes: 90 
     strategy:
       fail-fast: false
       matrix:
@@ -50,7 +50,7 @@ jobs:
             triplet: arm64-osx-static
     
     steps:
-      - uses: action/checkout@v4
+      - uses: actions/checkout@v4
         with: 
           submodules: recursive
 
