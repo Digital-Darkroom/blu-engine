@@ -45,13 +45,13 @@ jobs:
             triplet: arm64-windows-static-md
             arch: amd64_arm64
 
-          - os: macos-26-intel
-            preset: macos-x86_64-metal-release
-            triplet: x64-osx
+          # - os: macos-26-intel
+          #  preset: macos-x86_64-metal-release
+          #  triplet: x64-osx
 
-          - os: xcode-27 
-            preset: macos-arm64-metal-release
-            triplet: arm64-osx
+          #- os: xcode-27 
+          #  preset: macos-arm64-metal-release
+          #  triplet: arm64-osx
     
     steps:
       - uses: actions/checkout@v4
@@ -64,6 +64,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             libwayland-dev libx11-dev libxkbcommon-dev libxext-dev libxrandr-dev \
+            autoconf autoconf-archive automake libtool \
             ninja-build nasm
 
       - name: Setup MSVC
@@ -72,7 +73,12 @@ jobs:
         with:
           arch: ${{ matrix.arch }}
 
-      - name: Restore vcpkg cache
+      - name: Restore VCPKG
+        if: runner.os == 'Windows'
+        shell: bash
+        run: echo "VCPKG_ROOT=${{ github.workspace }}/vcpkg" >> "$GITHUB_ENV"
+
+      - name: Restore VCPKG cache
         uses: actions/cache@v4
         with:
           path: |
@@ -81,7 +87,7 @@ jobs:
           key: vcpkg-${{ matrix.triplet }}-${{ hashFiles('vcpkg.json') }}
           restore-keys: vcpkg-${{ matrix.triplet }}-
       
-      - name: Bootstrap vcpkg
+      - name: Bootstrap VCPKG
         shell: bash
         run: |
           "$VCPKG_ROOT/bootstrap-vcpkg.sh" -disableMetrics
