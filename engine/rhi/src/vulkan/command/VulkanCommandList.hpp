@@ -6,8 +6,8 @@
 
 namespace Engine {
     struct CommandList::Impl {
-        vk::raii::CommandBuffer commandBuffer = nullptr;
         vk::raii::CommandPool commandPool = nullptr;
+        vk::raii::CommandBuffer commandBuffer = nullptr;
         Swapchain* currentSwapChain = nullptr;
         uint32_t currentImageIndex = 0;
     };

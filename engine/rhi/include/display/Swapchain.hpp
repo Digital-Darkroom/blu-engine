@@ -1,12 +1,14 @@
 #pragma once
 
 #include <cstdint>
+#include <display/Semaphore.hpp>
 #include <memory>
 
 namespace Engine {
     class Device;
     class Window;
     class Instance;
+    class Semaphore;
 
     class Swapchain {
         friend class CommandList;
@@ -18,6 +20,10 @@ namespace Engine {
             Instance& instance;
             Window& window;
             bool vsync = false;
+        };
+
+        struct AcquireIndexInfo {
+            Semaphore& imageAvailableSemaphore;
         };
 
     private:
@@ -37,7 +43,7 @@ namespace Engine {
 
         bool createSwapchain(const SwapchainInfo& swapchainInfo);
 
-        uint32_t acquireNextImage();
+        uint32_t acquireNextImage(const AcquireIndexInfo& acquireIndexInfo);
 
         Impl* getImpl() { return impl.get(); }
 

@@ -1,10 +1,12 @@
 #include <Renderer.hpp>
 #include <command/CommandList.hpp>
 #include <device/Device.hpp>
+#include <display/Semaphore.hpp>
 #include <display/Swapchain.hpp>
 #include <glm/ext/vector_float4.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
+#include <utility>
 
 namespace Engine {
     inline static constexpr const uint32_t FRAMES_IN_FLIGHT = 3;
@@ -33,7 +35,11 @@ namespace Engine {
             return false;
 
         commandLists.clear();
-        commandLists.resize(FRAMES_IN_FLIGHT);
+        presentCompleteSemaphores.clear();
+        renderFinishedSemaphores.clear();
+        commandLists.reserve(FRAMES_IN_FLIGHT);
+        presentCompleteSemaphores.reserve(FRAMES_IN_FLIGHT);
+        renderFinishedSemaphores.reserve(FRAMES_IN_FLIGHT);
 
         for (uint32_t i = 0; i < FRAMES_IN_FLIGHT; i++) {
             auto commandList = std::make_unique<CommandList>();
@@ -42,6 +48,20 @@ namespace Engine {
                 return false;
 
             commandLists.push_back(std::move(commandList));
+
+            auto presentCompleteSemaphore = std::make_unique<Semaphore>();
+
+            if (!presentCompleteSemaphore->createSemaphore({.device = *device}))
+                return false;
+
+            presentCompleteSemaphores.push_back(std::move(presentCompleteSemaphore));
+
+            auto renderFinishedSemaphore = std::make_unique<Semaphore>();
+
+            if (!renderFinishedSemaphore->createSemaphore({.device = *device}))
+                return false;
+
+            renderFinishedSemaphores.push_back(std::move(renderFinishedSemaphore));
         }
 
         return true;
@@ -54,7 +74,8 @@ namespace Engine {
 
         // reset in flight fences
 
-        uint32_t imageIndex = swapChain->acquireNextImage(); // add frame finished semaphore
+        uint32_t imageIndex = swapChain->acquireNextImage(
+                {.imageAvailableSemaphore = *presentCompleteSemaphores[frameIndex]}); // add frame finished semaphore
 
         commandLists[frameIndex]->begin();
 
@@ -65,10 +86,18 @@ namespace Engine {
 
         commandLists[frameIndex]->end();
 
-        device->submit({.commandList = *commandLists[frameIndex]});
+        device->submit({.commandList = *commandLists[frameIndex],
+                        .waitSemaphore = *presentCompleteSemaphores[frameIndex],
+                        .signalSemaphore = *renderFinishedSemaphores[frameIndex]});
 
-        device->present({.swapchain = *swapChain, .imageIndex = imageIndex});
+        device->present({.swapchain = *swapChain,
+                         .waitSemaphore = *renderFinishedSemaphores[frameIndex],
+                         .imageIndex = imageIndex});
+
+        device->waitIdle(); // TODO remove when in flight fences are finished
 
         frameIndex = (frameIndex + 1) % FRAMES_IN_FLIGHT;
     }
+
+    void Renderer::cleanUp() {}
 } // namespace Engine

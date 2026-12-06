@@ -79,7 +79,6 @@ namespace Engine {
         }
 
         shutdown();
-        impl->platform.cleanUp();
         Logger::shutdown();
 
         return 0;

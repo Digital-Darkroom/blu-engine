@@ -10,8 +10,8 @@
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
+#include "vulkan/display/VulkanSemaphore.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
-#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -167,13 +167,15 @@ namespace Engine {
      *
      * @return Image index
      */
-    uint32_t Swapchain::acquireNextImage() {
+    uint32_t Swapchain::acquireNextImage(const AcquireIndexInfo& acquireIndexInfo) {
         try {
             auto [result, imageIndex] = impl->swapchain.acquireNextImage(
-                    UINT64_MAX, nullptr, nullptr); // TODO replace first nullptr with semaphore
+                    UINT64_MAX, acquireIndexInfo.imageAvailableSemaphore.getImpl()->semaphore,
+                    nullptr); // TODO replace first nullptr with semaphore
 
             if (result == vk::Result::eErrorOutOfDateKHR) {
                 // TODO add recreation of swapchain
+
                 return 0;
             }
 

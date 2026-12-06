@@ -1,6 +1,8 @@
 #pragma once
 
 #include <command/CommandList.hpp>
+#include <display/Fence.hpp>
+#include <display/Semaphore.hpp>
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
@@ -9,6 +11,8 @@ namespace Engine {
     class Device {
         friend class Swapchain;
         friend class CommandList;
+        friend class Semaphore;
+        friend class Fence;
 
     public:
         struct DeviceInfo {
@@ -17,10 +21,13 @@ namespace Engine {
 
         struct SubmitInfo {
             CommandList& commandList;
+            Semaphore& waitSemaphore;
+            Semaphore& signalSemaphore;
         };
 
         struct PresentInfo {
             Swapchain& swapchain;
+            Semaphore& waitSemaphore;
             uint32_t imageIndex;
         };
 

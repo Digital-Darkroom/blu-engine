@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['renderer_0',['Renderer',['../classEngine_1_1Renderer.html',1,'Engine']]],
-  ['renderinginfo_1',['RenderingInfo',['../structEngine_1_1CommandList_1_1RenderingInfo.html',1,'Engine::CommandList']]],
-  ['reset_2',['reset',['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer']]]
+  ['platform_0',['Platform',['../classEngine_1_1Platform.html',1,'Engine']]],
+  ['pollevents_1',['pollEvents',['../classEngine_1_1Platform.html#a13509fd960d948f3e74c958752af71c8',1,'Engine::Platform']]],
+  ['present_2',['present',['../classEngine_1_1Device.html#a43eb423bce12c74e23a553c3d0e97796',1,'Engine::Device']]],
+  ['presentinfo_3',['PresentInfo',['../structEngine_1_1Device_1_1PresentInfo.html',1,'Engine::Device']]]
 ];

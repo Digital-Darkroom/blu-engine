@@ -10,8 +10,10 @@
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "command/CommandList.hpp"
+#include "display/Semaphore.hpp"
 #include "display/Swapchain.hpp"
 #include "vulkan/command/VulkanCommandList.hpp"
+#include "vulkan/display/VulkanSemaphore.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
 #include "vulkan/vulkan.hpp"
@@ -184,13 +186,25 @@ namespace Engine {
      */
     bool Device::submit(const SubmitInfo& submitInfo) {
         const CommandList::Impl* commandListImpl = submitInfo.commandList.getImpl();
+        const Semaphore::Impl* waitSemaphoreImpl = submitInfo.waitSemaphore.getImpl();
+        const Semaphore::Impl* signalSemaphoreImpl = submitInfo.signalSemaphore.getImpl();
 
         try {
             vk::CommandBuffer commandBuffer = *commandListImpl->commandBuffer;
+            vk::Semaphore waitSemaphore = *waitSemaphoreImpl->semaphore;
+            vk::Semaphore signalSemaphore = *signalSemaphoreImpl->semaphore;
 
-            vk::SubmitInfo submitInfo{.commandBufferCount = 1, .pCommandBuffers = &commandBuffer};
+            vk::PipelineStageFlags waitStage = vk::PipelineStageFlagBits::eColorAttachmentOutput;
 
-            impl->graphicsQueue.submit(submitInfo, nullptr);
+            vk::SubmitInfo vkSubmitInfo{.waitSemaphoreCount = 1,
+                                        .pWaitSemaphores = &waitSemaphore,
+                                        .pWaitDstStageMask = &waitStage,
+                                        .commandBufferCount = 1,
+                                        .pCommandBuffers = &commandBuffer,
+                                        .signalSemaphoreCount = 1,
+                                        .pSignalSemaphores = &signalSemaphore};
+
+            impl->graphicsQueue.submit(vkSubmitInfo, nullptr); // pass in flight fence
             return true;
         } catch (const vk::SystemError& error) {
             Logger::error("{}", error.what());
@@ -206,12 +220,17 @@ namespace Engine {
      */
     bool Device::present(const PresentInfo& presentInfo) {
         const Swapchain::Impl* swapchainImpl = presentInfo.swapchain.getImpl();
+        const Semaphore::Impl* semaphoreImpl = presentInfo.waitSemaphore.getImpl();
 
         try {
             vk::SwapchainKHR swapchain = *swapchainImpl->swapchain;
+            vk::Semaphore waitSemaphore = *semaphoreImpl->semaphore;
 
-            vk::PresentInfoKHR presentInfoKHR{
-                    .swapchainCount = 1, .pSwapchains = &swapchain, .pImageIndices = &presentInfo.imageIndex};
+            vk::PresentInfoKHR presentInfoKHR{.waitSemaphoreCount = 1,
+                                              .pWaitSemaphores = &waitSemaphore,
+                                              .swapchainCount = 1,
+                                              .pSwapchains = &swapchain,
+                                              .pImageIndices = &presentInfo.imageIndex};
 
             const vk::Result result = impl->graphicsQueue.presentKHR(presentInfoKHR);
 

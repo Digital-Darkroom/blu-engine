@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['platform_0',['Platform',['../classEngine_1_1Platform.html',1,'Engine']]],
-  ['pollevents_1',['pollEvents',['../classEngine_1_1Platform.html#a13509fd960d948f3e74c958752af71c8',1,'Engine::Platform']]],
-  ['present_2',['present',['../classEngine_1_1Device.html#a43eb423bce12c74e23a553c3d0e97796',1,'Engine::Device']]],
-  ['presentinfo_3',['PresentInfo',['../structEngine_1_1Device_1_1PresentInfo.html',1,'Engine::Device']]]
+  ['impl_0',['Impl',['../structEngine_1_1Application_1_1Impl.html',1,'Engine::Application::Impl'],['../structEngine_1_1CommandList_1_1Impl.html',1,'Engine::CommandList::Impl'],['../structEngine_1_1Device_1_1Impl.html',1,'Engine::Device::Impl'],['../structEngine_1_1Instance_1_1Impl.html',1,'Engine::Instance::Impl'],['../structEngine_1_1Semaphore_1_1Impl.html',1,'Engine::Semaphore::Impl'],['../structEngine_1_1Swapchain_1_1Impl.html',1,'Engine::Swapchain::Impl']]],
+  ['init_1',['init',['../classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919',1,'Engine::Platform::init()'],['../classEngine_1_1Window.html#a835b2d5c255624ede4c56fd9dd25231d',1,'Engine::Window::init()']]],
+  ['instance_2',['Instance',['../classEngine_1_1Instance.html',1,'Engine']]],
+  ['instanceinfo_3',['InstanceInfo',['../structEngine_1_1Instance_1_1InstanceInfo.html',1,'Engine::Instance']]]
 ];

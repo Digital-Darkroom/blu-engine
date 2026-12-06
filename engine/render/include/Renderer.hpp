@@ -10,6 +10,8 @@ namespace Engine {
     class Window;
     class Swapchain;
     class CommandList;
+    class Semaphore;
+    class Fence;
 
     class Renderer {
     public:
@@ -25,6 +27,9 @@ namespace Engine {
         std::unique_ptr<Instance> instance;
         std::unique_ptr<Device> device;
         std::unique_ptr<Swapchain> swapChain;
+        // std::vector<std::unique_ptr<Fence>> inFlightFences;
+        std::vector<std::unique_ptr<Semaphore>> presentCompleteSemaphores;
+        std::vector<std::unique_ptr<Semaphore>> renderFinishedSemaphores;
         std::vector<std::unique_ptr<CommandList>> commandLists;
         uint32_t frameIndex = 0;
 
@@ -40,5 +45,6 @@ namespace Engine {
         bool init(const Config& config);
         void syncScene();
         void renderFrame();
+        void cleanUp();
     };
 } // namespace Engine

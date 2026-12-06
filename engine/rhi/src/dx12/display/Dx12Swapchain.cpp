@@ -1,5 +1,4 @@
 #include "dx12/display/Dx12Swapchain.hpp"
-#include <Logger.hpp>
 #include <SDL3/SDL_properties.h>
 #include <SDL3/SDL_video.h>
 #include <Window.hpp>
@@ -13,6 +12,7 @@
 #include <dxgicommon.h>
 #include <dxgiformat.h>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <memory>
 #include <minwindef.h>
 #include <tuple>

@@ -7,5 +7,6 @@ var searchData=
   ['createcommandlist_4',['createCommandList',['../classEngine_1_1CommandList.html#a8b197de056a7872e83576856a3e6d6f5',1,'Engine::CommandList']]],
   ['createdevice_5',['createDevice',['../classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1',1,'Engine::Device']]],
   ['createinstance_6',['createInstance',['../classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87',1,'Engine::Instance']]],
-  ['createswapchain_7',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]]
+  ['createsemaphore_7',['createSemaphore',['../classEngine_1_1Semaphore.html#aa040c9f40a9ed2ba96e50d5d524e91ba',1,'Engine::Semaphore']]],
+  ['createswapchain_8',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]]
 ];

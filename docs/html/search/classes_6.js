@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['steptimer_0',['StepTimer',['../classEngine_1_1StepTimer.html',1,'Engine']]],
-  ['submitinfo_1',['SubmitInfo',['../structEngine_1_1Device_1_1SubmitInfo.html',1,'Engine::Device']]],
-  ['swapchain_2',['Swapchain',['../classEngine_1_1Swapchain.html',1,'Engine']]],
-  ['swapchaininfo_3',['SwapchainInfo',['../structEngine_1_1Swapchain_1_1SwapchainInfo.html',1,'Engine::Swapchain']]]
+  ['renderer_0',['Renderer',['../classEngine_1_1Renderer.html',1,'Engine']]],
+  ['renderinginfo_1',['RenderingInfo',['../structEngine_1_1CommandList_1_1RenderingInfo.html',1,'Engine::CommandList']]]
 ];

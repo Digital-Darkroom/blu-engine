@@ -24,6 +24,8 @@ namespace Engine {
     public:
         explicit Window(const Config& config) : config(config) {}
 
+        ~Window() { cleanUp(); }
+
         bool init();
 
         void cleanUp();

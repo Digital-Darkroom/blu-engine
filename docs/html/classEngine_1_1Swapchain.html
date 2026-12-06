@@ -95,6 +95,7 @@ $(function(){initNavTree('classEngine_1_1Swapchain.html','','classEngine_1_1Swap
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:SwapchainInfo" id="r_SwapchainInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1SwapchainInfo.html">SwapchainInfo</a></td></tr>
+<tr class="memitem:AcquireIndexInfo" id="r_AcquireIndexInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1Impl.html">Impl</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -109,8 +110,8 @@ Swapchain &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (const Swapc
 Swapchain &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (Swapchain &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a07e9f4eb761983a8d2c9e41c6fe38307" id="r_a07e9f4eb761983a8d2c9e41c6fe38307"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a07e9f4eb761983a8d2c9e41c6fe38307">createSwapchain</a> (const <a class="el" href="structEngine_1_1Swapchain_1_1SwapchainInfo.html">SwapchainInfo</a> &amp;swapchainInfo)</td></tr>
 <tr class="memdesc:a07e9f4eb761983a8d2c9e41c6fe38307"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DX12 swapchain.  <br /></td></tr>
-<tr class="memitem:ae375063d1475592acf8b445eaecaea26" id="r_ae375063d1475592acf8b445eaecaea26"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae375063d1475592acf8b445eaecaea26">acquireNextImage</a> ()</td></tr>
-<tr class="memdesc:ae375063d1475592acf8b445eaecaea26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires next image index from swapchain.  <br /></td></tr>
+<tr class="memitem:a9096e4b42958fc756d83bfbae571ac44" id="r_a9096e4b42958fc756d83bfbae571ac44"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a9096e4b42958fc756d83bfbae571ac44">acquireNextImage</a> (const <a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a> &amp;acquireIndexInfo)</td></tr>
+<tr class="memdesc:a9096e4b42958fc756d83bfbae571ac44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires next image index from swapchain.  <br /></td></tr>
 <tr class="memitem:a41beb8ba458becbdfba1ab04015de63d" id="r_a41beb8ba458becbdfba1ab04015de63d"><td class="memItemLeft"><a id="a41beb8ba458becbdfba1ab04015de63d" name="a41beb8ba458becbdfba1ab04015de63d"></a>
 <a class="el" href="structEngine_1_1Swapchain_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><b>getImpl</b> ()</td></tr>
 <tr class="memitem:a6eaf0f5492984943f94ba5a2c12b560a" id="r_a6eaf0f5492984943f94ba5a2c12b560a"><td class="memItemLeft"><a id="a6eaf0f5492984943f94ba5a2c12b560a" name="a6eaf0f5492984943f94ba5a2c12b560a"></a>
@@ -124,8 +125,8 @@ class&#160;</td><td class="memItemRight"><b>CommandList</b></td></tr>
 class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ae375063d1475592acf8b445eaecaea26" name="ae375063d1475592acf8b445eaecaea26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae375063d1475592acf8b445eaecaea26">&#9670;&#160;</a></span>acquireNextImage()</h2>
+<a id="a9096e4b42958fc756d83bfbae571ac44" name="a9096e4b42958fc756d83bfbae571ac44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9096e4b42958fc756d83bfbae571ac44">&#9670;&#160;</a></span>acquireNextImage()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -133,7 +134,7 @@ class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
         <tr>
           <td class="memname">uint32_t Engine::Swapchain::acquireNextImage </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>acquireIndexInfo</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>

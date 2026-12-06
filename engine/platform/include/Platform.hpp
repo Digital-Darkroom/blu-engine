@@ -3,6 +3,8 @@
 namespace Engine {
     class Platform {
     public:
+        ~Platform() { cleanUp(); }
+
         bool init();
 
         bool pollEvents();

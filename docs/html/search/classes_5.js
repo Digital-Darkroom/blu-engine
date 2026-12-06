@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['renderer_0',['Renderer',['../classEngine_1_1Renderer.html',1,'Engine']]],
-  ['renderinginfo_1',['RenderingInfo',['../structEngine_1_1CommandList_1_1RenderingInfo.html',1,'Engine::CommandList']]]
+  ['platform_0',['Platform',['../classEngine_1_1Platform.html',1,'Engine']]],
+  ['presentinfo_1',['PresentInfo',['../structEngine_1_1Device_1_1PresentInfo.html',1,'Engine::Device']]]
 ];
