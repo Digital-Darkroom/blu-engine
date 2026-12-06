@@ -76,7 +76,7 @@ namespace Engine {
             return false;
         }
 
-        std::multimap<uint64_t, vk::raii::PhysicalDevice> candidates;
+        std::multimap<double, vk::raii::PhysicalDevice> candidates;
 
         for (auto device: physicalDevices) {
             if (!isSuitable(device))
@@ -88,10 +88,21 @@ namespace Engine {
 
             // TODO add feature checks
 
-            uint64_t score = 0;
+            double score = 0;
 
-            if (deviceProperties.deviceType == vk::PhysicalDeviceType::eDiscreteGpu)
-                score += 1000;
+            switch (deviceProperties.deviceType) {
+                case vk::PhysicalDeviceType::eDiscreteGpu:
+                    score += 3072;
+                    break;
+                case vk::PhysicalDeviceType::eIntegratedGpu:
+                    score += 2048;
+                    break;
+                case vk::PhysicalDeviceType::eVirtualGpu:
+                    score += 1024;
+                    break;
+                default:
+                    break;
+            }
 
             uint64_t localMemory = 0;
 
@@ -100,9 +111,9 @@ namespace Engine {
                     localMemory += memoryProperties.memoryHeaps[i].size;
             }
 
-            score += localMemory / (1024 * 1024 * 1024) * 1000;
+            score += std::min<double>((double) localMemory / (1024 * 1024 * 1024), 1024);
 
-            Logger::debug("Name: {}, score: {}", deviceProperties.deviceName, score);
+            Logger::debug("Name: {}, score: {}", std::string(deviceProperties.deviceName.data()), score);
 
             candidates.insert(std::make_pair(score, device));
         }

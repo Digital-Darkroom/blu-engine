@@ -29,7 +29,13 @@ namespace Engine {
     int Application::run() {
         (void) mi_version(); // make sure mimalloc gets compiled
 
-        Logger::init({});
+#ifndef NDEBUG
+        Logger::Level minLevel = Logger::Level::Trace;
+#elif
+        Logger::Level minLevel = Logger::Level::Info;
+#endif
+
+        Logger::init({.minLevel = minLevel});
 
         if (!impl->platform.init()) {
             Logger::error("Failed to initialize platform");

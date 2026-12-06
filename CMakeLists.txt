@@ -26,6 +26,10 @@ set_property(CACHE ENGINE_RHI PROPERTY STRINGS dx12 vulkan metal)
 option(ENGINE_SHARED_MODULES "Build modules as shared libraries" OFF)
 option(ENGINE_BUILD_EXAMPLES "Build example program(s)" OFF)
 
+if(ENGINE_RHI STREQUAL "metal")
+    enable_language(OBJCXX)
+endif()
+
 include(EngineModule)
 include(Dependencies)
 

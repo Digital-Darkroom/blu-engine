@@ -3,7 +3,7 @@
 
 ## Core subsystem
 
-- [ ] Logger
+- [x] Logger
 - [ ] Event system
 - [ ] Entity component system
 
@@ -16,9 +16,11 @@
 - [x] Logical device
 - [x] Window surface
 - [x] Swapchain
-- [ ] Graphics pipeline
 - [x] Command buffers
-- [-] Rendering and presentation
+- [-] Presentation
+- [-] Frames in flight
+- [ ] Graphics pipeline
+- [ ] Rendering
 
 ### Vulkan
 
@@ -27,9 +29,11 @@
 - [x] Logical device
 - [x] Window surface
 - [x] Swapchain
-- [ ] Graphics pipeline
 - [x] Command buffers
-- [-] Rendering and presentation
+- [-] Presentation
+- [-] Frames in flight
+- [ ] Graphics pipeline
+- [ ] Rendering
 
 ### DirectX 12
 
@@ -38,17 +42,22 @@
 - [x] Logical device
 - [x] ~~Window surface~~ *DX 12 doesn't use window surface*
 - [x] Swapchain
-- [ ] Graphics pipeline
 - [ ] Command buffers
-- [ ] Rendering and presentation
+- [ ] Presentation
+- [ ] Frames in flight
+- [ ] Graphics pipeline
+- [ ] Rendering
 
 ### Metal
 
-- [ ] Instance
+- [x] Instance
 - [ ] Physical device
 - [ ] Logical device
 - [ ] Window surface
 - [ ] Swapchain
-- [ ] Graphics pipeline
 - [ ] Command buffers
-- [ ] Rendering and presentation
+- [ ] Presentation
+- [ ] Presentation
+- [ ] Frames in flight
+- [ ] Graphics pipeline
+- [ ] Rendering
