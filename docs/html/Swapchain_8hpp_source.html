@@ -143,12 +143,14 @@ $(function(){initNavTree('Swapchain_8hpp_source.html','',''); });
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        uint32_t <a class="code hl_function" href="classEngine_1_1Swapchain.html#a9096e4b42958fc756d83bfbae571ac44">acquireNextImage</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a>&amp; acquireIndexInfo);</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <a class="code hl_struct" href="structEngine_1_1Swapchain_1_1Impl.html">Impl</a>* getImpl() { <span class="keywordflow">return</span> impl.get(); }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        uint32_t getImageCount();</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keyword">const</span> Impl* getImpl()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> impl.get(); }</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    };</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <a class="code hl_struct" href="structEngine_1_1Swapchain_1_1Impl.html">Impl</a>* getImpl() { <span class="keywordflow">return</span> impl.get(); }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keyword">const</span> Impl* getImpl()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> impl.get(); }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    };</div>
 </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>} <span class="comment">// namespace Engine</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>} <span class="comment">// namespace Engine</span></div>
 <div class="ttc" id="aclassEngine_1_1Device_html"><div class="ttname"><a href="classEngine_1_1Device.html">Engine::Device</a></div><div class="ttdef"><b>Definition</b> Device.hpp:11</div></div>
 <div class="ttc" id="aclassEngine_1_1Instance_html"><div class="ttname"><a href="classEngine_1_1Instance.html">Engine::Instance</a></div><div class="ttdef"><b>Definition</b> Instance.hpp:9</div></div>
 <div class="ttc" id="aclassEngine_1_1Semaphore_html"><div class="ttname"><a href="classEngine_1_1Semaphore.html">Engine::Semaphore</a></div><div class="ttdef"><b>Definition</b> Semaphore.hpp:7</div></div>

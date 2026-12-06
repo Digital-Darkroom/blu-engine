@@ -185,4 +185,6 @@ namespace Engine {
             return 0;
         }
     }
+
+    uint32_t Swapchain::getImageCount() { return impl->swapchainImages.size(); }
 } // namespace Engine

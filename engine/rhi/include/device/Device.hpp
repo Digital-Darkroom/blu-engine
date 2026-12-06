@@ -23,6 +23,7 @@ namespace Engine {
             CommandList& commandList;
             Semaphore& waitSemaphore;
             Semaphore& signalSemaphore;
+            Fence& fence;
         };
 
         struct PresentInfo {

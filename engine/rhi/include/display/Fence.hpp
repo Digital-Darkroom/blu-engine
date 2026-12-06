@@ -5,6 +5,8 @@ namespace Engine {
     class Device;
 
     class Fence {
+        friend class Device;
+
     public:
         struct FenceInfo {
             Device& device;

@@ -30,8 +30,8 @@
 - [x] Window surface
 - [x] Swapchain
 - [x] Command buffers
-- [-] Presentation
-- [-] Frames in flight
+- [x] Presentation
+- [x] Frames in flight
 - [ ] Graphics pipeline
 - [ ] Rendering
 

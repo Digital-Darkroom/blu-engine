@@ -13,6 +13,7 @@
 #include "display/Semaphore.hpp"
 #include "display/Swapchain.hpp"
 #include "vulkan/command/VulkanCommandList.hpp"
+#include "vulkan/display/VulkanFence.hpp"
 #include "vulkan/display/VulkanSemaphore.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
@@ -199,8 +200,11 @@ namespace Engine {
         const CommandList::Impl* commandListImpl = submitInfo.commandList.getImpl();
         const Semaphore::Impl* waitSemaphoreImpl = submitInfo.waitSemaphore.getImpl();
         const Semaphore::Impl* signalSemaphoreImpl = submitInfo.signalSemaphore.getImpl();
+        const Fence::Impl* fenceImpl = submitInfo.fence.getImpl();
 
         try {
+            impl->device.resetFences(*fenceImpl->fence);
+
             vk::CommandBuffer commandBuffer = *commandListImpl->commandBuffer;
             vk::Semaphore waitSemaphore = *waitSemaphoreImpl->semaphore;
             vk::Semaphore signalSemaphore = *signalSemaphoreImpl->semaphore;
@@ -215,7 +219,7 @@ namespace Engine {
                                         .signalSemaphoreCount = 1,
                                         .pSignalSemaphores = &signalSemaphore};
 
-            impl->graphicsQueue.submit(vkSubmitInfo, nullptr); // pass in flight fence
+            impl->graphicsQueue.submit(vkSubmitInfo, *fenceImpl->fence); // pass in flight fence
             return true;
         } catch (const vk::SystemError& error) {
             Logger::error("{}", error.what());

@@ -45,6 +45,8 @@ namespace Engine {
 
         uint32_t acquireNextImage(const AcquireIndexInfo& acquireIndexInfo);
 
+        uint32_t getImageCount();
+
         Impl* getImpl() { return impl.get(); }
 
         const Impl* getImpl() const { return impl.get(); }

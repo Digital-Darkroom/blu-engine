@@ -27,7 +27,7 @@ namespace Engine {
         std::unique_ptr<Instance> instance;
         std::unique_ptr<Device> device;
         std::unique_ptr<Swapchain> swapChain;
-        // std::vector<std::unique_ptr<Fence>> inFlightFences;
+        std::vector<std::unique_ptr<Fence>> inFlightFences;
         std::vector<std::unique_ptr<Semaphore>> presentCompleteSemaphores;
         std::vector<std::unique_ptr<Semaphore>> renderFinishedSemaphores;
         std::vector<std::unique_ptr<CommandList>> commandLists;
