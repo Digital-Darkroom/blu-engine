@@ -4,7 +4,7 @@
 ## Core subsystem
 
 - [x] Logger
-- [ ] Event system
+- [x] Event system
 - [ ] Entity component system
 
 ## RHI subsystem

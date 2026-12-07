@@ -1,11 +1,13 @@
 #pragma once
 
 #include <cstdint>
+#include <events/EventListener.hpp>
+#include <events/impl/platform/WindowCloseEvent.hpp>
 #include <memory>
 #include <string>
 
 namespace Engine {
-    class Application {
+    class Application : public EventListener<WindowCloseEvent> {
     public:
         struct Config {
             std::string title;
@@ -28,6 +30,8 @@ namespace Engine {
         explicit Application(Config config);
 
         virtual ~Application();
+
+        void onEvent(const WindowCloseEvent& event) override;
 
         int run();
 

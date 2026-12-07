@@ -2,9 +2,11 @@
 #include <Platform.hpp>
 #include <Renderer.hpp>
 #include <Window.hpp>
+#include <events/EventBus.hpp>
 #include <log/Logger.hpp>
 #include <mimalloc.h>
 #include <time/StepTimer.hpp>
+#include "events/impl/platform/WindowCloseEvent.hpp"
 #ifdef _WIN32
 #include <mimalloc-new-delete.h>
 #include <mimalloc-override.h>
@@ -28,6 +30,8 @@ namespace Engine {
 
     int Application::run() {
         (void) mi_version(); // make sure mimalloc gets compiled
+
+        EventBus::getInstance().addListener<WindowCloseEvent>(this);
 
 #ifndef NDEBUG
         Logger::Level minLevel = Logger::Level::Trace;
@@ -69,8 +73,7 @@ namespace Engine {
         StepTimer timer(config.tickRate);
 
         while (running) {
-            if (!impl->platform.pollEvents())
-                requestQuit();
+            impl->platform.pollEvents();
 
             timer.advance();
 
@@ -90,4 +93,6 @@ namespace Engine {
 
         return 0;
     }
+
+    void Application::onEvent(const WindowCloseEvent& windowCloseEvent) { requestQuit(); }
 } // namespace Engine

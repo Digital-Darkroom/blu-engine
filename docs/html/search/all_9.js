@@ -1,10 +1,7 @@
 var searchData=
 [
-  ['semaphore_0',['Semaphore',['../classEngine_1_1Semaphore.html',1,'Engine']]],
-  ['semaphoreinfo_1',['SemaphoreInfo',['../structEngine_1_1Semaphore_1_1SemaphoreInfo.html',1,'Engine::Semaphore']]],
-  ['steptimer_2',['StepTimer',['../classEngine_1_1StepTimer.html',1,'Engine']]],
-  ['submit_3',['submit',['../classEngine_1_1Device.html#a9ed303e1fe1a80735aa85a923c1d9640',1,'Engine::Device']]],
-  ['submitinfo_4',['SubmitInfo',['../structEngine_1_1Device_1_1SubmitInfo.html',1,'Engine::Device']]],
-  ['swapchain_5',['Swapchain',['../classEngine_1_1Swapchain.html',1,'Engine']]],
-  ['swapchaininfo_6',['SwapchainInfo',['../structEngine_1_1Swapchain_1_1SwapchainInfo.html',1,'Engine::Swapchain']]]
+  ['platform_0',['Platform',['../classEngine_1_1Platform.html',1,'Engine']]],
+  ['pollevents_1',['pollEvents',['../classEngine_1_1Platform.html#acafd678c139a44920f5c131acd343f84',1,'Engine::Platform']]],
+  ['present_2',['present',['../classEngine_1_1Device.html#a43eb423bce12c74e23a553c3d0e97796',1,'Engine::Device']]],
+  ['presentinfo_3',['PresentInfo',['../structEngine_1_1Device_1_1PresentInfo.html',1,'Engine::Device']]]
 ];

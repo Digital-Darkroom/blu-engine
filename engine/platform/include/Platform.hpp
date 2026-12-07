@@ -7,7 +7,7 @@ namespace Engine {
 
         bool init();
 
-        bool pollEvents();
+        void pollEvents();
 
         void cleanUp();
     };

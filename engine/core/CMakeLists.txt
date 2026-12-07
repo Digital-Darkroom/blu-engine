@@ -1,3 +1,3 @@
 engine_add_module(core
-    SOURCES src/log/Logger.cpp src/time/StepTimer.cpp
+    SOURCES src/log/Logger.cpp src/time/StepTimer.cpp src/events/EventBus.cpp 
     PRIVATE_DEPS spdlog::spdlog TBB::tbb)

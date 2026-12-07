@@ -4,6 +4,15 @@ var annotated_dup =
       [ "Logger", null, [
         [ "Config", "structEngine_1_1Logger_1_1Config.html", null ]
       ] ],
+      [ "Event", "classEngine_1_1Event.html", null ],
+      [ "EventBus", "classEngine_1_1EventBus.html", null ],
+      [ "EventListener", "classEngine_1_1EventListener.html", null ],
+      [ "KeyPressEvent", "structEngine_1_1KeyPressEvent.html", null ],
+      [ "KeyReleaseEvent", "structEngine_1_1KeyReleaseEvent.html", null ],
+      [ "MouseButtonEvent", "structEngine_1_1MouseButtonEvent.html", null ],
+      [ "MouseMoveEvent", "structEngine_1_1MouseMoveEvent.html", null ],
+      [ "WindowCloseEvent", "structEngine_1_1WindowCloseEvent.html", null ],
+      [ "WindowResizeEvent", "structEngine_1_1WindowResizeEvent.html", null ],
       [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
       [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
       [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
