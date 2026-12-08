@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['cleanup_0',['cleanUp',['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()']]],
+  ['cleanup_0',['cleanUp',['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()'],['../classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5',1,'Engine::Swapchain::cleanUp()']]],
   ['createcommandlist_1',['createCommandList',['../classEngine_1_1CommandList.html#a8b197de056a7872e83576856a3e6d6f5',1,'Engine::CommandList']]],
   ['createdevice_2',['createDevice',['../classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1',1,'Engine::Device']]],
   ['createinstance_3',['createInstance',['../classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87',1,'Engine::Instance']]],

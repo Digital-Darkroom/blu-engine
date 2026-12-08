@@ -1,7 +1,8 @@
 <map id="engine/core/src" name="engine/core/src">
 <area shape="rect" id="node2" href="dir_e785dae40ff0d1449d45f6f2ecf7f8e4.html" title="events" alt="" coords="100,64,161,91"/>
-<area shape="rect" id="node3" href="dir_af0ac34eeb3b68c4f943a19dc9feaaac.html" title="log" alt="" coords="185,64,223,91"/>
-<area shape="rect" id="node4" href="dir_d0c00e042e386538af1825d877bc07d8.html" title="time" alt="" coords="248,64,294,91"/>
-<area shape="rect" id="clust2" href="dir_38377101675a381c5d2f236e69a2b9f3.html" alt="" coords="27,53,304,101"/>
-<area shape="rect" id="clust1" href="dir_a0e47c104ecd6c0b6dccb5f33d071508.html" title="core" alt="" coords="16,16,315,112"/>
+<area shape="rect" id="node3" href="dir_a2ccd29a06f2dd36c8438ae517cd4ba6.html" title="io" alt="" coords="185,64,223,91"/>
+<area shape="rect" id="node4" href="dir_af0ac34eeb3b68c4f943a19dc9feaaac.html" title="log" alt="" coords="247,64,286,91"/>
+<area shape="rect" id="node5" href="dir_d0c00e042e386538af1825d877bc07d8.html" title="time" alt="" coords="310,64,356,91"/>
+<area shape="rect" id="clust2" href="dir_38377101675a381c5d2f236e69a2b9f3.html" alt="" coords="27,53,367,101"/>
+<area shape="rect" id="clust1" href="dir_a0e47c104ecd6c0b6dccb5f33d071508.html" title="core" alt="" coords="16,16,377,112"/>
 </map>

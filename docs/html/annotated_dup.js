@@ -1,6 +1,10 @@
 var annotated_dup =
 [
     [ "Engine", null, [
+      [ "ShaderCompiler", null, [
+        [ "ShaderCompileDesc", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html", null ],
+        [ "ShaderCompileResult", "structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html", null ]
+      ] ],
       [ "Logger", null, [
         [ "Config", "structEngine_1_1Logger_1_1Config.html", null ]
       ] ],
@@ -23,6 +27,7 @@ var annotated_dup =
       [ "Semaphore", "classEngine_1_1Semaphore.html", "classEngine_1_1Semaphore" ],
       [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
       [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
+      [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
       [ "Application", "classEngine_1_1Application.html", "classEngine_1_1Application" ]
     ] ]
 ];

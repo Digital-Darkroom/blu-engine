@@ -18,10 +18,31 @@
             "name": "sdl3",
             "features": [
                 "wayland",
-                "x11"
+                "x11",
+                "alsa",
+                "dbus"
             ],
             "platform": "linux"
-        }
+        },
+        "shader-slang",
+        {
+            "name": "freetype",
+            "features": [
+                "error-strings"
+            ]
+        },
+        {
+            "name": "harfbuzz",
+            "features": [
+                "freetype"
+            ]
+        },
+        "ktx",
+        "assimp",
+        "meshoptimizer",
+        "msdfgen",
+        "gamenetworkingsockets",
+        "steam-audio"
     ],
     "features": {
         "vulkan": {

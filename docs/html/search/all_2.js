@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['cleanup_0',['cleanUp',['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()']]],
+  ['cleanup_0',['cleanUp',['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()'],['../classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5',1,'Engine::Swapchain::cleanUp()']]],
   ['commandlist_1',['CommandList',['../classEngine_1_1CommandList.html',1,'Engine']]],
   ['commandlistinfo_2',['CommandListInfo',['../structEngine_1_1CommandList_1_1CommandListInfo.html',1,'Engine::CommandList']]],
   ['config_3',['Config',['../structEngine_1_1Application_1_1Config.html',1,'Engine::Application::Config'],['../structEngine_1_1Logger_1_1Config.html',1,'Engine::Logger::Config'],['../structEngine_1_1Renderer_1_1Config.html',1,'Engine::Renderer::Config'],['../structEngine_1_1Window_1_1Config.html',1,'Engine::Window::Config']]],

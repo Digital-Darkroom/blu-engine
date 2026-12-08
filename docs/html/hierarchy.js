@@ -22,6 +22,9 @@ var hierarchy =
     [ "Engine::EventListener&lt; WindowCloseEvent &gt;", "classEngine_1_1EventListener.html", [
       [ "Engine::Application", "classEngine_1_1Application.html", null ]
     ] ],
+    [ "Engine::EventListener&lt; WindowResizeEvent &gt;", "classEngine_1_1EventListener.html", [
+      [ "Engine::Renderer", "classEngine_1_1Renderer.html", null ]
+    ] ],
     [ "Engine::Fence", "classEngine_1_1Fence.html", null ],
     [ "Engine::Fence::FenceInfo", "structEngine_1_1Fence_1_1FenceInfo.html", null ],
     [ "Engine::Application::Impl", "structEngine_1_1Application_1_1Impl.html", null ],
@@ -35,10 +38,13 @@ var hierarchy =
     [ "Engine::Instance::InstanceInfo", "structEngine_1_1Instance_1_1InstanceInfo.html", null ],
     [ "Engine::Platform", "classEngine_1_1Platform.html", null ],
     [ "Engine::Device::PresentInfo", "structEngine_1_1Device_1_1PresentInfo.html", null ],
-    [ "Engine::Renderer", "classEngine_1_1Renderer.html", null ],
     [ "Engine::CommandList::RenderingInfo", "structEngine_1_1CommandList_1_1RenderingInfo.html", null ],
     [ "Engine::Semaphore", "classEngine_1_1Semaphore.html", null ],
     [ "Engine::Semaphore::SemaphoreInfo", "structEngine_1_1Semaphore_1_1SemaphoreInfo.html", null ],
+    [ "Engine::Shader", "classEngine_1_1Shader.html", null ],
+    [ "Engine::ShaderCompiler::ShaderCompileDesc", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html", null ],
+    [ "Engine::ShaderCompiler::ShaderCompileResult", "structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html", null ],
+    [ "Engine::Shader::ShaderInfo", "structEngine_1_1Shader_1_1ShaderInfo.html", null ],
     [ "Engine::StepTimer", "classEngine_1_1StepTimer.html", null ],
     [ "Engine::Device::SubmitInfo", "structEngine_1_1Device_1_1SubmitInfo.html", null ],
     [ "Engine::Swapchain", "classEngine_1_1Swapchain.html", null ],
