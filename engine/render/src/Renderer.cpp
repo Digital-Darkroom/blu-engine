@@ -4,8 +4,11 @@
 #include <display/Fence.hpp>
 #include <display/Semaphore.hpp>
 #include <display/Swapchain.hpp>
+#include <events/EventBus.hpp>
+#include <events/impl/platform/WindowResizeEvent.hpp>
 #include <glm/ext/vector_float4.hpp>
 #include <instance/Instance.hpp>
+#include <log/Logger.hpp>
 #include <memory>
 #include <utility>
 
@@ -17,6 +20,10 @@ namespace Engine {
     Renderer::~Renderer() = default;
 
     bool Renderer::init(const Config& config) {
+        EventBus::getInstance().addListener(this);
+
+        window = &config.window; // save so render frame can use for recreating the swapchain
+
         instance = std::make_unique<Instance>();
         device = std::make_unique<Device>();
         swapChain = std::make_unique<Swapchain>();
@@ -89,8 +96,18 @@ namespace Engine {
         // wait for inflight fences
         inFlightFences[frameIndex]->wait();
 
-        uint32_t imageIndex = swapChain->acquireNextImage(
+        auto [result, imageIndex] = swapChain->acquireNextImage(
                 {.imageAvailableSemaphore = *presentCompleteSemaphores[frameIndex]}); // add frame finished semaphore
+
+        if (result == Swapchain::AcquireResult::OUT_OF_DATE) {
+            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
+            return;
+        }
+
+        if (result != Swapchain::AcquireResult::SUCESS && result != Swapchain::AcquireResult::SUBOPTIMAL) {
+            Logger::error("Failed to acquire swapchain image");
+            return;
+        }
 
         commandLists[frameIndex]->begin();
 
@@ -110,10 +127,26 @@ namespace Engine {
                          .waitSemaphore = *renderFinishedSemaphores[imageIndex],
                          .imageIndex = imageIndex});
 
+        if ((result == Swapchain::AcquireResult::SUBOPTIMAL) || (result == Swapchain::AcquireResult::OUT_OF_DATE) ||
+            frameBufferResized) {
+            frameBufferResized = false;
+            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
+        }
+
         // device->waitIdle(); // TODO remove when in flight fences are finished
 
         frameIndex = (frameIndex + 1) % FRAMES_IN_FLIGHT;
     }
 
-    void Renderer::cleanUp() { device->waitIdle(); }
+    void Renderer::cleanUp() {
+        device->waitIdle();
+        swapChain->cleanUp();
+    }
+
+    void Renderer::onEvent(const WindowResizeEvent& event) {
+        while (event.width == 0 || event.height == 0) {
+        }
+
+        frameBufferResized = true;
+    }
 } // namespace Engine

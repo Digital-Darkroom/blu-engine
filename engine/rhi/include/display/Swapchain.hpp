@@ -26,6 +26,8 @@ namespace Engine {
             Semaphore& imageAvailableSemaphore;
         };
 
+        enum class AcquireResult { SUCESS, SUBOPTIMAL, OUT_OF_DATE, ERROR };
+
     private:
         struct Impl;
 
@@ -43,7 +45,11 @@ namespace Engine {
 
         bool createSwapchain(const SwapchainInfo& swapchainInfo);
 
-        uint32_t acquireNextImage(const AcquireIndexInfo& acquireIndexInfo);
+        void recreateSwapchain(const SwapchainInfo& swapchainInfo);
+
+        void cleanUp();
+
+        std::tuple<AcquireResult, uint32_t> acquireNextImage(const AcquireIndexInfo& acquireIndexInfo);
 
         uint32_t getImageCount();
 

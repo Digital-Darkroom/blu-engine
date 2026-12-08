@@ -6,12 +6,14 @@
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
+#include <tuple>
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/display/VulkanSemaphore.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
+#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -162,27 +164,55 @@ namespace Engine {
         return true;
     }
 
+    void Swapchain::recreateSwapchain(const SwapchainInfo& swapchainInfo) {
+        swapchainInfo.device.waitIdle();
+
+        cleanUp();
+
+        createSwapchain(swapchainInfo);
+    }
+
+    /**
+     * @brief Cleans up swapchain
+     */
+    void Swapchain::cleanUp() {
+        impl->swapchainImageViews.clear();
+        impl->swapchain = nullptr;
+    }
+
     /**
      * @brief Acquires next image index from swapchain
      *
      * @return Image index
      */
-    uint32_t Swapchain::acquireNextImage(const AcquireIndexInfo& acquireIndexInfo) {
+    std::tuple<Swapchain::AcquireResult, uint32_t>
+    Swapchain::acquireNextImage(const AcquireIndexInfo& acquireIndexInfo) {
         try {
             auto [result, imageIndex] = impl->swapchain.acquireNextImage(
                     UINT64_MAX, acquireIndexInfo.imageAvailableSemaphore.getImpl()->semaphore,
                     nullptr); // TODO replace first nullptr with semaphore
 
-            if (result == vk::Result::eErrorOutOfDateKHR) {
-                // TODO add recreation of swapchain
+            AcquireResult acquireResult;
 
-                return 0;
+            switch (result) {
+                case vk::Result::eSuccess:
+                    acquireResult = AcquireResult::SUCESS;
+                    break;
+                case vk::Result::eSuboptimalKHR:
+                    acquireResult = AcquireResult::SUBOPTIMAL;
+                    break;
+                case vk::Result::eErrorOutOfDateKHR:
+                    acquireResult = AcquireResult::OUT_OF_DATE;
+                    break;
+                default:
+                    acquireResult = AcquireResult::ERROR;
+                    break;
             }
 
-            return imageIndex;
+            return std::make_tuple(acquireResult, imageIndex);
         } catch (const vk::SystemError& error) {
             Logger::error("{}", error.what());
-            return 0;
+            return std::make_tuple(AcquireResult::ERROR, -1);
         }
     }
 

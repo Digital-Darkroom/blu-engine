@@ -1,6 +1,8 @@
 #pragma once
 
 #include <cstdint>
+#include <events/EventListener.hpp>
+#include <events/impl/platform/WindowResizeEvent.hpp>
 #include <memory>
 #include <vector>
 
@@ -13,7 +15,7 @@ namespace Engine {
     class Semaphore;
     class Fence;
 
-    class Renderer {
+    class Renderer : public EventListener<WindowResizeEvent> {
     public:
         struct Config {
             Window& window;
@@ -32,6 +34,8 @@ namespace Engine {
         std::vector<std::unique_ptr<Semaphore>> renderFinishedSemaphores;
         std::vector<std::unique_ptr<CommandList>> commandLists;
         uint32_t frameIndex = 0;
+        bool frameBufferResized = false;
+        Window* window = nullptr;
 
     public:
         Renderer();
@@ -46,5 +50,7 @@ namespace Engine {
         void syncScene();
         void renderFrame();
         void cleanUp();
+
+        void onEvent(const WindowResizeEvent& event) override;
     };
 } // namespace Engine
