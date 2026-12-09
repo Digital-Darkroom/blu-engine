@@ -6,6 +6,7 @@
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
+#include "vulkan/VulkanUtils.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
 
@@ -44,32 +45,27 @@ namespace Engine {
      * @return False on failure
      */
     bool CommandList::createCommandList(const CommandListInfo& commandListInfo) {
-        try {
-            const Device::Impl* deviceImpl = commandListInfo.device.getImpl();
+        const Device::Impl* deviceImpl = commandListInfo.device.getImpl();
 
-            auto newImpl = std::make_unique<Impl>();
+        auto newImpl = std::make_unique<Impl>();
 
-            vk::CommandPoolCreateInfo poolCreateInfo{.flags = vk::CommandPoolCreateFlagBits::eResetCommandBuffer,
-                                                     .queueFamilyIndex = deviceImpl->queueIndex};
+        vk::CommandPoolCreateInfo poolCreateInfo{.flags = vk::CommandPoolCreateFlagBits::eResetCommandBuffer,
+                                                 .queueFamilyIndex = deviceImpl->queueIndex};
 
-            newImpl->commandPool = vk::raii::CommandPool(deviceImpl->device, poolCreateInfo);
+        VK_TRY(newImpl->commandPool = vk::raii::CommandPool(deviceImpl->device, poolCreateInfo));
 
-            vk::CommandBufferAllocateInfo allocInfo{
-                    .commandPool = *newImpl->commandPool,
-                    .level = vk::CommandBufferLevel::ePrimary,
-                    .commandBufferCount = 1,
-            };
+        vk::CommandBufferAllocateInfo allocInfo{
+                .commandPool = *newImpl->commandPool,
+                .level = vk::CommandBufferLevel::ePrimary,
+                .commandBufferCount = 1,
+        };
 
-            auto buffers = deviceImpl->device.allocateCommandBuffers(allocInfo);
-            newImpl->commandBuffer = std::move(buffers.front());
+        auto buffers = deviceImpl->device.allocateCommandBuffers(allocInfo);
+        newImpl->commandBuffer = std::move(buffers.front());
 
-            impl = std::move(newImpl);
+        impl = std::move(newImpl);
 
-            return true;
-        } catch (const vk::SystemError& error) {
-            Logger::error("{}", error.what());
-            return false;
-        }
+        return true;
     }
 
     /**

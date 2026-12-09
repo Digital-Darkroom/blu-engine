@@ -6,6 +6,7 @@
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
+#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     Fence::Fence() = default;
@@ -16,19 +17,29 @@ namespace Engine {
         const Device::Impl* deviceImpl = fenceInfo.device.getImpl();
         auto newImpl = std::make_unique<Impl>();
 
-        newImpl->device = const_cast<vk::raii::Device*>(&deviceImpl->device);
+        newImpl->device = &deviceImpl->device;
 
-        vk::FenceCreateInfo fenceCreateInfo{
-                .flags = fenceInfo.signaled ? vk::FenceCreateFlagBits::eSignaled : vk::FenceCreateFlags{},
-        };
+        vk::StructureChain<vk::SemaphoreCreateInfo, vk::SemaphoreTypeCreateInfo> createChain{
+                {}, {.semaphoreType = vk::SemaphoreType::eTimeline, .initialValue = fenceInfo.initialValue}};
 
-        newImpl->fence = vk::raii::Fence(*newImpl->device, fenceCreateInfo);
+        newImpl->timeline = vk::raii::Semaphore(*newImpl->device, createChain.get<vk::SemaphoreCreateInfo>());
 
         impl = std::move(newImpl);
 
         return true;
     }
 
-    void Fence::wait() { (void) impl->device->waitForFences(*impl->fence, vk::True, UINT64_MAX); }
+    void Fence::wait(uint64_t value) {
+        vk::Semaphore semaphore = *impl->timeline;
 
+        vk::SemaphoreWaitInfo waitInfo{
+                .semaphoreCount = 1,
+                .pSemaphores = &semaphore,
+                .pValues = &value,
+        };
+
+        (void) impl->device->waitSemaphores(waitInfo, UINT64_MAX);
+    }
+
+    uint64_t Fence::getCompletedValue() { return impl->timeline.getCounterValue(); }
 } // namespace Engine

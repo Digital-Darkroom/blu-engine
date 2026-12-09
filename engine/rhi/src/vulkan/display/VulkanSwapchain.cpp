@@ -6,14 +6,12 @@
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
-#include <tuple>
+#include <optional>
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
-#include "vulkan/display/VulkanSemaphore.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
-#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -32,20 +30,17 @@ namespace Engine {
                 if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eBt2020LinearEXT))
                     return *f;
 
-                if (auto f = pick(vk::Format::eR16G16B16A16Sfloat, vk::ColorSpaceKHR::eDisplayNativeAMD))
-                    return *f;
-
                 if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10St2084EXT))
                     return *f;
 
                 if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eHdr10HlgEXT))
                     return *f;
 
-                if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eDisplayP3NonlinearEXT))
+                if (auto f = pick(vk::Format::eA2B10G10R10UnormPack32, vk::ColorSpaceKHR::eDisplayP3NonlinearEXT))
                     return *f;
             }
 
-            if (auto f = pick(vk::Format::eB8G8R8A8Srgb, vk::ColorSpaceKHR::eSrgbNonlinear))
+            if (auto f = pick(vk::Format::eB8G8R8A8Unorm, vk::ColorSpaceKHR::eSrgbNonlinear))
                 return *f;
 
             Logger::warn("No preferable surface format found");
@@ -136,7 +131,7 @@ namespace Engine {
 
         uint32_t minImageCount = chooseMinImageCount(surfaceCapabilities);
 
-        newImpl->swapchainSurfaceFormat = chooseSurfaceFormat(deviceImpl->hasSwapchainColorSpace, availableFormats);
+        newImpl->swapchainSurfaceFormat = chooseSurfaceFormat(instanceImpl->hasSwapchainColorSpace, availableFormats);
 
         vk::SwapchainCreateInfoKHR swapChainCreateInfo{
                 .surface = instanceImpl->surface,
@@ -159,6 +154,20 @@ namespace Engine {
         createImageViews(newImpl->swapchainImages, newImpl->swapchainSurfaceFormat, newImpl->swapchainImageViews,
                          deviceImpl->device);
 
+        const size_t acquireCount = std::max<size_t>(3, newImpl->swapchainImages.size());
+
+        newImpl->acquireSemaphores.reserve(acquireCount);
+
+        for (size_t i = 0; i < acquireCount; i++) {
+            newImpl->acquireSemaphores.emplace_back(deviceImpl->device, vk::SemaphoreCreateInfo{});
+        }
+
+        newImpl->presentSemaphores.reserve(newImpl->swapchainImages.size());
+
+        for (size_t i = 0; i < newImpl->swapchainImages.size(); i++) {
+            newImpl->presentSemaphores.emplace_back(deviceImpl->device, vk::SemaphoreCreateInfo{});
+        }
+
         impl = std::move(newImpl);
 
         return true;
@@ -176,6 +185,8 @@ namespace Engine {
      * @brief Cleans up swapchain
      */
     void Swapchain::cleanUp() {
+        impl->acquireSemaphores.clear();
+        impl->presentSemaphores.clear();
         impl->swapchainImageViews.clear();
         impl->swapchain = nullptr;
     }
@@ -185,35 +196,18 @@ namespace Engine {
      *
      * @return Image index
      */
-    std::tuple<Swapchain::AcquireResult, uint32_t>
-    Swapchain::acquireNextImage(const AcquireIndexInfo& acquireIndexInfo) {
-        try {
-            auto [result, imageIndex] = impl->swapchain.acquireNextImage(
-                    UINT64_MAX, acquireIndexInfo.imageAvailableSemaphore.getImpl()->semaphore,
-                    nullptr); // TODO replace first nullptr with semaphore
+    std::optional<uint32_t> Swapchain::acquireNextImage() {
+        auto [result, imageIndex] =
+                impl->swapchain.acquireNextImage(UINT64_MAX, *impl->acquireSemaphores[impl->acquireIndex],
+                                                 nullptr); // TODO replace first nullptr with semaphore
 
-            AcquireResult acquireResult;
+        impl->currentImageIndex = imageIndex;
 
-            switch (result) {
-                case vk::Result::eSuccess:
-                    acquireResult = AcquireResult::SUCESS;
-                    break;
-                case vk::Result::eSuboptimalKHR:
-                    acquireResult = AcquireResult::SUBOPTIMAL;
-                    break;
-                case vk::Result::eErrorOutOfDateKHR:
-                    acquireResult = AcquireResult::OUT_OF_DATE;
-                    break;
-                default:
-                    acquireResult = AcquireResult::ERROR;
-                    break;
-            }
 
-            return std::make_tuple(acquireResult, imageIndex);
-        } catch (const vk::SystemError& error) {
-            Logger::error("{}", error.what());
-            return std::make_tuple(AcquireResult::ERROR, -1);
-        }
+        if (result != vk::Result::eSuccess)
+            return std::nullopt;
+
+        return imageIndex;
     }
 
     uint32_t Swapchain::getImageCount() { return impl->swapchainImages.size(); }

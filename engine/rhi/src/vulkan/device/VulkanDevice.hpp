@@ -9,6 +9,5 @@ namespace Engine {
         vk::raii::Device device = nullptr;
         vk::raii::Queue graphicsQueue = nullptr;
         uint32_t queueIndex = 0;
-        bool hasSwapchainColorSpace = false;
     };
 } // namespace Engine

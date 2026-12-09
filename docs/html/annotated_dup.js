@@ -24,7 +24,6 @@ var annotated_dup =
       [ "CommandList", "classEngine_1_1CommandList.html", "classEngine_1_1CommandList" ],
       [ "Device", "classEngine_1_1Device.html", "classEngine_1_1Device" ],
       [ "Fence", "classEngine_1_1Fence.html", "classEngine_1_1Fence" ],
-      [ "Semaphore", "classEngine_1_1Semaphore.html", "classEngine_1_1Semaphore" ],
       [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
       [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
       [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],

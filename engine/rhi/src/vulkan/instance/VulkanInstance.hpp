@@ -9,5 +9,6 @@ namespace Engine {
         vk::raii::Instance instance = nullptr;
         vk::raii::DebugUtilsMessengerEXT debugMessenger = nullptr;
         vk::raii::SurfaceKHR surface = nullptr;
+        bool hasSwapchainColorSpace = false;
     };
 } // namespace Engine

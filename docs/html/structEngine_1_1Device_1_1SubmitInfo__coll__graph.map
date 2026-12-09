@@ -1,9 +1,9 @@
 <map id="Engine::Device::SubmitInfo" name="Engine::Device::SubmitInfo">
-<area shape="rect" id="Node000001" title=" " alt="" coords="156,125,338,152"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="155,104,336,131"/>
 <area shape="rect" id="Node000002" href="$classEngine_1_1CommandList.html" title=" " alt="" coords="5,5,156,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,42,126,72,157,99,206,125,201,125,154,104,122,76,98,47"/>
-<area shape="rect" id="Node000003" href="$classEngine_1_1Semaphore.html" title=" " alt="" coords="180,5,315,32"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="249,46,250,126,245,124,245,50"/>
-<area shape="rect" id="Node000004" href="$classEngine_1_1Fence.html" title=" " alt="" coords="338,5,444,32"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="389,46,380,77,362,103,343,117,321,127,319,122,340,113,359,99,376,74,385,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,40,156,78,209,103,204,104,153,82,103,45"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Swapchain.html" title=" " alt="" coords="179,5,312,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="248,46,248,105,244,102,244,50"/>
+<area shape="rect" id="Node000004" href="$classEngine_1_1Fence.html" title=" " alt="" coords="337,5,442,32"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="375,44,359,65,339,82,316,96,291,106,290,101,314,91,336,78,355,62,370,46"/>
 </map>

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include <memory>
 namespace Engine {
     class Device;
@@ -10,7 +11,7 @@ namespace Engine {
     public:
         struct FenceInfo {
             Device& device;
-            bool signaled = true;
+            uint64_t initialValue;
         };
 
     private:
@@ -30,7 +31,9 @@ namespace Engine {
 
         bool createFence(const FenceInfo& fenceInfo);
 
-        void wait();
+        void wait(uint64_t value);
+
+        uint64_t getCompletedValue();
 
         Impl* getImpl() { return impl.get(); }
 
