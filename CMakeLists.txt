@@ -30,6 +30,7 @@ if(ENGINE_RHI STREQUAL "metal")
     enable_language(OBJCXX)
 endif()
 
+include(BuildOptions)
 include(EngineModule)
 include(Dependencies)
 

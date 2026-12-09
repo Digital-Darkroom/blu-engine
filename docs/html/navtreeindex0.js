@@ -31,6 +31,7 @@ var NAVTREEINDEX0 =
 "VulkanInstance_8hpp_source.html":[2,0,0,4,1,2,3,0],
 "VulkanShader_8hpp_source.html":[2,0,0,4,1,2,4,0],
 "VulkanSwapchain_8hpp_source.html":[2,0,0,4,1,2,2,1],
+"VulkanUtils_8hpp_source.html":[2,0,0,4,1,2,5],
 "WindowCloseEvent_8hpp_source.html":[2,0,0,1,0,0,0,0,4],
 "WindowResizeEvent_8hpp_source.html":[2,0,0,1,0,0,0,0,5],
 "Window_8hpp_source.html":[2,0,0,2,0,1],

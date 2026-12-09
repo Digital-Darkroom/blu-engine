@@ -6,6 +6,10 @@
 - [x] Logger
 - [x] Event system
 - [ ] Entity component system
+- [x] Compile and link flags
+- [x] Compile and link flags for GCC 
+- [ ] Compile and link flags for Clang
+- [ ] Compile and link flags for MSVC
 
 ## RHI subsystem
 

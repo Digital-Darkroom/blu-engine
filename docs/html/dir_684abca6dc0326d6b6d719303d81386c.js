@@ -4,5 +4,6 @@ var dir_684abca6dc0326d6b6d719303d81386c =
     [ "device", "dir_e81c66b1f68c4c96bef6ba75a2547725.html", "dir_e81c66b1f68c4c96bef6ba75a2547725" ],
     [ "display", "dir_d23d2bb64dd80d6eca5baf8283a5e52b.html", "dir_d23d2bb64dd80d6eca5baf8283a5e52b" ],
     [ "instance", "dir_3e4f6ce688552c2d3bccf34c99f8a87d.html", "dir_3e4f6ce688552c2d3bccf34c99f8a87d" ],
-    [ "shader", "dir_0774f6ba9e0f62b63f288246d5358720.html", "dir_0774f6ba9e0f62b63f288246d5358720" ]
+    [ "shader", "dir_0774f6ba9e0f62b63f288246d5358720.html", "dir_0774f6ba9e0f62b63f288246d5358720" ],
+    [ "VulkanUtils.hpp", "VulkanUtils_8hpp_source.html", null ]
 ];

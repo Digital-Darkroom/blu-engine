@@ -15,6 +15,8 @@ function(engine_add_module name)
     PUBLIC $<INSTALL_INTERFACE:include> 
     PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
+  target_link_libraries(engine_${name} PRIVATE $<BUILD_INTERFACE:engine_build_options>)
+
   if(M_PUBLIC_DEPS)
     target_link_libraries(engine_${name} PUBLIC ${M_PUBLIC_DEPS})
   endif()
