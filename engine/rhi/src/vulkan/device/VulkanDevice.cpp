@@ -1,5 +1,6 @@
 #include "vulkan/device/VulkanDevice.hpp"
 #include <algorithm>
+#include <array>
 #include <cstdint>
 #include <cstring>
 #include <device/Device.hpp>
@@ -8,6 +9,7 @@
 #include <map>
 #include <memory>
 #include <vulkan/vulkan.hpp>
+#include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
 #include "command/CommandList.hpp"
 #include "display/Semaphore.hpp"
@@ -38,7 +40,8 @@ namespace Engine {
                 return !!(queueFamilyProperty.queueFlags & vk::QueueFlagBits::eGraphics);
             });
 
-            std::vector<const char*> requiredDeviceExtensions = {vk::KHRSwapchainExtensionName};
+            std::vector<const char*> requiredDeviceExtensions = {vk::KHRSwapchainExtensionName,
+                                                                 vk::KHRSwapchainMaintenance1ExtensionName};
 
             bool supportsAllRequiredExtensions =
                     std::ranges::all_of(requiredDeviceExtensions, [&device](auto const& requiredDeviceExtension) {
@@ -47,12 +50,16 @@ namespace Engine {
 
             auto features =
                     device.template getFeatures2<vk::PhysicalDeviceFeatures2, vk::PhysicalDeviceVulkan11Features,
-                                                 vk::PhysicalDeviceVulkan13Features,
-                                                 vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT>();
+                                                 vk::PhysicalDeviceVulkan12Features, vk::PhysicalDeviceVulkan13Features,
+                                                 vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
+                                                 vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>();
             bool supportsRequiredFeatures =
                     features.template get<vk::PhysicalDeviceVulkan11Features>().shaderDrawParameters &&
+                    features.template get<vk::PhysicalDeviceVulkan12Features>().timelineSemaphore &&
+                    features.template get<vk::PhysicalDeviceVulkan13Features>().synchronization2 &&
                     features.template get<vk::PhysicalDeviceVulkan13Features>().dynamicRendering &&
-                    features.template get<vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT>().extendedDynamicState;
+                    features.template get<vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT>().extendedDynamicState &&
+                    features.template get<vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>().swapchainMaintenance1;
 
             return supportsVulkan1_4 && supportsGraphics && supportsAllRequiredExtensions && supportsRequiredFeatures;
         }
@@ -150,22 +157,18 @@ namespace Engine {
                                                                 .pQueuePriorities = &queuePriority};
 
                 vk::StructureChain<vk::PhysicalDeviceFeatures2, vk::PhysicalDeviceVulkan11Features,
-                                   vk::PhysicalDeviceVulkan13Features,
-                                   vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT>
+                                   vk::PhysicalDeviceVulkan12Features, vk::PhysicalDeviceVulkan13Features,
+                                   vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
+                                   vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>
                         featureChain = {{},
                                         {.shaderDrawParameters = true},
-                                        {.dynamicRendering = true},
-                                        {.extendedDynamicState = true}};
+                                        {.timelineSemaphore = true},
+                                        {.synchronization2 = true, .dynamicRendering = true},
+                                        {.extendedDynamicState = true},
+                                        {.swapchainMaintenance1 = true}};
 
-                std::vector<const char*> requiredDeviceExtension = {vk::KHRSwapchainExtensionName};
-
-                deviceImpl->hasSwapchainColorSpace =
-                        hasExtension(deviceImpl->physicalDevice, vk::EXTSwapchainColorSpaceExtensionName);
-
-                if (deviceImpl->hasSwapchainColorSpace)
-                    requiredDeviceExtension.push_back(vk::EXTSwapchainColorSpaceExtensionName);
-                else
-                    Logger::warn("Swapchain colorspace extension not available; wide-gamut formats disabled");
+                std::vector<const char*> requiredDeviceExtension = {vk::KHRSwapchainExtensionName,
+                                                                    vk::KHRSwapchainMaintenance1ExtensionName};
 
                 vk::DeviceCreateInfo deviceCreateInfo{.pNext = &featureChain.get<vk::PhysicalDeviceFeatures2>(),
                                                       .queueCreateInfoCount = 1,

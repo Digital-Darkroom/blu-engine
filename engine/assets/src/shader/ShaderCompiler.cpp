@@ -19,16 +19,29 @@ namespace Engine::ShaderCompiler {
             return result;
         }
 
+
+        ShaderTarget target;
+
+        constexpr std::string_view rhiBackend{ENGINE_RHI_BACKEND};
+
+        if constexpr (rhiBackend == "vulkan")
+            target = ShaderTarget::SPIRV;
+        else if constexpr (rhiBackend == "dx12")
+            target = ShaderTarget::DXIL;
+        else if constexpr (rhiBackend == "metal")
+            target = ShaderTarget::MSL;
+
         slang::TargetDesc targetDesc{};
 
-        targetDesc.format = desc.target == ShaderTarget::SPIRV  ? SLANG_SPIRV
-                            : desc.target == ShaderTarget::DXIL ? SLANG_DXIL
-                            : desc.target == ShaderTarget::MSL  ? SLANG_METAL
-                                                                : SLANG_GLSL;
-        targetDesc.profile = globalSession->findProfile(desc.target == ShaderTarget::SPIRV  ? "spirv_1_6"
-                                                        : desc.target == ShaderTarget::DXIL ? "sm_6_10"
-                                                        : desc.target == ShaderTarget::MSL  ? "metallib_4_0"
-                                                                                            : "glsl_460");
+        targetDesc.format = target == ShaderTarget::SPIRV  ? SLANG_SPIRV
+                            : target == ShaderTarget::DXIL ? SLANG_DXIL
+                            : target == ShaderTarget::MSL  ? SLANG_METAL
+                                                           : SLANG_WGSL;
+        targetDesc.profile = globalSession->findProfile(target == ShaderTarget::SPIRV  ? "spirv_1_6"
+                                                        : target == ShaderTarget::DXIL ? "sm_6_10"
+                                                        : target == ShaderTarget::MSL
+                                                                ? "metallib_4_0"
+                                                                : "wgsl_460"); // FIXME find latest version of wgsl
 
         slang::SessionDesc sessionDesc{};
 
@@ -48,8 +61,8 @@ namespace Engine::ShaderCompiler {
         slang::IModule* module = session->loadModuleFromSourceString(desc.moduleName.c_str(), desc.path.c_str(),
                                                                      desc.source.c_str(), diagnostics.writeRef());
 
-        if (diagnostics) {
-            result.reason = static_cast<const char*>(diagnostics->getBufferPointer());
+        if (module == nullptr) {
+            result.reason = diagnostics ? static_cast<const char*>(diagnostics->getBufferPointer()) : "";
             return result;
         }
 

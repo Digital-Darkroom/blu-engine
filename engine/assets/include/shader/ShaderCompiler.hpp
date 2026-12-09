@@ -5,14 +5,13 @@
 #include <vector>
 
 namespace Engine::ShaderCompiler {
-    enum class ShaderTarget { GLSL, DXIL, SPIRV, MSL };
+    enum class ShaderTarget { WGSL, DXIL, SPIRV, MSL };
 
     struct ShaderCompileDesc {
         std::string source;
         std::string moduleName = "shader";
         std::string path = "shader.slang";
         std::string entryPoint = "main";
-        ShaderTarget target;
     };
 
     struct ShaderCompileResult {

@@ -95,6 +95,13 @@ namespace Engine {
 
             std::vector<const char*> enabledExtensions(sdlExtensions, sdlExtensions + sdlExtensionCount);
 
+            for (const char* extension:
+                 {vk::KHRGetSurfaceCapabilities2ExtensionName, vk::KHRSurfaceMaintenance1ExtensionName}) {
+                if (std::ranges::none_of(enabledExtensions,
+                                         [extension](const char* e) { return strcmp(e, extension) == 0; }))
+                    enabledExtensions.push_back(extension);
+            }
+
             for (const char* extensionName: enabledExtensions) {
                 if (!hasExtension(availableExtensions, extensionName)) {
                     Logger::error("Extension {} is not supported", extensionName);
@@ -121,6 +128,12 @@ namespace Engine {
                 enabledExtensions.push_back(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME);
                 flags |= vk::InstanceCreateFlagBits::eEnumeratePortabilityKHR;
             }
+
+            if (hasExtension(availableExtensions, VK_EXT_SWAPCHAIN_COLOR_SPACE_EXTENSION_NAME)) {
+                enabledExtensions.push_back(VK_EXT_SWAPCHAIN_COLOR_SPACE_EXTENSION_NAME);
+                newImpl->hasSwapchainColorSpace = true;
+            } else
+                Logger::warn("Swapchain colorspace extension not available; wide-gamut formats disabled");
 
             vk::ApplicationInfo applicationInfo{
                     .pApplicationName = instanceInfo.applicationName,

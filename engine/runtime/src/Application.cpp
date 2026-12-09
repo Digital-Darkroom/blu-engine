@@ -3,10 +3,10 @@
 #include <Renderer.hpp>
 #include <Window.hpp>
 #include <events/EventBus.hpp>
+#include <events/impl/platform/WindowCloseEvent.hpp>
 #include <log/Logger.hpp>
 #include <mimalloc.h>
 #include <time/StepTimer.hpp>
-#include "events/impl/platform/WindowCloseEvent.hpp"
 #ifdef _WIN32
 #include <mimalloc-new-delete.h>
 #include <mimalloc-override.h>
@@ -35,7 +35,7 @@ namespace Engine {
 
 #ifndef NDEBUG
         Logger::Level minLevel = Logger::Level::Trace;
-#elif
+#else
         Logger::Level minLevel = Logger::Level::Info;
 #endif
 

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <filesystem>
 #include <memory>
 #include <span>
 namespace Engine {
@@ -25,20 +26,36 @@ namespace Engine {
             CALLABLE,
             // COMPUTE
             COMPUTE,
-            // POST
-            POST,
         };
 
         struct ShaderInfo {
             Device& device;
             ShaderStage stage;
-            std::span<std::byte> byteCode;
-            const char* entryPoint;
+            std::filesystem::path shaderFilePath;
+            std::string path;
+            std::string moduleName;
+            std::string entryPoint;
         };
 
     private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
+
+    public:
+        Shader();
+
+        ~Shader();
+
+        Shader(const Shader&) = delete;
+        Shader& operator=(const Shader&) = delete;
+        Shader(Shader&&) = delete;
+        Shader& operator=(Shader&&) = delete;
+
+        bool createShader(const ShaderInfo& shaderInfo);
+
+        Impl* getImpl() { return impl.get(); }
+
+        const Impl* getImpl() const { return impl.get(); }
     };
 } // namespace Engine
