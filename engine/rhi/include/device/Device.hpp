@@ -2,7 +2,6 @@
 
 #include <command/CommandList.hpp>
 #include <display/Fence.hpp>
-#include <display/Semaphore.hpp>
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
@@ -21,15 +20,13 @@ namespace Engine {
 
         struct SubmitInfo {
             CommandList& commandList;
-            Semaphore& waitSemaphore;
-            Semaphore& signalSemaphore;
+            Swapchain& presentTarget;
             Fence& fence;
+            uint64_t fenceValue;
         };
 
         struct PresentInfo {
             Swapchain& swapchain;
-            Semaphore& waitSemaphore;
-            uint32_t imageIndex;
         };
 
     private:

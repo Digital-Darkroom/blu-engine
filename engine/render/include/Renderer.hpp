@@ -1,5 +1,6 @@
 #pragma once
 
+#include <array>
 #include <cstdint>
 #include <events/EventListener.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
@@ -12,7 +13,6 @@ namespace Engine {
     class Window;
     class Swapchain;
     class CommandList;
-    class Semaphore;
     class Fence;
 
     class Renderer : public EventListener<WindowResizeEvent> {
@@ -26,12 +26,14 @@ namespace Engine {
         };
 
     private:
+        static constexpr const uint32_t FRAMES_IN_FLIGHT = 3;
+
         std::unique_ptr<Instance> instance;
         std::unique_ptr<Device> device;
         std::unique_ptr<Swapchain> swapChain;
-        std::vector<std::unique_ptr<Fence>> inFlightFences;
-        std::vector<std::unique_ptr<Semaphore>> presentCompleteSemaphores;
-        std::vector<std::unique_ptr<Semaphore>> renderFinishedSemaphores;
+        std::unique_ptr<Fence> frameFence;
+        uint64_t nextFenceValue = 0;
+        std::array<uint64_t, FRAMES_IN_FLIGHT> frameFenceValues{};
         std::vector<std::unique_ptr<CommandList>> commandLists;
         uint32_t frameIndex = 0;
         bool frameBufferResized = false;

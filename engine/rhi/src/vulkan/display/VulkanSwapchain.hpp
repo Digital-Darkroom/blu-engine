@@ -4,7 +4,6 @@
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
-#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     struct Swapchain::Impl {
@@ -13,5 +12,9 @@ namespace Engine {
         std::vector<vk::raii::ImageView> swapchainImageViews;
         vk::SurfaceFormatKHR swapchainSurfaceFormat;
         vk::Extent2D swapchainExtent;
+        std::vector<vk::raii::Semaphore> acquireSemaphores;
+        std::vector<vk::raii::Semaphore> presentSemaphores;
+        uint32_t acquireIndex = 0;
+        uint32_t currentImageIndex = 0;
     };
 } // namespace Engine

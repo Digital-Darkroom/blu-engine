@@ -95,16 +95,7 @@ $(function(){initNavTree('classEngine_1_1Swapchain.html','','classEngine_1_1Swap
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:SwapchainInfo" id="r_SwapchainInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1SwapchainInfo.html">SwapchainInfo</a></td></tr>
-<tr class="memitem:AcquireIndexInfo" id="r_AcquireIndexInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Swapchain_1_1Impl.html">Impl</a></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
-Public Types</h2></td></tr>
-<tr class="memitem:a263543e3cb978c414876910b121d6193" id="r_a263543e3cb978c414876910b121d6193"><td class="memItemLeft"><a id="a263543e3cb978c414876910b121d6193" name="a263543e3cb978c414876910b121d6193"></a>enum class &#160;</td><td class="memItemRight"><b>AcquireResult</b> { <b>SUCESS</b>
-, <b>SUBOPTIMAL</b>
-, <b>OUT_OF_DATE</b>
-, <b>ERROR</b>
- }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -123,8 +114,8 @@ void&#160;</td><td class="memItemRight"><b>recreateSwapchain</b> (const <a class
 <tr class="memitem:a73916a9fc043a35fbe43e645fb11f4f5" id="r_a73916a9fc043a35fbe43e645fb11f4f5"><td class="memItemLeft"><a id="a73916a9fc043a35fbe43e645fb11f4f5" name="a73916a9fc043a35fbe43e645fb11f4f5"></a>
 void&#160;</td><td class="memItemRight"><b>cleanUp</b> ()</td></tr>
 <tr class="memdesc:a73916a9fc043a35fbe43e645fb11f4f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleans up swapchain. <br /></td></tr>
-<tr class="memitem:a8848e973fab6b8652a97664f687b8dcb" id="r_a8848e973fab6b8652a97664f687b8dcb"><td class="memItemLeft">std::tuple&lt; AcquireResult, uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8848e973fab6b8652a97664f687b8dcb">acquireNextImage</a> (const <a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a> &amp;acquireIndexInfo)</td></tr>
-<tr class="memdesc:a8848e973fab6b8652a97664f687b8dcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires next image index from swapchain.  <br /></td></tr>
+<tr class="memitem:a895914a7327264bfafad4de09d5e0107" id="r_a895914a7327264bfafad4de09d5e0107"><td class="memItemLeft">std::optional&lt; uint32_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a895914a7327264bfafad4de09d5e0107">acquireNextImage</a> ()</td></tr>
+<tr class="memdesc:a895914a7327264bfafad4de09d5e0107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acquires next image index from swapchain.  <br /></td></tr>
 <tr class="memitem:a6437a294d31ee067920931468b307449" id="r_a6437a294d31ee067920931468b307449"><td class="memItemLeft"><a id="a6437a294d31ee067920931468b307449" name="a6437a294d31ee067920931468b307449"></a>
 uint32_t&#160;</td><td class="memItemRight"><b>getImageCount</b> ()</td></tr>
 <tr class="memitem:a41beb8ba458becbdfba1ab04015de63d" id="r_a41beb8ba458becbdfba1ab04015de63d"><td class="memItemLeft"><a id="a41beb8ba458becbdfba1ab04015de63d" name="a41beb8ba458becbdfba1ab04015de63d"></a>
@@ -140,16 +131,16 @@ class&#160;</td><td class="memItemRight"><b>CommandList</b></td></tr>
 class&#160;</td><td class="memItemRight"><b>Device</b></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a8848e973fab6b8652a97664f687b8dcb" name="a8848e973fab6b8652a97664f687b8dcb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8848e973fab6b8652a97664f687b8dcb">&#9670;&#160;</a></span>acquireNextImage()</h2>
+<a id="a895914a7327264bfafad4de09d5e0107" name="a895914a7327264bfafad4de09d5e0107"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a895914a7327264bfafad4de09d5e0107">&#9670;&#160;</a></span>acquireNextImage()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::tuple&lt; Swapchain::AcquireResult, uint32_t &gt; Engine::Swapchain::acquireNextImage </td>
+          <td class="memname">std::optional&lt; uint32_t &gt; Engine::Swapchain::acquireNextImage </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structEngine_1_1Swapchain_1_1AcquireIndexInfo.html">AcquireIndexInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>acquireIndexInfo</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>

@@ -1,6 +1,5 @@
 var hierarchy =
 [
-    [ "Engine::Swapchain::AcquireIndexInfo", "structEngine_1_1Swapchain_1_1AcquireIndexInfo.html", null ],
     [ "Engine::CommandList", "classEngine_1_1CommandList.html", null ],
     [ "Engine::CommandList::CommandListInfo", "structEngine_1_1CommandList_1_1CommandListInfo.html", null ],
     [ "Engine::Application::Config", "structEngine_1_1Application_1_1Config.html", null ],
@@ -32,15 +31,13 @@ var hierarchy =
     [ "Engine::Device::Impl", "structEngine_1_1Device_1_1Impl.html", null ],
     [ "Engine::Fence::Impl", "structEngine_1_1Fence_1_1Impl.html", null ],
     [ "Engine::Instance::Impl", "structEngine_1_1Instance_1_1Impl.html", null ],
-    [ "Engine::Semaphore::Impl", "structEngine_1_1Semaphore_1_1Impl.html", null ],
+    [ "Engine::Shader::Impl", "structEngine_1_1Shader_1_1Impl.html", null ],
     [ "Engine::Swapchain::Impl", "structEngine_1_1Swapchain_1_1Impl.html", null ],
     [ "Engine::Instance", "classEngine_1_1Instance.html", null ],
     [ "Engine::Instance::InstanceInfo", "structEngine_1_1Instance_1_1InstanceInfo.html", null ],
     [ "Engine::Platform", "classEngine_1_1Platform.html", null ],
     [ "Engine::Device::PresentInfo", "structEngine_1_1Device_1_1PresentInfo.html", null ],
     [ "Engine::CommandList::RenderingInfo", "structEngine_1_1CommandList_1_1RenderingInfo.html", null ],
-    [ "Engine::Semaphore", "classEngine_1_1Semaphore.html", null ],
-    [ "Engine::Semaphore::SemaphoreInfo", "structEngine_1_1Semaphore_1_1SemaphoreInfo.html", null ],
     [ "Engine::Shader", "classEngine_1_1Shader.html", null ],
     [ "Engine::ShaderCompiler::ShaderCompileDesc", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html", null ],
     [ "Engine::ShaderCompiler::ShaderCompileResult", "structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html", null ],

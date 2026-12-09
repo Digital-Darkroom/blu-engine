@@ -2,7 +2,6 @@
 #include <command/CommandList.hpp>
 #include <device/Device.hpp>
 #include <display/Fence.hpp>
-#include <display/Semaphore.hpp>
 #include <display/Swapchain.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
@@ -13,8 +12,6 @@
 #include <utility>
 
 namespace Engine {
-    inline static constexpr const uint32_t FRAMES_IN_FLIGHT = 3;
-
     Renderer::Renderer() = default;
 
     Renderer::~Renderer() = default;
@@ -27,6 +24,7 @@ namespace Engine {
         instance = std::make_unique<Instance>();
         device = std::make_unique<Device>();
         swapChain = std::make_unique<Swapchain>();
+        frameFence = std::make_unique<Fence>();
 
         if (!instance->createInstance({.window = config.window,
                                        .applicationName = config.applicationName,
@@ -42,12 +40,11 @@ namespace Engine {
                     {.device = *device, .instance = *instance, .window = config.window, .vsync = false}))
             return false;
 
+        if (!frameFence->createFence({.device = *device, .initialValue = 0}))
+            return false;
+
         commandLists.clear();
-        presentCompleteSemaphores.clear();
-        inFlightFences.clear();
         commandLists.reserve(FRAMES_IN_FLIGHT);
-        presentCompleteSemaphores.reserve(FRAMES_IN_FLIGHT);
-        inFlightFences.reserve(FRAMES_IN_FLIGHT);
 
         for (uint32_t i = 0; i < FRAMES_IN_FLIGHT; i++) {
             auto commandList = std::make_unique<CommandList>();
@@ -56,35 +53,6 @@ namespace Engine {
                 return false;
 
             commandLists.push_back(std::move(commandList));
-
-            auto presentCompleteSemaphore = std::make_unique<Semaphore>();
-
-            if (!presentCompleteSemaphore->createSemaphore({.device = *device}))
-                return false;
-
-            presentCompleteSemaphores.push_back(std::move(presentCompleteSemaphore));
-
-            auto inFlightFence = std::make_unique<Fence>();
-
-            if (!inFlightFence->createFence({.device = *device, .signaled = true}))
-                return false;
-
-            inFlightFences.push_back(std::move(inFlightFence));
-        }
-
-        const uint32_t imageCount = swapChain->getImageCount();
-
-        renderFinishedSemaphores.clear();
-
-        renderFinishedSemaphores.reserve(FRAMES_IN_FLIGHT);
-
-        for (uint32_t i = 0; i < imageCount; i++) {
-            auto renderFinishedSemaphore = std::make_unique<Semaphore>();
-
-            if (!renderFinishedSemaphore->createSemaphore({.device = *device}))
-                return false;
-
-            renderFinishedSemaphores.push_back(std::move(renderFinishedSemaphore));
         }
 
         return true;
@@ -94,20 +62,16 @@ namespace Engine {
 
     void Renderer::renderFrame() {
         // wait for inflight fences
-        inFlightFences[frameIndex]->wait();
+        frameFence->wait(frameFenceValues[frameIndex]);
 
-        auto [result, imageIndex] = swapChain->acquireNextImage(
-                {.imageAvailableSemaphore = *presentCompleteSemaphores[frameIndex]}); // add frame finished semaphore
+        auto result = swapChain->acquireNextImage(); // add frame finished semaphore
 
-        if (result == Swapchain::AcquireResult::OUT_OF_DATE) {
+        if (!result.has_value()) {
             swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
             return;
         }
 
-        if (result != Swapchain::AcquireResult::SUCESS && result != Swapchain::AcquireResult::SUBOPTIMAL) {
-            Logger::error("Failed to acquire swapchain image");
-            return;
-        }
+        uint32_t imageIndex = result.value();
 
         commandLists[frameIndex]->begin();
 
@@ -118,17 +82,18 @@ namespace Engine {
 
         commandLists[frameIndex]->end();
 
+        frameFenceValues[frameIndex] = ++nextFenceValue;
+
         device->submit({.commandList = *commandLists[frameIndex],
-                        .waitSemaphore = *presentCompleteSemaphores[frameIndex],
-                        .signalSemaphore = *renderFinishedSemaphores[imageIndex],
-                        .fence = *inFlightFences[frameIndex]});
+                        .presentTarget = *swapChain,
+                        .fence = *frameFence,
+                        .fenceValue = frameFenceValues[frameIndex]});
 
-        device->present({.swapchain = *swapChain,
-                         .waitSemaphore = *renderFinishedSemaphores[imageIndex],
-                         .imageIndex = imageIndex});
+        device->present({
+                .swapchain = *swapChain,
+        });
 
-        if ((result == Swapchain::AcquireResult::SUBOPTIMAL) || (result == Swapchain::AcquireResult::OUT_OF_DATE) ||
-            frameBufferResized) {
+        if (frameBufferResized) {
             frameBufferResized = false;
             swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
         }

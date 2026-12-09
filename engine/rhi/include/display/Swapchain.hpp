@@ -1,8 +1,8 @@
 #pragma once
 
 #include <cstdint>
-#include <display/Semaphore.hpp>
 #include <memory>
+#include <optional>
 
 namespace Engine {
     class Device;
@@ -21,12 +21,6 @@ namespace Engine {
             Window& window;
             bool vsync = false;
         };
-
-        struct AcquireIndexInfo {
-            Semaphore& imageAvailableSemaphore;
-        };
-
-        enum class AcquireResult { SUCESS, SUBOPTIMAL, OUT_OF_DATE, ERROR };
 
     private:
         struct Impl;
@@ -49,7 +43,7 @@ namespace Engine {
 
         void cleanUp();
 
-        std::tuple<AcquireResult, uint32_t> acquireNextImage(const AcquireIndexInfo& acquireIndexInfo);
+        std::optional<uint32_t> acquireNextImage();
 
         uint32_t getImageCount();
 

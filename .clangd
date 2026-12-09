@@ -1,2 +1,6 @@
 CompileFlags:
   CompilationDatabase: build
+
+Style:
+  AngledHeaders: ["include/.*", "vcpkg_installed/.*"]
+  QuotedHeaders: ["src/.*"]
