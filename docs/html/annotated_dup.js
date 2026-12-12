@@ -26,6 +26,8 @@ var annotated_dup =
       [ "Fence", "classEngine_1_1Fence.html", "classEngine_1_1Fence" ],
       [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
       [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
+      [ "Pipeline", "classEngine_1_1Pipeline.html", "classEngine_1_1Pipeline" ],
+      [ "PipelineLayout", "classEngine_1_1PipelineLayout.html", "classEngine_1_1PipelineLayout" ],
       [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
       [ "Application", "classEngine_1_1Application.html", "classEngine_1_1Application" ]
     ] ]

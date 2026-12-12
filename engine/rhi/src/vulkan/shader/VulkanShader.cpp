@@ -24,6 +24,9 @@ namespace Engine {
     bool Shader::createShader(const ShaderInfo& info) {
         auto newImpl = std::make_unique<Impl>();
 
+        newImpl->stage = info.stage;
+        newImpl->entryPoint = info.entryPoint;
+
         const ShaderCompiler::ShaderCompileDesc desc{.source = IO::readFile(info.path),
                                                      .moduleName = info.moduleName,
                                                      .path = info.path,
@@ -43,6 +46,8 @@ namespace Engine {
         };
 
         newImpl->module = vk::raii::ShaderModule(info.device.getImpl()->device, createInfo);
+
+        impl = std::move(newImpl);
 
         return true;
     }

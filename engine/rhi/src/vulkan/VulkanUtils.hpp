@@ -8,7 +8,7 @@
         try {                                                                                                          \
             __VA_ARGS__;                                                                                               \
         } catch (const vk::SystemError& error) {                                                                       \
-            Engine::Logger::error("{}", error.what());                                                                 \
+            Engine::Logger::error("{} @ {}:{}", error.what(), __FILE__, __LINE__);                                     \
             return fallback;                                                                                           \
         }                                                                                                              \
     } while (0)

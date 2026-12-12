@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['platform_0',['Platform',['../classEngine_1_1Platform.html',1,'Engine']]],
-  ['presentinfo_1',['PresentInfo',['../structEngine_1_1Device_1_1PresentInfo.html',1,'Engine::Device']]]
+  ['mousebuttonevent_0',['MouseButtonEvent',['../structEngine_1_1MouseButtonEvent.html',1,'Engine']]],
+  ['mousemoveevent_1',['MouseMoveEvent',['../structEngine_1_1MouseMoveEvent.html',1,'Engine']]]
 ];

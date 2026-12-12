@@ -42,7 +42,8 @@
         "meshoptimizer",
         "msdfgen",
         "gamenetworkingsockets",
-        "steam-audio"
+        "steam-audio",
+        "joltphysics"
     ],
     "features": {
         "vulkan": {

@@ -6,5 +6,7 @@
 namespace Engine {
     struct Shader::Impl {
         vk::raii::ShaderModule module = nullptr;
+        ShaderStage stage;
+        std::string entryPoint;
     };
 } // namespace Engine
