@@ -1,7 +1,7 @@
 #pragma once
 
 #include <console/CVar.hpp>
-#include <console/ICvar.hpp>
+#include <console/ICVar.hpp>
 #include <memory>
 #include <string>
 #include <unordered_map>
@@ -10,7 +10,7 @@ namespace Engine {
     class CVarRegistry {
     private:
         static CVarRegistry instance;
-        std::unordered_map<std::string, std::unique_ptr<ICvar>> cvars;
+        std::unordered_map<std::string, std::unique_ptr<ICVar>> cvars;
 
     public:
         void init();

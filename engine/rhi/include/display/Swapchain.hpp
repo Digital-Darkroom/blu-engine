@@ -1,6 +1,7 @@
 #pragma once
 
 #include <cstdint>
+#include <format/TextureFormat.hpp>
 #include <memory>
 #include <optional>
 
@@ -45,6 +46,10 @@ namespace Engine {
         std::optional<uint32_t> acquireNextImage();
 
         uint32_t getImageCount();
+
+        TextureFormat getTextureFormat();
+
+        std::tuple<uint32_t, uint32_t> getExtent();
 
         Impl* getImpl() { return impl.get(); }
 

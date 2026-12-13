@@ -6,13 +6,16 @@
 #include <cstdint>
 #include <device/Device.hpp>
 #include <display/Swapchain.hpp>
+#include <format/TextureFormat.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
 #include <optional>
+#include <tuple>
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
+#include "vulkan/format/VulkanTextureFormat.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
 
 namespace Engine {
@@ -214,4 +217,10 @@ namespace Engine {
     }
 
     uint32_t Swapchain::getImageCount() { return impl->swapchainImages.size(); }
+
+    TextureFormat Swapchain::getTextureFormat() { return Engine::fromVkFormat(impl->swapchainSurfaceFormat.format); }
+
+    std::tuple<uint32_t, uint32_t> Swapchain::getExtent() {
+        return {impl->swapchainExtent.width, impl->swapchainExtent.height};
+    }
 } // namespace Engine

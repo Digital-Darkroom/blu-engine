@@ -3,14 +3,14 @@
 #include <string>
 
 namespace Engine {
-    class ICvar {
+    class ICVar {
     private:
         std::string name;
 
     public:
-        explicit ICvar(std::string name) : name(std::move(name)) {}
+        explicit ICVar(std::string name) : name(std::move(name)) {}
 
-        virtual ~ICvar() = default;
+        virtual ~ICVar() = default;
 
         const std::string& getName() const { return name; }
     };

@@ -1,18 +1,18 @@
 #pragma once
 
-#include <console/ICvar.hpp>
+#include <console/ICVar.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/console/CVarValueChangeEvent.hpp>
 #include <string>
 
 namespace Engine {
     template<typename T>
-    class CVar : public ICvar {
+    class CVar : public ICVar {
     private:
         T value;
 
     public:
-        CVar(std::string name, T val) : ICvar(std::move(name)), value(std::move(val)) {}
+        CVar(std::string name, T val) : ICVar(std::move(name)), value(std::move(val)) {}
 
         void setValue(T value) {
             this->value = value;

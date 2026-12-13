@@ -67,7 +67,7 @@ namespace Engine {
             return false;
 
         std::array<const Shader*, 2> shaders{&vertShader, &fragShader};
-        std::array<TextureFormat, 1> colorFormats{TextureFormat::R16G16B16A16_SFLOAT}; // TODO fetch swapchain format
+        std::array<TextureFormat, 1> colorFormats{swapChain->getTextureFormat()}; // TODO fetch swapchain format
 
         if (!pipeline->createGraphicsPipeline({.device = *device,
                                                .layout = *pipelineLayout,
@@ -120,9 +120,11 @@ namespace Engine {
 
         commandLists[frameIndex]->bindPipeline(*pipeline);
 
-        commandLists[frameIndex]->setViewport(0, 0, 800, 600); // TODO remove hard coded viewport
+        auto [width, height] = swapChain->getExtent();
 
-        commandLists[frameIndex]->setScissor(0, 0, 800, 600);
+        commandLists[frameIndex]->setViewport(0, 0, width, height); // TODO remove hard coded viewport
+
+        commandLists[frameIndex]->setScissor(0, 0, width, height);
 
         commandLists[frameIndex]->draw(3);
 

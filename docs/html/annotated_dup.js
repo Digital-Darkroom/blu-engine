@@ -10,7 +10,7 @@ var annotated_dup =
       ] ],
       [ "CVar", "classEngine_1_1CVar.html", null ],
       [ "CVarRegistry", "classEngine_1_1CVarRegistry.html", "classEngine_1_1CVarRegistry" ],
-      [ "ICvar", "classEngine_1_1ICvar.html", null ],
+      [ "ICVar", "classEngine_1_1ICVar.html", null ],
       [ "Event", "classEngine_1_1Event.html", null ],
       [ "EventBus", "classEngine_1_1EventBus.html", null ],
       [ "EventListener", "classEngine_1_1EventListener.html", null ],
