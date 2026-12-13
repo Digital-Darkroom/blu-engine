@@ -9,6 +9,8 @@
 #include "vulkan/VulkanUtils.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
+#include "vulkan/pipeline/VulkanPipeline.hpp"
+#include "vulkan/vulkan.hpp"
 
 namespace Engine {
     namespace {
@@ -132,5 +134,26 @@ namespace Engine {
                               vk::PipelineStageFlagBits::eBottomOfPipe);
 
         impl->currentSwapChain = nullptr;
+    }
+
+    void CommandList::bindPipeline(const Pipeline& pipeline) { // TODO add compute and raytracing pipelines
+        impl->commandBuffer.bindPipeline(vk::PipelineBindPoint::eGraphics, *pipeline.getImpl()->pipeline);
+    }
+
+    void CommandList::setViewport(float x, float y, float width, float height, float minDepth, float maxDepth) {
+        vk::Viewport viewport{
+                .x = x, .y = y, .width = width, .height = height, .minDepth = minDepth, .maxDepth = maxDepth};
+
+        impl->commandBuffer.setViewport(0, viewport);
+    }
+
+    void CommandList::setScissor(int x, int y, uint32_t width, uint32_t height) {
+        vk::Rect2D scissor{.offset = {x, y}, .extent = {width, height}};
+
+        impl->commandBuffer.setScissor(0, scissor);
+    }
+
+    void CommandList::draw(uint32_t vertexCount, uint32_t instanceCount, uint32_t firstVertex, uint32_t firstInstace) {
+        impl->commandBuffer.draw(vertexCount, instanceCount, firstVertex, firstInstace);
     }
 } // namespace Engine

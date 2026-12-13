@@ -27,6 +27,6 @@ namespace Engine {
 
         impl = std::move(newImpl);
 
-        return false;
+        return true;
     }
 } // namespace Engine

@@ -1,8 +1,10 @@
 #pragma once
 
-#include <device/Device.hpp>
 #include <memory>
+
 namespace Engine {
+    class Device;
+
     class PipelineLayout {
     public:
         struct PipelineLayoutInfo {

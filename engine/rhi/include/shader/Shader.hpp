@@ -32,7 +32,6 @@ namespace Engine {
             Device& device;
             ShaderStage stage;
             std::filesystem::path shaderFilePath;
-            std::string path;
             std::string moduleName;
             std::string entryPoint;
         };

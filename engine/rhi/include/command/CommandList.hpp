@@ -7,6 +7,7 @@
 namespace Engine {
     class Swapchain;
     class Device;
+    class Pipeline;
 
     class CommandList {
         friend class Device;
@@ -52,6 +53,15 @@ namespace Engine {
         void end();
 
         void beginRendering(const RenderingInfo& renderingInfo);
+
+        void bindPipeline(const Pipeline& pipeline);
+
+        void setViewport(float x, float y, float width, float height, float minDepth = 0, float maxDepth = 1);
+
+        void setScissor(int x, int y, uint32_t width, uint32_t height);
+
+        void draw(uint32_t vertexCount, uint32_t instanceCount = 1, uint32_t firstVertex = 0,
+                  uint32_t firstInstace = 0);
 
         void endRendering();
 

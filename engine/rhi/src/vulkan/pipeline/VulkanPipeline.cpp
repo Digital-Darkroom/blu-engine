@@ -54,7 +54,8 @@ namespace Engine {
                                                   Logger::error("Graphics pipeline doesn't support raytracing");
                                                   return vk::ShaderStageFlagBits::eVertex;
                                               case Shader::ShaderStage::COMPUTE:
-                                                  return vk::ShaderStageFlagBits::eCompute;
+                                                  Logger::error("Graphics pipeline doesn't support compute");
+                                                  return vk::ShaderStageFlagBits::eVertex;
                                           }
                                       }(),
                               .module = *shader->getImpl()->module,
@@ -171,9 +172,12 @@ namespace Engine {
                                                                  static_cast<uint32_t>(blendAttachments.size()),
                                                          .pAttachments = blendAttachments.data()};
 
-        std::array dynamicStates{vk::DynamicState::eViewport, vk::DynamicState::eScissor,
-                                 vk::DynamicState::ePrimitiveTopology, vk::DynamicState::eLineWidth,
-                                 vk::DynamicState::eBlendConstants};
+        std::array dynamicStates{
+                vk::DynamicState::eViewport,
+                vk::DynamicState::eScissor,
+                /*vk::DynamicState::ePrimitiveTopology, vk::DynamicState::eLineWidth,
+                vk::DynamicState::eBlendConstants*/
+        };
 
         vk::PipelineDynamicStateCreateInfo dynamicState{.dynamicStateCount =
                                                                 static_cast<uint32_t>(dynamicStates.size()),

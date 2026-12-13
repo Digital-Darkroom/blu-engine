@@ -49,6 +49,14 @@ namespace Engine::ShaderCompiler {
         sessionDesc.targetCount = 1;
         sessionDesc.defaultMatrixLayoutMode = SLANG_MATRIX_LAYOUT_COLUMN_MAJOR;
 
+        if constexpr (rhiBackend == "vulkan") {
+            slang::CompilerOptionEntry option{.name = slang::CompilerOptionName::VulkanUseEntryPointName,
+                                              .value = {.kind = slang::CompilerOptionValueKind::Int, .intValue0 = 1}};
+
+            sessionDesc.compilerOptionEntries = &option;
+            sessionDesc.compilerOptionEntryCount = 1;
+        }
+
         Slang::ComPtr<slang::ISession> session;
 
         if (SLANG_FAILED(globalSession->createSession(sessionDesc, session.writeRef()))) {
@@ -58,7 +66,7 @@ namespace Engine::ShaderCompiler {
 
         Slang::ComPtr<slang::IBlob> diagnostics;
 
-        slang::IModule* module = session->loadModuleFromSourceString(desc.moduleName.c_str(), desc.path.c_str(),
+        slang::IModule* module = session->loadModuleFromSourceString(desc.moduleName.c_str(), "slang.shader",
                                                                      desc.source.c_str(), diagnostics.writeRef());
 
         if (module == nullptr) {

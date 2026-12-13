@@ -6,9 +6,11 @@ var hierarchy =
     [ "Engine::Logger::Config", "structEngine_1_1Logger_1_1Config.html", null ],
     [ "Engine::Renderer::Config", "structEngine_1_1Renderer_1_1Config.html", null ],
     [ "Engine::Window::Config", "structEngine_1_1Window_1_1Config.html", null ],
+    [ "Engine::CVarRegistry", "classEngine_1_1CVarRegistry.html", null ],
     [ "Engine::Device", "classEngine_1_1Device.html", null ],
     [ "Engine::Device::DeviceInfo", "structEngine_1_1Device_1_1DeviceInfo.html", null ],
     [ "Engine::Event", "classEngine_1_1Event.html", [
+      [ "Engine::CVarValueChangeEvent", "structEngine_1_1CVarValueChangeEvent.html", null ],
       [ "Engine::KeyPressEvent", "structEngine_1_1KeyPressEvent.html", null ],
       [ "Engine::KeyReleaseEvent", "structEngine_1_1KeyReleaseEvent.html", null ],
       [ "Engine::MouseButtonEvent", "structEngine_1_1MouseButtonEvent.html", null ],
@@ -27,6 +29,9 @@ var hierarchy =
     [ "Engine::Fence", "classEngine_1_1Fence.html", null ],
     [ "Engine::Fence::FenceInfo", "structEngine_1_1Fence_1_1FenceInfo.html", null ],
     [ "Engine::Pipeline::GraphicsPipelineInfo", "structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html", null ],
+    [ "Engine::ICvar", "classEngine_1_1ICvar.html", [
+      [ "Engine::CVar< T >", "classEngine_1_1CVar.html", null ]
+    ] ],
     [ "Engine::Application::Impl", "structEngine_1_1Application_1_1Impl.html", null ],
     [ "Engine::CommandList::Impl", "structEngine_1_1CommandList_1_1Impl.html", null ],
     [ "Engine::Device::Impl", "structEngine_1_1Device_1_1Impl.html", null ],

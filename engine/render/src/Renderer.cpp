@@ -5,10 +5,14 @@
 #include <display/Swapchain.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
+#include <format/TextureFormat.hpp>
 #include <glm/ext/vector_float4.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
 #include <memory>
+#include <pipeline/Pipeline.hpp>
+#include <pipeline/PipelineLayout.hpp>
+#include <shader/Shader.hpp>
 #include <utility>
 
 namespace Engine {
@@ -25,6 +29,8 @@ namespace Engine {
         device = std::make_unique<Device>();
         swapChain = std::make_unique<Swapchain>();
         frameFence = std::make_unique<Fence>();
+        pipelineLayout = std::make_unique<PipelineLayout>();
+        pipeline = std::make_unique<Pipeline>();
 
         if (!instance->createInstance({.window = config.window,
                                        .applicationName = config.applicationName,
@@ -36,8 +42,42 @@ namespace Engine {
         if (!device->createDevice({.instance = *instance}))
             return false;
 
-        if (!swapChain->createSwapchain(
-                    {.device = *device, .instance = *instance, .window = config.window, .vsync = false}))
+        if (!swapChain->createSwapchain({.device = *device, .instance = *instance, .window = config.window}))
+            return false;
+
+        Shader vertShader;
+
+        if (!vertShader.createShader({.device = *device,
+                                      .stage = Shader::ShaderStage::VERTEX,
+                                      .shaderFilePath = "resources/shaders/MainShader.slang",
+                                      .moduleName = "main",
+                                      .entryPoint = "vertMain"}))
+            return false;
+
+        Shader fragShader;
+
+        if (!fragShader.createShader({.device = *device,
+                                      .stage = Shader::ShaderStage::FRAGMENT,
+                                      .shaderFilePath = "resources/shaders/MainShader.slang",
+                                      .moduleName = "main",
+                                      .entryPoint = "fragMain"}))
+            return false;
+
+        if (!pipelineLayout->createPipelineLayout({.device = *device}))
+            return false;
+
+        std::array<const Shader*, 2> shaders{&vertShader, &fragShader};
+        std::array<TextureFormat, 1> colorFormats{TextureFormat::R16G16B16A16_SFLOAT}; // TODO fetch swapchain format
+
+        if (!pipeline->createGraphicsPipeline({.device = *device,
+                                               .layout = *pipelineLayout,
+                                               .shaders = shaders,
+                                               .vertexBindings = {},
+                                               .vertexAttributes = {},
+                                               .colorFormats = colorFormats,
+                                               .depthFormat = TextureFormat::UNDEFINED,
+                                               .blendMode = Pipeline::BlendMode::DISABLED,
+                                               .cullMode = Pipeline::CullMode::NONE}))
             return false;
 
         if (!frameFence->createFence({.device = *device, .initialValue = 0}))
@@ -67,7 +107,7 @@ namespace Engine {
         auto result = swapChain->acquireNextImage(); // add frame finished semaphore
 
         if (!result.has_value()) {
-            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
+            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window});
             return;
         }
 
@@ -76,7 +116,15 @@ namespace Engine {
         commandLists[frameIndex]->begin();
 
         commandLists[frameIndex]->beginRendering(
-                {.swapchain = *swapChain, .imageIndex = imageIndex, .clearColor = glm::vec4(0, 1, 0, 1)});
+                {.swapchain = *swapChain, .imageIndex = imageIndex, .clearColor = glm::vec4(0, 0, 0, 1)});
+
+        commandLists[frameIndex]->bindPipeline(*pipeline);
+
+        commandLists[frameIndex]->setViewport(0, 0, 800, 600); // TODO remove hard coded viewport
+
+        commandLists[frameIndex]->setScissor(0, 0, 800, 600);
+
+        commandLists[frameIndex]->draw(3);
 
         commandLists[frameIndex]->endRendering();
 
@@ -95,7 +143,7 @@ namespace Engine {
 
         if (frameBufferResized) {
             frameBufferResized = false;
-            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window, .vsync = false});
+            swapChain->recreateSwapchain({.device = *device, .instance = *instance, .window = *window});
         }
 
         // device->waitIdle(); // TODO remove when in flight fences are finished

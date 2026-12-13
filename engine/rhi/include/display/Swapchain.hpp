@@ -19,7 +19,6 @@ namespace Engine {
             Device& device;
             Instance& instance;
             Window& window;
-            bool vsync = false;
         };
 
     private:

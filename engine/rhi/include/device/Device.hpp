@@ -1,12 +1,13 @@
 #pragma once
 
-#include <command/CommandList.hpp>
 #include <display/Fence.hpp>
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
 #include <memory>
 
 namespace Engine {
+    class CommandList;
+
     class Device {
         friend class Swapchain;
         friend class CommandList;

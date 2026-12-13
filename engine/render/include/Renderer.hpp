@@ -14,6 +14,8 @@ namespace Engine {
     class Swapchain;
     class CommandList;
     class Fence;
+    class PipelineLayout;
+    class Pipeline;
 
     class Renderer : public EventListener<WindowResizeEvent> {
     public:
@@ -32,6 +34,8 @@ namespace Engine {
         std::unique_ptr<Device> device;
         std::unique_ptr<Swapchain> swapChain;
         std::unique_ptr<Fence> frameFence;
+        std::unique_ptr<PipelineLayout> pipelineLayout;
+        std::unique_ptr<Pipeline> pipeline;
         uint64_t nextFenceValue = 0;
         std::array<uint64_t, FRAMES_IN_FLIGHT> frameFenceValues{};
         std::vector<std::unique_ptr<CommandList>> commandLists;

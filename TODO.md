@@ -6,6 +6,7 @@
 - [x] Logger
 - [x] Event system
 - [ ] Entity component system
+- [x] Console variables
 - [x] Compile and link flags
 - [x] Compile and link flags for GCC 
 - [ ] Compile and link flags for Clang
@@ -23,8 +24,10 @@
 - [x] Command buffers
 - [x] Presentation
 - [x] Frames in flight
-- [-] Graphics pipeline
-- [ ] Rendering
+- [x] Graphics pipeline
+- [x] Rendering
+- [ ] Vertex and index buffers
+- [ ] Indexed drawing
 
 ### Vulkan
 
@@ -36,8 +39,10 @@
 - [x] Command buffers
 - [x] Presentation
 - [x] Frames in flight
-- [ ] Graphics pipeline
-- [ ] Rendering
+- [x] Graphics pipeline
+- [x] Rendering
+- [ ] Vertex and index buffers
+- [ ] Indexed drawing
 
 ### DirectX 12
 
@@ -51,6 +56,8 @@
 - [ ] Frames in flight
 - [ ] Graphics pipeline
 - [ ] Rendering
+- [ ] Vertex and index buffers
+- [ ] Indexed drawing
 
 ### Metal
 
@@ -65,3 +72,5 @@
 - [ ] Frames in flight
 - [ ] Graphics pipeline
 - [ ] Rendering
+- [ ] Vertex and index buffers
+- [ ] Indexed drawing

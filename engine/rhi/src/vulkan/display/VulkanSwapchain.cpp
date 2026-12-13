@@ -1,6 +1,8 @@
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include <SDL3/SDL_video.h>
 #include <Window.hpp>
+#include <console/CVar.hpp>
+#include <console/CVarRegistry.hpp>
 #include <cstdint>
 #include <device/Device.hpp>
 #include <display/Swapchain.hpp>
@@ -144,7 +146,8 @@ namespace Engine {
                 .imageSharingMode = vk::SharingMode::eExclusive,
                 .preTransform = surfaceCapabilities.currentTransform,
                 .compositeAlpha = vk::CompositeAlphaFlagBitsKHR::eOpaque,
-                .presentMode = choosePresentMode(swapchainInfo.vsync, availablePresentModes),
+                .presentMode = choosePresentMode(CVarRegistry::getInstance().getCVarByName<bool>("vsync")->getValue(),
+                                                 availablePresentModes),
                 .clipped = true,
                 .oldSwapchain = nullptr};
 

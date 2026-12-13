@@ -9,5 +9,8 @@ var searchData=
   ['createinstance_6',['createInstance',['../classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87',1,'Engine::Instance']]],
   ['createpipelinelayout_7',['createPipelineLayout',['../classEngine_1_1PipelineLayout.html#a668ec780c349e639c86464135b1376b9',1,'Engine::PipelineLayout']]],
   ['createshader_8',['createShader',['../classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5',1,'Engine::Shader']]],
-  ['createswapchain_9',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]]
+  ['createswapchain_9',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]],
+  ['cvar_10',['CVar',['../classEngine_1_1CVar.html',1,'Engine']]],
+  ['cvarregistry_11',['CVarRegistry',['../classEngine_1_1CVarRegistry.html',1,'Engine']]],
+  ['cvarvaluechangeevent_12',['CVarValueChangeEvent',['../structEngine_1_1CVarValueChangeEvent.html',1,'Engine']]]
 ];

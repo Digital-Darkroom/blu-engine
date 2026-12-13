@@ -10,7 +10,6 @@ namespace Engine::ShaderCompiler {
     struct ShaderCompileDesc {
         std::string source;
         std::string moduleName = "shader";
-        std::string path = "shader.slang";
         std::string entryPoint = "main";
     };
 

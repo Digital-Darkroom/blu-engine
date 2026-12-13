@@ -27,9 +27,8 @@ namespace Engine {
         newImpl->stage = info.stage;
         newImpl->entryPoint = info.entryPoint;
 
-        const ShaderCompiler::ShaderCompileDesc desc{.source = IO::readFile(info.path),
+        const ShaderCompiler::ShaderCompileDesc desc{.source = IO::readFile(info.shaderFilePath),
                                                      .moduleName = info.moduleName,
-                                                     .path = info.path,
                                                      .entryPoint = info.entryPoint};
 
         const auto result = ShaderCompiler::compileShader(desc);

@@ -2,6 +2,7 @@
 #include <Platform.hpp>
 #include <Renderer.hpp>
 #include <Window.hpp>
+#include <console/CVarRegistry.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowCloseEvent.hpp>
 #include <log/Logger.hpp>
@@ -40,6 +41,8 @@ namespace Engine {
 #endif
 
         Logger::init({.minLevel = minLevel});
+
+        CVarRegistry::getInstance().init();
 
         if (!impl->platform.init()) {
             Logger::error("Failed to initialize platform");
