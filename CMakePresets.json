@@ -53,6 +53,21 @@
             "toolchainFile": "${sourceDir}/toolchains/macos-arm64-metal.cmake"
         },
         {
+            "name": "tc-ios-arm64-metal",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/ios-arm64-metal.cmake"
+        },
+        {
+            "name": "tc-android-arm64-vulkan",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/android-arm64-vulkan.cmake"
+        },
+        {
+            "name": "tc-wasm-emscripten-wgpu",
+            "hidden": true,
+            "toolchainFile": "${sourceDir}/toolchains/wasm-emscripten-wgpu.cmake"
+        },
+        {
             "name": "debug",
             "hidden": true,
             "cacheVariables": {
@@ -195,6 +210,54 @@
             "inherits": [
                 "base",
                 "tc-macos-arm64-metal",
+                "release"
+            ]
+        },
+        {
+            "name": "android-arm64-vulkan-debug",
+            "inherits": [
+                "base",
+                "tc-android-arm64-vulkan",
+                "debug"
+            ]
+        },
+        {
+            "name": "android-arm64-vulkan-release",
+            "inherits": [
+                "base",
+                "tc-android-arm64-vulkan",
+                "release"
+            ]
+        },
+        {
+            "name": "ios-arm64-metal-debug",
+            "inherits": [
+                "base",
+                "tc-ios-arm64-metal",
+                "debug"
+            ]
+        },
+        {
+            "name": "ios-arm64-metal-release",
+            "inherits": [
+                "base",
+                "tc-ios-arm64-metal",
+                "release"
+            ]
+        },
+        {
+            "name": "wasm-emscripten-wgpu-debug",
+            "inherits": [
+                "base",
+                "tc-wasm-emscripten-wgpu",
+                "debug"
+            ]
+        },
+        {
+            "name": "wasm-emscripten-wgpu-release",
+            "inherits": [
+                "base",
+                "tc-wasm-emscripten-wgpu",
                 "release"
             ]
         }

@@ -5,7 +5,7 @@ PRESET ?= default
 all: configure build
 
 configure:
-	cmake --preset $(PRESET) -S .
+	cmake --preset $(PRESET)
 
 build:
 	cmake --build --preset $(PRESET)

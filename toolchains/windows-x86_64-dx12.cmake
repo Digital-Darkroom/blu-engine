@@ -6,6 +6,7 @@ set(CMAKE_CXX_COMPILER cl)
 
 set(ENGINE_RHI "dx12")
 
+set(VCPKG_TARGET_TRIPLET "x64-windows-static-md")
 list(APPEND VCPKG_MANIFEST_FEATURES "dx12")
 
 include(${CMAKE_CURRENT_LIST_DIR}/../vcpkg/scripts/buildsystems/vcpkg.cmake)

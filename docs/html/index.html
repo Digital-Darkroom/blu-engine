@@ -143,15 +143,15 @@ CMake Presets</h2>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadLeft">Dimension  </th><th class="markdownTableHeadLeft">Values  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyLeft"><b>Platform</b>  </td><td class="markdownTableBodyLeft"><span class="tt">linux</span>, <span class="tt">macos</span>, <span class="tt">windows</span>  </td></tr>
+<td class="markdownTableBodyLeft"><b>Platform</b>  </td><td class="markdownTableBodyLeft"><span class="tt">linux</span>, <span class="tt">macos</span>, <span class="tt">windows</span>, <span class="tt">ios</span>, <span class="tt">android</span>, <span class="tt">wasm</span>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyLeft"><b>Architecture</b>  </td><td class="markdownTableBodyLeft"><span class="tt">x86_64</span>, <span class="tt">arm64</span>  </td></tr>
+<td class="markdownTableBodyLeft"><b>Architecture</b>  </td><td class="markdownTableBodyLeft"><span class="tt">x86_64</span>, <span class="tt">arm64</span>, <span class="tt">emscripten</span>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyLeft"><b>Backend</b>  </td><td class="markdownTableBodyLeft"><span class="tt">vulkan</span>, <span class="tt">dx12</span>, <span class="tt">metal</span>  </td></tr>
+<td class="markdownTableBodyLeft"><b>Backend</b>  </td><td class="markdownTableBodyLeft"><span class="tt">vulkan</span>, <span class="tt">dx12</span>, <span class="tt">metal</span>, <span class="tt">wgpu</span>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyLeft"><b>Build Type</b>  </td><td class="markdownTableBodyLeft"><span class="tt">debug</span>, <span class="tt">release</span>  </td></tr>
 </table>
-<p><span class="tt">dx12</span> is Windows only; <span class="tt">metal</span> is macOS only; <span class="tt">vulkan</span> is fully compatible with Windows and Linux, and partially with MacOS via MoltenVK</p>
+<p><span class="tt">dx12</span> is Windows only; <span class="tt">metal</span> is macOS and iOS only; <span class="tt">vulkan</span> is fully compatible with Windows, Linux, Android, and partially with MacOS via MoltenVK; <span class="tt">wgpu</span> is WASM only.</p>
 <p>Run <span class="tt">cmake --list-preset</span> to list available presets.</p>
 <ol type="1">
 <li><b>Configure project</b></li>

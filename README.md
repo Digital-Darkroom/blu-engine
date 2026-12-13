@@ -58,11 +58,11 @@ Presets follow the naming convention `<platform>-<arch>-<backend>-<build-type>` 
 
 | Dimension | Values |
 | :--- | :--- |
-| **Platform** | `linux`, `macos`, `windows` |
-| **Architecture** | `x86_64`, `arm64` |
-| **Backend** | `vulkan`, `dx12`, `metal` |
+| **Platform** | `linux`, `macos`, `windows`, `ios`, `android`, `wasm` |
+| **Architecture** | `x86_64`, `arm64`, `emscripten` |
+| **Backend** | `vulkan`, `dx12`, `metal`, `wgpu` |
 | **Build Type** | `debug`, `release` |
-`dx12` is Windows only; `metal` is macOS only; `vulkan` is fully compatible with Windows and Linux, and partially with MacOS via MoltenVK
+`dx12` is Windows only; `metal` is macOS and iOS only; `vulkan` is fully compatible with Windows, Linux, Android, and partially with MacOS via MoltenVK; `wgpu` is WASM only.
 
 Run `cmake --list-preset` to list available presets.
 

@@ -81,6 +81,14 @@
                     "platform": "windows"
                 }
             ]
+        },
+        "metal": {
+            "description": "Metal RHI backend",
+            "dependencies": []
+        },
+        "wgpu": {
+            "description": "WebGPU RHI backend",
+            "dependencies": []
         }
     }
 }
