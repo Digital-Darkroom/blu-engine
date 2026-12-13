@@ -1,0 +1,5 @@
+Third-Party Software Notices
+
+Blu Engine itself is licensed under BSD 3-Clause License (see LICENSE.txt)
+
+This software incorporates or links against third-party open-source libraries. Each library remains governed by its own license, with licenses texts bundled in the third_party_licenses/ directory of distributions. 

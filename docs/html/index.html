@@ -92,9 +92,86 @@ $(function(){initNavTree('index.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_README"></a></p>
-<p>A retained mode rendering application engine.</p>
-<p>Featuring DX12, Vulkan, and Metal support, on Windows, Mac, Linux, iOS, and Android, (maybe web via Emscriptem and WGPU).</p>
-<p>Built with an ECS and event system </p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Summary</h1>
+<p>A modular C++ application engine, featuring DX12, Vulkan, and Metal support, on Windows, Mac, Linux, iOS, and Android, (maybe web via Emscripten and WGPU), built with an ECS and event system.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Contributing</h1>
+<p>Please read CONTRIBUTING before making pull requests.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Progress</h1>
+<p>A roadmap can be found in the TODO</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Documentation</h1>
+<p>Full documentation can be found in <a href="https://bluengine.digitaldarkroom.app/html/">docs</a></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Modules</h1>
+<ul>
+<li><b><span class="tt">engine/core</span></b> Core utilities.</li>
+<li><b><span class="tt">engine/platform</span></b> Windowing, input, and OS abstractions.</li>
+<li><b><span class="tt">engine/rhi</span></b> Low-level graphics abstractions.</li>
+<li><b><span class="tt">engine/render</span></b> High-level renderer.</li>
+<li><b><span class="tt">engine/assets</span></b> Asset loading.</li>
+<li><b><span class="tt">engine/runtime</span></b> Main loop and application lifecycle.</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Planned</h2>
+<ul>
+<li><b><span class="tt">engine/vr</span></b> OpenXR VR engine.</li>
+<li><b><span class="tt">engine/ui</span></b> UI layout, state, and interaction system.</li>
+<li><b><span class="tt">engine/scripting</span></b> Lua scripting engine.</li>
+<li><b><span class="tt">engine/physics</span></b> Physics engine.</li>
+<li><b><span class="tt">engine/net</span></b> Networking and transport engine.</li>
+<li><b><span class="tt">engine/audio</span></b> Spatial audio processing.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+How to build</h1>
+<p><b>Run commands from project root</b></p>
+<ol type="1">
+<li><b>Setup VCPKG</b></li>
+</ol>
+<div class="fragment"><div class="line">./vcpkg/bootstrap-vcpkg.sh -disableMetrics</div>
+</div><!-- fragment --><ol type="1">
+<li><b>Install dependencies</b></li>
+</ol>
+<p><b>Additional dependencies may need to be manually installed via the OS package manager depending on OS</b></p>
+<div class="fragment"><div class="line">./vcpkg/vcpkg install --allow-unsupported</div>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+CMake Presets</h2>
+<p>Presets follow the naming convention <span class="tt">&lt;platform&gt;-&lt;arch&gt;-&lt;backend&gt;-&lt;build-type&gt;</span> (e.g <span class="tt">linux-x86_64-vulkan-release</span>)</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadLeft">Dimension  </th><th class="markdownTableHeadLeft">Values  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft"><b>Platform</b>  </td><td class="markdownTableBodyLeft"><span class="tt">linux</span>, <span class="tt">macos</span>, <span class="tt">windows</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyLeft"><b>Architecture</b>  </td><td class="markdownTableBodyLeft"><span class="tt">x86_64</span>, <span class="tt">arm64</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyLeft"><b>Backend</b>  </td><td class="markdownTableBodyLeft"><span class="tt">vulkan</span>, <span class="tt">dx12</span>, <span class="tt">metal</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyLeft"><b>Build Type</b>  </td><td class="markdownTableBodyLeft"><span class="tt">debug</span>, <span class="tt">release</span>  </td></tr>
+</table>
+<p><span class="tt">dx12</span> is Windows only; <span class="tt">metal</span> is macOS only; <span class="tt">vulkan</span> is fully compatible with Windows and Linux, and partially with MacOS via MoltenVK</p>
+<p>Run <span class="tt">cmake --list-preset</span> to list available presets.</p>
+<ol type="1">
+<li><b>Configure project</b></li>
+</ol>
+<div class="fragment"><div class="line">cmake --preset &lt;PRESET&gt;</div>
+</div><!-- fragment --><ol type="1">
+<li><b>Build project</b></li>
+</ol>
+<div class="fragment"><div class="line">cmake --build --preset &lt;PRESET&gt;</div>
+</div><!-- fragment --><ol type="1">
+<li><b>Package project</b></li>
+</ol>
+<p><b>NOTE: Works only on release builds</b></p>
+<div class="fragment"><div class="line">cmake --install build/&lt;PRESET&gt; --prefix build/stage/bluEngine-&lt;PRESET&gt;</div>
+</div><!-- fragment --><div class="fragment"><div class="line">mkdir -p build/dist</div>
+</div><!-- fragment --><div class="fragment"><div class="line">tar -C build/stage -czf build/dist/bluEngine-&lt;PRESET&gt;.tar.gz bluEngine-&lt;PRESET&gt;</div>
+</div><!-- fragment --><p><b>Alternatively you can use make as we ship a <a href="./Makefile">makefile</a></b></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+License</h1>
+<p>Blu Engine is currently licensed under <a href="./LICENSE.txt">BSD-3-Clause</a>. Additionally read <a href="./THIRD_PARTY_NOTICES.txt">third_party_notices</a>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

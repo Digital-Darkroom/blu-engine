@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['mousebuttonevent_0',['MouseButtonEvent',['../structEngine_1_1MouseButtonEvent.html',1,'Engine']]],
-  ['mousemoveevent_1',['MouseMoveEvent',['../structEngine_1_1MouseMoveEvent.html',1,'Engine']]]
+  ['keypressevent_0',['KeyPressEvent',['../structEngine_1_1KeyPressEvent.html',1,'Engine']]],
+  ['keyreleaseevent_1',['KeyReleaseEvent',['../structEngine_1_1KeyReleaseEvent.html',1,'Engine']]]
 ];

@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['engine_0',['Blu Engine',['../index.html',1,'']]]
+  ['cmake_20presets_0',['CMake Presets',['../index.html#autotoc_md8',1,'']]],
+  ['contributing_1',['Contributing',['../index.html#autotoc_md2',1,'']]]
 ];

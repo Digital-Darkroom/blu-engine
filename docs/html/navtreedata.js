@@ -25,6 +25,17 @@
 var NAVTREE =
 [
   [ "Blu Engine", "index.html", [
+    [ "Summary", "index.html#autotoc_md1", null ],
+    [ "Contributing", "index.html#autotoc_md2", null ],
+    [ "Progress", "index.html#autotoc_md3", null ],
+    [ "Documentation", "index.html#autotoc_md4", null ],
+    [ "Modules", "index.html#autotoc_md5", [
+      [ "Planned", "index.html#autotoc_md6", null ]
+    ] ],
+    [ "How to build", "index.html#autotoc_md7", [
+      [ "CMake Presets", "index.html#autotoc_md8", null ]
+    ] ],
+    [ "License", "index.html#autotoc_md9", null ],
     [ "Concepts", "concepts.html", "concepts" ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
