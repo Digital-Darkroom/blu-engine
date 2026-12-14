@@ -1,0 +1,9 @@
+<map id="Engine::Platform::~Platform" name="Engine::Platform::~Platform">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,132,48"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069" title="Cleans up SDL." alt="" coords="180,13,354,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,24,166,26,161,27,132,29"/>
+<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#ab8f90c3b13ca1d25360bf40b5f1575de" title=" " alt="" coords="402,13,553,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="355,24,389,27,384,27,355,29"/>
+<area shape="rect" id="Node000004" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="601,13,746,40"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="554,24,589,27,583,27,554,29"/>
+</map>

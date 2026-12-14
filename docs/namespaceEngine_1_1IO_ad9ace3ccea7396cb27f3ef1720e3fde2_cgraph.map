@@ -1,0 +1,7 @@
+<map id="Engine::IO::readFile" name="Engine::IO::readFile">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,143,32"/>
+<area shape="rect" id="Node000002" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="191,5,333,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,16,177,19,172,19,143,21"/>
+<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="381,5,525,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="333,16,368,19,363,19,333,21"/>
+</map>

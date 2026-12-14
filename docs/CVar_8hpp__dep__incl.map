@@ -1,0 +1,13 @@
+<map id="core/include/console/CVar.hpp" name="core/include/console/CVar.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="272,5,412,48"/>
+<area shape="rect" id="Node000002" href="$CVarRegistry_8hpp.html" title=" " alt="" coords="272,96,412,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="344,61,345,97,340,94,341,66"/>
+<area shape="rect" id="Node000003" href="$CVarRegistry_8cpp.html" title=" " alt="" coords="5,195,229,221"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="307,60,134,197,131,192,302,56"/>
+<area shape="rect" id="Node000004" href="$VulkanSwapchain_8cpp.html" title=" " alt="" coords="456,187,610,229"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="381,55,427,94,517,186,511,186,423,98,380,61"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,145,150,197,148,192,273,144"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="401,143,491,186,486,186,400,148"/>
+<area shape="rect" id="Node000005" href="$Application_8cpp.html" title=" " alt="" coords="253,195,432,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="344,152,345,196,340,193,340,156"/>
+</map>

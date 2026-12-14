@@ -1,0 +1,17 @@
+<map id="rhi/src/metal/instance/MetalInstance.hpp" name="rhi/src/metal/instance/MetalInstance.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="132,5,278,48"/>
+<area shape="rect" id="Node000002" href="$Instance_8hpp.html" title=" " alt="" coords="130,96,280,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,46,207,81,202,79,204,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,245,66,272"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="181,125,152,146,117,173,85,204,57,235,53,231,81,201,114,169,149,142,185,122"/>
+<area shape="rect" id="Node000004" href="$Swapchain_8hpp.html" title=" " alt="" coords="127,171,282,197"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="206,121,207,156,202,154,203,125"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="376,245,444,272"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="225,121,296,168,385,236,379,236,293,173,224,126"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="176,200,80,241,78,236,174,195"/>
+<area shape="rect" id="Node000005" href="$TextureFormat_8hpp.html" title=" " alt="" coords="90,245,261,272"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="202,196,188,233,184,229,198,199"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="241,195,364,240,359,241,240,200"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="285,245,351,272"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="225,195,288,237,283,237,224,200"/>
+</map>

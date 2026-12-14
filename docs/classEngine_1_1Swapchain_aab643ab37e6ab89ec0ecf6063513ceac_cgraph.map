@@ -1,0 +1,19 @@
+<map id="Engine::Swapchain::recreateSwapchain" name="Engine::Swapchain::recreateSwapchain">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,73,147,116"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5" title="Cleans up swapchain." alt="" coords="206,7,347,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,70,198,53,194,56,143,75"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307" title="Creates DX12 swapchain." alt="" coords="206,73,347,116"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,92,192,94,187,96,148,97"/>
+<area shape="rect" id="Node000009" href="$classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b" title="Blocks until all submitted work is done." alt="" coords="195,140,358,167"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="147,113,217,134,211,136,147,118"/>
+<area shape="rect" id="Node000004" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="430,5,572,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="328,70,405,41,432,36,427,38,407,47,330,75"/>
+<area shape="rect" id="Node000006" href="$classEngine_1_1Device.html#a26aa788d77ff9865c9a798a5ce80cc91" title=" " alt="" coords="420,56,581,83"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="347,84,407,80,402,81,348,89"/>
+<area shape="rect" id="Node000007" href="$classEngine_1_1Instance.html#a6a539440a4509a7830bf4d2873b5cf2a" title=" " alt="" coords="416,107,586,133"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="347,100,403,108,397,109,347,105"/>
+<area shape="rect" id="Node000008" href="$classEngine_1_1Window.html#a3a4c0597e92d97821693c5f6dcd4066f" title=" " alt="" coords="406,157,595,184"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="329,114,407,143,432,153,427,152,405,148,329,119"/>
+<area shape="rect" id="Node000005" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="643,5,788,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="572,16,630,18,625,19,572,21"/>
+</map>

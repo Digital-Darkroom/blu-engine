@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Before anything make sure to have read the [README](./README.md) for instructions on building and an introduction to the project, the [TODO](./TODO.md) list and the documentation found at [Documentation](https://bluengine.digitaldarkroom.app/html/).
+Before anything make sure to have read the [README](./README.md) for instructions on building and an introduction to the project, the [TODO](./TODO.md) list and the documentation found at [Documentation](https://bluengine.digitaldarkroom.app/).
 
 ## Coding style
 
@@ -39,7 +39,7 @@ By submitting code to this repository, you agree that your contribution is licen
 - **Bug fixes:** Feel free to open a PR directly for a clear, isolated bug.
 - **New features:** For new features open an issue first to discuss the change.
 - Build the library, instructions are at [README](./README.md#how-to-build).
-- Familiarize yourself with the documentation found at [Documentation](https://bluengine.digitaldarkroom.app/html/).
+- Familiarize yourself with the documentation found at [Documentation](https://bluengine.digitaldarkroom.app/).
 - Familiarize yourself with the TODO list found at [TODO](./TODO.md).
 - Read over the codebase.
 - Fork the repo and create a descriptive branch from `master`.

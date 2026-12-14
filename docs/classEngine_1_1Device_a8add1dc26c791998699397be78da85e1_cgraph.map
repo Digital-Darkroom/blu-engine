@@ -1,0 +1,9 @@
+<map id="Engine::Device::createDevice" name="Engine::Device::createDevice">
+<area shape="rect" id="Node000001" title="Creates DirectX adapter and selects device." alt="" coords="5,31,201,57"/>
+<area shape="rect" id="Node000002" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="263,5,405,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,31,250,28,245,29,202,36"/>
+<area shape="rect" id="Node000004" href="$classEngine_1_1Instance.html#a6a539440a4509a7830bf4d2873b5cf2a" title=" " alt="" coords="249,56,419,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,52,236,58,231,58,201,57"/>
+<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="467,5,611,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,16,454,18,449,19,406,21"/>
+</map>

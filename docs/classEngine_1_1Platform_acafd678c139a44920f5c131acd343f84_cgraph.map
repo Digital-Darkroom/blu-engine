@@ -1,0 +1,7 @@
+<map id="Engine::Platform::pollEvents" name="Engine::Platform::pollEvents">
+<area shape="rect" id="Node000001" title="Polls SDL events." alt="" coords="5,31,193,57"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1EventBus.html#aca32012ec7ec803256ae1684b8c4f827" title=" " alt="" coords="250,5,434,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,32,238,29,232,30,194,37"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3" title=" " alt="" coords="241,56,443,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,51,228,57,223,57,193,56"/>
+</map>

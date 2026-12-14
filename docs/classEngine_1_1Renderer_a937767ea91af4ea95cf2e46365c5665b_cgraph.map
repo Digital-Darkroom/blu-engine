@@ -1,0 +1,18 @@
+<map id="Engine::Renderer::init" name="Engine::Renderer::init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,72,153,99"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1EventBus.html#adbba7107abdcc0f9a7d598d27b4d04a2" title=" " alt="" coords="201,21,402,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,69,227,51,223,53,142,74"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5" title="Create Vulkan shader module." alt="" coords="204,72,400,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,83,191,85,186,86,153,88"/>
+<area shape="rect" id="Node000008" href="$classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3" title=" " alt="" coords="201,123,403,149"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="141,97,228,118,223,120,141,102"/>
+<area shape="rect" id="Node000004" href="$namespaceEngine_1_1ShaderCompiler.html#ae70e5981cd7fca4fb5dba2ca1ac932b5" title="Compiles Slang shader into one of the following: SPIR&#45;V, DXIL, MSL, or GLSL." alt="" coords="451,5,613,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="357,69,402,57,433,52,438,51,404,63,359,74"/>
+<area shape="rect" id="Node000005" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="661,97,804,124"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="400,88,648,105,643,106,400,94"/>
+<area shape="rect" id="Node000007" href="$namespaceEngine_1_1IO.html#ad9ace3ccea7396cb27f3ef1720e3fde2" title=" " alt="" coords="464,123,601,149"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="366,97,456,119,451,119,366,102"/>
+<area shape="rect" id="Node000006" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="852,97,996,124"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="804,108,839,111,834,111,804,113"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="601,125,643,122,649,121,601,130"/>
+</map>

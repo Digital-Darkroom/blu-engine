@@ -1,5 +1,0 @@
-var searchData=
-[
-  ['fence_0',['Fence',['../classEngine_1_1Fence.html',1,'Engine']]],
-  ['fenceinfo_1',['FenceInfo',['../structEngine_1_1Fence_1_1FenceInfo.html',1,'Engine::Fence']]]
-];

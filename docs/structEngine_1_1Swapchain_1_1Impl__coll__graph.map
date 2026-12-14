@@ -1,0 +1,11 @@
+<map id="Engine::Swapchain::Impl" name="Engine::Swapchain::Impl">
+<area shape="rect" id="Node000001" title=" " alt="" coords="445,101,611,128"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,255,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,35,346,47,421,64,465,80,504,101,499,101,463,85,420,69,345,52,270,40"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="47,72,213,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,90,446,107,442,110,228,95"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="63,123,197,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="212,143,312,141,420,133,469,128,464,129,421,139,312,146,213,148"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="63,196,197,239"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="212,220,313,216,368,207,420,192,447,179,473,161,511,129,516,127,476,165,450,183,422,197,369,213,314,221,213,226"/>
+</map>

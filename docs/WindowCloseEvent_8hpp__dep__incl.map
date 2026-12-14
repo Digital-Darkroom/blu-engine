@@ -1,0 +1,12 @@
+<map id="core/include/events/impl/platform/WindowCloseEvent.hpp" name="core/include/events/impl/platform/WindowCloseEvent.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="189,5,374,64"/>
+<area shape="rect" id="Node000002" href="$Events_8hpp.html" title=" " alt="" coords="22,112,157,155"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,73,132,114,129,109,213,69"/>
+<area shape="rect" id="Node000004" href="$Application_8hpp.html" title=" " alt="" coords="180,120,383,147"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="283,77,284,121,279,118,280,81"/>
+<area shape="rect" id="Node000005" href="$Application_8cpp.html" title=" " alt="" coords="264,203,443,229"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="359,70,381,89,397,111,402,137,395,162,382,186,367,205,364,200,377,183,390,160,397,136,392,113,377,92,358,75"/>
+<area shape="rect" id="Node000003" href="$Platform_8cpp.html" title=" " alt="" coords="5,203,174,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="91,169,92,203,87,201,88,172"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="304,156,345,203,340,202,302,161"/>
+</map>

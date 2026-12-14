@@ -1,0 +1,21 @@
+<map id="rhi/src/vulkan/command/VulkanCommandList.hpp" name="rhi/src/vulkan/command/VulkanCommandList.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="254,5,424,48"/>
+<area shape="rect" id="Node000002" href="$CommandList_8hpp.html" title=" " alt="" coords="49,96,237,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="286,50,189,92,187,87,291,47"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="441,96,592,123"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="385,46,477,89,472,89,384,51"/>
+<area shape="rect" id="Node000007" href="$Swapchain_8hpp.html" title=" " alt="" coords="261,96,417,123"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="341,46,341,82,337,79,337,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="221,171,281,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="163,121,222,161,217,162,161,126"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,171,105,197"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="130,122,83,163,80,159,125,124"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="129,171,197,197"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="148,121,158,157,153,155,145,125"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="326,122,279,163,277,158,321,124"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="311,123,209,167,207,162,306,124"/>
+<area shape="rect" id="Node000008" href="$TextureFormat_8hpp.html" title=" " alt="" coords="396,171,567,197"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="364,121,446,163,440,163,363,126"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="306,171,372,197"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="341,121,341,157,337,153,337,125"/>
+</map>

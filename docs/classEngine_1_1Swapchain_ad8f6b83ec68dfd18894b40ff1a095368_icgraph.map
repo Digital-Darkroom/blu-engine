@@ -1,0 +1,11 @@
+<map id="Engine::Swapchain::Swapchain" name="Engine::Swapchain::Swapchain">
+<area shape="rect" id="Node000001" title=" " alt="" coords="195,105,336,148"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Swapchain.html#a547378a4bf0185073d41261b873a810e" title=" " alt="" coords="5,5,147,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,98,145,62,125,51,124,46,148,58,216,96"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Swapchain.html#a9dd7e600cea47180ca6e797e5c84922f" title=" " alt="" coords="5,72,147,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="177,113,147,108,146,103,182,111"/>
+<area shape="rect" id="Node000004" href="$classEngine_1_1Swapchain.html#a5e0e5c42bfa41f799235fff59d1ce7c0" title=" " alt="" coords="5,139,147,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="177,143,148,150,146,145,182,141"/>
+<area shape="rect" id="Node000005" href="$classEngine_1_1Swapchain.html#a5ef4630ff8fb5c26b9e13052f63384b3" title=" " alt="" coords="5,205,147,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="216,155,148,196,125,207,123,202,145,191,211,157"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="Engine::Device::getImpl" name="Engine::Device::getImpl">
+<area shape="rect" id="Node000001" title=" " alt="" coords="428,72,589,99"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1CommandList.html#a8b197de056a7872e83576856a3e6d6f5" title="Creates Vulkan command pool and buffer." alt="" coords="212,5,362,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="438,68,363,49,363,44,443,67"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Fence.html#a488e5d4f3e5fa96125818a691460dc86" title=" " alt="" coords="195,72,380,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="410,86,381,88,380,83,415,85"/>
+<area shape="rect" id="Node000004" href="$classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307" title="Creates DX12 swapchain." alt="" coords="217,123,358,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="444,103,359,128,358,123,438,104"/>
+<area shape="rect" id="Node000005" href="$classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac" title=" " alt="" coords="5,123,147,165"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="199,144,147,147,147,141,204,144"/>
+</map>

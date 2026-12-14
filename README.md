@@ -2,7 +2,7 @@
 
 ## Summary
 
-A modular C++ application engine, featuring DX12, Vulkan, and Metal support, on Windows, Mac, Linux, iOS, and Android, (maybe web via Emscripten and WGPU), built with an ECS and event system.
+A modular C++ application engine, featuring DX12, Vulkan, Metal, WebGPU support, on Windows, Mac, Linux, iOS, Android, web via Emscripten, built with an ECS and event system.
 
 ## Contributing
 
@@ -14,7 +14,7 @@ A roadmap can be found in the [TODO](./TODO.md)
 
 ## Documentation
 
-Full documentation can be found in [docs](https://bluengine.digitaldarkroom.app/html/)
+Full documentation can be found in [docs](https://bluengine.digitaldarkroom.app/)
 
 ## Modules
 
@@ -48,7 +48,7 @@ Full documentation can be found in [docs](https://bluengine.digitaldarkroom.app/
 
 **Additional dependencies may need to be manually installed via the OS package manager depending on OS**
 
-```
+```bash
 ./vcpkg/vcpkg install --allow-unsupported
 ```
 
@@ -62,9 +62,12 @@ Presets follow the naming convention `<platform>-<arch>-<backend>-<build-type>` 
 | **Architecture** | `x86_64`, `arm64`, `emscripten` |
 | **Backend** | `vulkan`, `dx12`, `metal`, `wgpu` |
 | **Build Type** | `debug`, `release` |
-`dx12` is Windows only; `metal` is macOS and iOS only; `vulkan` is fully compatible with Windows, Linux, Android, and partially with MacOS via MoltenVK; `wgpu` is WASM only.
+`dx12` is Windows only; `metal` is macOS and iOS only; `vulkan` is fully compatible with Windows, Linux, Android, and partially with macOS via MoltenVK; `wgpu` is WASM only.
 
-Run `cmake --list-preset` to list available presets.
+Run to list available presets.
+```bash
+cmake --list-preset
+```
 
 3. **Configure project**
 

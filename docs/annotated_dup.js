@@ -1,0 +1,38 @@
+var annotated_dup =
+[
+    [ "Engine", "namespaceEngine.html", [
+      [ "ShaderCompiler", "namespaceEngine_1_1ShaderCompiler.html", [
+        [ "ShaderCompileDesc", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc" ],
+        [ "ShaderCompileResult", "structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html", "structEngine_1_1ShaderCompiler_1_1ShaderCompileResult" ]
+      ] ],
+      [ "Logger", "namespaceEngine_1_1Logger.html", [
+        [ "Config", "structEngine_1_1Logger_1_1Config.html", "structEngine_1_1Logger_1_1Config" ]
+      ] ],
+      [ "CVar", "classEngine_1_1CVar.html", "classEngine_1_1CVar" ],
+      [ "CVarRegistry", "classEngine_1_1CVarRegistry.html", "classEngine_1_1CVarRegistry" ],
+      [ "ICVar", "classEngine_1_1ICVar.html", "classEngine_1_1ICVar" ],
+      [ "Event", "classEngine_1_1Event.html", "classEngine_1_1Event" ],
+      [ "EventBus", "classEngine_1_1EventBus.html", "classEngine_1_1EventBus" ],
+      [ "EventListener", "classEngine_1_1EventListener.html", "classEngine_1_1EventListener" ],
+      [ "CVarValueChangeEvent", "structEngine_1_1CVarValueChangeEvent.html", "structEngine_1_1CVarValueChangeEvent" ],
+      [ "KeyPressEvent", "structEngine_1_1KeyPressEvent.html", "structEngine_1_1KeyPressEvent" ],
+      [ "KeyReleaseEvent", "structEngine_1_1KeyReleaseEvent.html", "structEngine_1_1KeyReleaseEvent" ],
+      [ "MouseButtonEvent", "structEngine_1_1MouseButtonEvent.html", "structEngine_1_1MouseButtonEvent" ],
+      [ "MouseMoveEvent", "structEngine_1_1MouseMoveEvent.html", "structEngine_1_1MouseMoveEvent" ],
+      [ "WindowCloseEvent", "structEngine_1_1WindowCloseEvent.html", "structEngine_1_1WindowCloseEvent" ],
+      [ "WindowResizeEvent", "structEngine_1_1WindowResizeEvent.html", "structEngine_1_1WindowResizeEvent" ],
+      [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
+      [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
+      [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
+      [ "Renderer", "classEngine_1_1Renderer.html", "classEngine_1_1Renderer" ],
+      [ "CommandList", "classEngine_1_1CommandList.html", "classEngine_1_1CommandList" ],
+      [ "Device", "classEngine_1_1Device.html", "classEngine_1_1Device" ],
+      [ "Fence", "classEngine_1_1Fence.html", "classEngine_1_1Fence" ],
+      [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
+      [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
+      [ "Pipeline", "classEngine_1_1Pipeline.html", "classEngine_1_1Pipeline" ],
+      [ "PipelineLayout", "classEngine_1_1PipelineLayout.html", "classEngine_1_1PipelineLayout" ],
+      [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
+      [ "Application", "classEngine_1_1Application.html", "classEngine_1_1Application" ]
+    ] ]
+];

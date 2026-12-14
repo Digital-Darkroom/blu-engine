@@ -1,0 +1,19 @@
+<map id="rhi/src/vulkan/display/VulkanSwapchain.hpp" name="rhi/src/vulkan/display/VulkanSwapchain.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="359,5,512,48"/>
+<area shape="rect" id="Node000002" href="$Swapchain_8hpp.html" title=" " alt="" coords="170,96,325,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="390,48,292,92,290,87,385,50"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="350,96,407,123"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="423,47,398,85,394,81,419,50"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="431,96,557,123"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="452,46,478,84,473,82,450,51"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="582,96,732,123"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="493,46,610,90,605,90,492,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,171,66,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,126,81,170,79,165,210,121"/>
+<area shape="rect" id="Node000004" href="$TextureFormat_8hpp.html" title=" " alt="" coords="90,171,261,197"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="237,122,200,162,197,157,232,124"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="285,171,354,197"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="261,121,299,160,294,159,259,126"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="378,171,445,197"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="277,121,371,164,366,164,275,126"/>
+</map>
