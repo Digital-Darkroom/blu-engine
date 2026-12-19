@@ -1,4 +1,5 @@
 # TODO list
+
 `[ ] for not complete, [x] for complete, and [-] for in progress` 
 
 ## Core subsystem
@@ -21,7 +22,7 @@
 ## RHI subsystem
 
 | **Feature** | **Header** | **Vulkan** | **DX12** | **Metal** | **WebGPU** |
-| :--- | | :---: | | :---: | | :---: | | :---: |   
+| :--- | | :---: | | :---: | | :---: | | :---: |  
 | Instance | [x] | [x] | [x] | [x] | [ ] | 
 | Physical device | [x] | [x] | [x] | [ ] | [ ] |
 | Logical device | [x] | [x] | [x] | [ ] | [ ] | 
