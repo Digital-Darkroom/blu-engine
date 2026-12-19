@@ -24,7 +24,10 @@
             ],
             "platform": "linux"
         },
-        "shader-slang",
+        {
+            "name": "shader-slang",
+            "platform": "linux | osx | windows"
+        },
         {
             "name": "freetype",
             "features": [
@@ -52,7 +55,10 @@
             "description": "Vulkan RHI backend",
             "dependencies": [
                 "vulkan-headers",
-                "vulkan-loader",
+                {
+                    "name": "vulkan-loader",
+                    "platform": "!android"
+                },
                 "vulkan-memory-allocator",
                 {
                     "name": "openxr-loader",
