@@ -1,4 +1,5 @@
 #include "vulkan/pipeline/VulkanPipeline.hpp"
+#include <console/CVarRegistry.hpp>
 #include <cstdint>
 #include <device/Device.hpp>
 #include <format/TextureFormat.hpp>
@@ -64,9 +65,9 @@ namespace Engine {
 
         std::vector<vk::VertexInputBindingDescription> bindings;
 
-        bindings.reserve(info.vertexAttributes.size());
+        bindings.reserve(info.vertexBindings.size());
 
-        for (const auto& binding: bindings) {
+        for (const auto& binding: info.vertexBindings) {
             bindings.push_back(
                     {.binding = binding.binding, .stride = binding.stride, .inputRate = vk::VertexInputRate::eVertex});
         }
@@ -100,7 +101,7 @@ namespace Engine {
         vk::PipelineVertexInputStateCreateInfo vertexInput{
                 .vertexBindingDescriptionCount = static_cast<uint32_t>(bindings.size()),
                 .pVertexBindingDescriptions = bindings.data(),
-                .vertexAttributeDescriptionCount = static_cast<uint32_t>(bindings.size()),
+                .vertexAttributeDescriptionCount = static_cast<uint32_t>(attributes.size()),
                 .pVertexAttributeDescriptions = attributes.data(),
         };
 
@@ -108,8 +109,11 @@ namespace Engine {
 
         vk::PipelineViewportStateCreateInfo viewport{.viewportCount = 1, .scissorCount = 1};
 
+
         vk::PipelineRasterizationStateCreateInfo rasterization{
-                .polygonMode = vk::PolygonMode::eFill, // NOTE: use eLine for wires
+                .polygonMode = CVarRegistry::getInstance().getCVarByName<bool>("wireframes")->getValue()
+                                       ? vk::PolygonMode::eLine
+                                       : vk::PolygonMode::eFill, // NOTE: use eLine for wires
                 .cullMode =
                         [&info]() {
                             switch (info.cullMode) {

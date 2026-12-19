@@ -19,6 +19,15 @@
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"
 #include "vulkan/vulkan.hpp"
+#define VMA_IMPLEMENTATION
+#ifndef NDEBUG
+// log all mem allocations of vma allocator
+#define VMA_DEBUG_LOG(format, ...)                                                                                     \
+    do {                                                                                                               \
+        Engine::Logger::trace("VMA: " format, ##__VA_ARGS__);                                                          \
+    } while (0)
+#endif
+#include <vk_mem_alloc.h>
 
 namespace Engine {
     namespace {
@@ -53,6 +62,7 @@ namespace Engine {
                                                  vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
                                                  vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>();
             bool supportsRequiredFeatures =
+                    features.template get<vk::PhysicalDeviceFeatures2>().features.fillModeNonSolid &&
                     features.template get<vk::PhysicalDeviceVulkan11Features>().shaderDrawParameters &&
                     features.template get<vk::PhysicalDeviceVulkan12Features>().timelineSemaphore &&
                     features.template get<vk::PhysicalDeviceVulkan13Features>().synchronization2 &&
@@ -66,15 +76,15 @@ namespace Engine {
 
     Device::Device() = default;
 
-    Device::~Device() = default;
+    Device::~Device() { vmaDestroyAllocator(impl->allocator); }
 
     /**
      * @brief Picks physical device and creates logical device
      *
      * @return False on failure
      */
-    bool Device::createDevice(const DeviceInfo& deviceInfo) {
-        const Instance::Impl* instanceImpl = deviceInfo.instance.getImpl();
+    bool Device::createDevice(Instance& instance) {
+        const Instance::Impl* instanceImpl = instance.getImpl();
 
         auto physicalDevices = instanceImpl->instance.enumeratePhysicalDevices();
 
@@ -157,7 +167,7 @@ namespace Engine {
                                vk::PhysicalDeviceVulkan12Features, vk::PhysicalDeviceVulkan13Features,
                                vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
                                vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>
-                    featureChain = {{},
+                    featureChain = {{.features = {.fillModeNonSolid = true}},
                                     {.shaderDrawParameters = true},
                                     {.timelineSemaphore = true},
                                     {.synchronization2 = true, .dynamicRendering = true},
@@ -176,6 +186,14 @@ namespace Engine {
 
             VK_TRY(deviceImpl->device = vk::raii::Device(deviceImpl->physicalDevice, deviceCreateInfo));
             VK_TRY(deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, deviceImpl->queueIndex, 0));
+
+            VmaAllocatorCreateInfo createInfo{.physicalDevice = *deviceImpl->physicalDevice,
+                                              .device = *deviceImpl->device,
+                                              .instance = *instanceImpl->instance,
+                                              .vulkanApiVersion = vk::ApiVersion14};
+
+            if (vmaCreateAllocator(&createInfo, &deviceImpl->allocator) != VK_SUCCESS)
+                return false;
 
             impl = std::move(deviceImpl);
 
@@ -235,21 +253,38 @@ namespace Engine {
     }
 
     /**
+     * @brief Submits with no render target
+     *
+     * @note Add waitIdle() after call because no fence
+     * @note Do not use for rendering
+     *
+     * @param commandList Target command list
+     */
+    void Device::submitImmediate(CommandList& commandList) {
+        vk::SubmitInfo submitInfo{
+                .commandBufferCount = 1,
+                .pCommandBuffers = &*commandList.getImpl()->commandBuffer,
+        };
+
+        impl->graphicsQueue.submit(submitInfo, nullptr);
+    }
+
+    /**
      * @brief Presents acquired swapchain image
      *
      * @param presentInfo Present info
      * @return False on failure
      */
-    bool Device::present(const PresentInfo& presentInfo) {
-        const Swapchain::Impl* swapchainImpl = presentInfo.swapchain.getImpl();
+    bool Device::present(Swapchain& swapchain) {
+        const Swapchain::Impl* swapchainImpl = swapchain.getImpl();
 
-        vk::SwapchainKHR swapchain = *swapchainImpl->swapchain;
+        vk::SwapchainKHR vkSwapchain = *swapchainImpl->swapchain;
         vk::Semaphore waitSemaphore = *swapchainImpl->presentSemaphores[swapchainImpl->currentImageIndex];
 
         vk::PresentInfoKHR presentInfoKHR{.waitSemaphoreCount = 1,
                                           .pWaitSemaphores = &waitSemaphore,
                                           .swapchainCount = 1,
-                                          .pSwapchains = &swapchain,
+                                          .pSwapchains = &vkSwapchain,
                                           .pImageIndices = &swapchainImpl->currentImageIndex};
 
         vk::Result result{};

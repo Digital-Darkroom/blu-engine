@@ -43,7 +43,9 @@
         "msdfgen",
         "gamenetworkingsockets",
         "steam-audio",
-        "joltphysics"
+        "joltphysics",
+        "sol2",
+        "openxr-loader"
     ],
     "features": {
         "vulkan": {
@@ -52,6 +54,12 @@
                 "vulkan-headers",
                 "vulkan-loader",
                 "vulkan-memory-allocator",
+                {
+                    "name": "openxr-loader",
+                    "features": [
+                        "vulkan"
+                    ]
+                },
                 {
                     "name": "sdl3",
                     "features": [
@@ -74,6 +82,10 @@
             "dependencies": [
                 {
                     "name": "directx-headers",
+                    "platform": "windows"
+                },
+                {
+                    "name": "d3d12-memory-allocator",
                     "platform": "windows"
                 },
                 {

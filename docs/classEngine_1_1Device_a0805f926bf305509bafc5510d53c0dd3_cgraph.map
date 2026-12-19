@@ -1,0 +1,8 @@
+<map id="Engine::Device::present" name="Engine::Device::present">
+<area shape="rect" id="Node000001" title="Presents acquired swapchain image." alt="" coords="5,55,167,81"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Swapchain.html#a41beb8ba458becbdfba1ab04015de63d" title=" " alt="" coords="235,5,376,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,51,223,42,218,44,162,57"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Device.html#a2420518f1639a43d38fd830ce4de7d3e" title=" " alt="" coords="215,96,397,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="161,79,219,92,214,93,161,85"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="268,95,262,87,267,77,282,71,306,69,332,72,347,81,342,80,331,77,306,75,283,77,270,81,267,87,273,97"/>
+</map>

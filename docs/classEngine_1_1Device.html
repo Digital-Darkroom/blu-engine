@@ -28,7 +28,7 @@
   <td id="projectalign">
    <div id="projectname">Blu Engine
    </div>
-   <div id="projectbrief">Cross-platform C++ game engine</div>
+   <div id="projectbrief">Cross-platform C++ application engine</div>
   </td>
  </tr>
  </tbody>
@@ -97,9 +97,7 @@ $(function(){initNavTree('classEngine_1_1Device.html','','classEngine_1_1Device-
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:DeviceInfo" id="r_DeviceInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a></td></tr>
 <tr class="memitem:SubmitInfo" id="r_SubmitInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1SubmitInfo.html">SubmitInfo</a></td></tr>
-<tr class="memitem:PresentInfo" id="r_PresentInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a></td></tr>
 <tr class="memitem:Impl" id="r_Impl"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -110,12 +108,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a605e42483680c332d3d6ed9aad290d83" id="r_a605e42483680c332d3d6ed9aad290d83"><td class="memItemLeft"><a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a605e42483680c332d3d6ed9aad290d83">operator=</a> (const <a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device</a> &amp;)=delete</td></tr>
 <tr class="memitem:a83a66ba88dea4960ba17a1c6411d6370" id="r_a83a66ba88dea4960ba17a1c6411d6370"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a83a66ba88dea4960ba17a1c6411d6370">Device</a> (Device &amp;&amp;)=delete</td></tr>
 <tr class="memitem:ab3e4e1103406d2d2db5cc6689e794271" id="r_ab3e4e1103406d2d2db5cc6689e794271"><td class="memItemLeft"><a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab3e4e1103406d2d2db5cc6689e794271">operator=</a> (<a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device</a> &amp;&amp;)=delete</td></tr>
-<tr class="memitem:a8add1dc26c791998699397be78da85e1" id="r_a8add1dc26c791998699397be78da85e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8add1dc26c791998699397be78da85e1">createDevice</a> (const <a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a> &amp;deviceInfo)</td></tr>
-<tr class="memdesc:a8add1dc26c791998699397be78da85e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
+<tr class="memitem:af2a38f4b4de9c4317898d544831d5043" id="r_af2a38f4b4de9c4317898d544831d5043"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af2a38f4b4de9c4317898d544831d5043">createDevice</a> (<a class="el" href="classEngine_1_1Instance.html">Instance</a> &amp;instance)</td></tr>
+<tr class="memdesc:af2a38f4b4de9c4317898d544831d5043"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates DirectX adapter and selects device.  <br /></td></tr>
 <tr class="memitem:a9ed303e1fe1a80735aa85a923c1d9640" id="r_a9ed303e1fe1a80735aa85a923c1d9640"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9ed303e1fe1a80735aa85a923c1d9640">submit</a> (const <a class="el" href="structEngine_1_1Device_1_1SubmitInfo.html">SubmitInfo</a> &amp;submitInfo)</td></tr>
 <tr class="memdesc:a9ed303e1fe1a80735aa85a923c1d9640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submits command list to graphics queue.  <br /></td></tr>
-<tr class="memitem:a43eb423bce12c74e23a553c3d0e97796" id="r_a43eb423bce12c74e23a553c3d0e97796"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a43eb423bce12c74e23a553c3d0e97796">present</a> (const <a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a> &amp;presentInfo)</td></tr>
-<tr class="memdesc:a43eb423bce12c74e23a553c3d0e97796"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presents acquired swapchain image.  <br /></td></tr>
+<tr class="memitem:ac9823c9819429e5fbbc3f9c6b69feadd" id="r_ac9823c9819429e5fbbc3f9c6b69feadd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac9823c9819429e5fbbc3f9c6b69feadd">submitImmediate</a> (<a class="el" href="#a7a4ba63b8c8ef563c010b950ed024f33">CommandList</a> &amp;commandList)</td></tr>
+<tr class="memdesc:ac9823c9819429e5fbbc3f9c6b69feadd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submits with no render target.  <br /></td></tr>
+<tr class="memitem:a0805f926bf305509bafc5510d53c0dd3" id="r_a0805f926bf305509bafc5510d53c0dd3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0805f926bf305509bafc5510d53c0dd3">present</a> (<a class="el" href="#a2420518f1639a43d38fd830ce4de7d3e">Swapchain</a> &amp;swapchain)</td></tr>
+<tr class="memdesc:a0805f926bf305509bafc5510d53c0dd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presents acquired swapchain image.  <br /></td></tr>
 <tr class="memitem:a0e72b8d8d2a24e3d5a9e2d4bd43f388b" id="r_a0e72b8d8d2a24e3d5a9e2d4bd43f388b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0e72b8d8d2a24e3d5a9e2d4bd43f388b">waitIdle</a> ()</td></tr>
 <tr class="memdesc:a0e72b8d8d2a24e3d5a9e2d4bd43f388b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blocks until all submitted work is done.  <br /></td></tr>
 <tr class="memitem:a26aa788d77ff9865c9a798a5ce80cc91" id="r_a26aa788d77ff9865c9a798a5ce80cc91"><td class="memItemLeft"><a class="el" href="structEngine_1_1Device_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a26aa788d77ff9865c9a798a5ce80cc91">getImpl</a> ()</td></tr>
@@ -187,6 +187,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
+<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00079">79</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
+
 </div>
 </div>
 <a id="a32875cf877c8ffcabd460a46bfb0dce2" name="a32875cf877c8ffcabd460a46bfb0dce2"></a>
@@ -254,8 +256,8 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a8add1dc26c791998699397be78da85e1" name="a8add1dc26c791998699397be78da85e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8add1dc26c791998699397be78da85e1">&#9670;&#160;</a></span>createDevice()</h2>
+<a id="af2a38f4b4de9c4317898d544831d5043" name="af2a38f4b4de9c4317898d544831d5043"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2a38f4b4de9c4317898d544831d5043">&#9670;&#160;</a></span>createDevice()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -263,7 +265,7 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">bool Engine::Device::createDevice </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structEngine_1_1Device_1_1DeviceInfo.html">DeviceInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>deviceInfo</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classEngine_1_1Instance.html">Instance</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>instance</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -283,11 +285,11 @@ False on failure </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="Dx12Device_8cpp_source.html#l00025">25</a> of file <a class="el" href="Dx12Device_8cpp_source.html">Dx12Device.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="Logger_8hpp_source.html#l00041">Engine::Logger::error()</a>, <a class="el" href="Dx12Instance_8hpp_source.html#l00011">Engine::Instance::Impl::factory</a>, <a class="el" href="Instance_8hpp_source.html#l00044">Engine::Instance::getImpl()</a>, and <a class="el" href="Device_8hpp_source.html#l00019">Engine::Device::DeviceInfo::instance</a>.</p>
+<p class="reference">References <a class="el" href="Logger_8hpp_source.html#l00041">Engine::Logger::error()</a>, <a class="el" href="Dx12Instance_8hpp_source.html#l00011">Engine::Instance::Impl::factory</a>, and <a class="el" href="VulkanInstance_8hpp_source.html#l00009">Engine::Instance::Impl::instance</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a8add1dc26c791998699397be78da85e1_cgraph.svg" width="618" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_af2a38f4b4de9c4317898d544831d5043_cgraph.svg" width="590" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -315,13 +317,13 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Device_8hpp_source.html#l00056">56</a> of file <a class="el" href="Device_8hpp_source.html">Device.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Device_8hpp_source.html#l00050">50</a> of file <a class="el" href="Device_8hpp_source.html">Device.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="VulkanCommandList_8cpp_source.html#l00049">Engine::CommandList::createCommandList()</a>, <a class="el" href="VulkanFence_8cpp_source.html#l00016">Engine::Fence::createFence()</a>, and <a class="el" href="Dx12Swapchain_8cpp_source.html#l00049">Engine::Swapchain::createSwapchain()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="VulkanBuffer_8cpp_source.html#l00032">Engine::Buffer::createBuffer()</a>, <a class="el" href="VulkanCommandList_8cpp_source.html#l00053">Engine::CommandList::createCommandList()</a>, <a class="el" href="VulkanFence_8cpp_source.html#l00016">Engine::Fence::createFence()</a>, and <a class="el" href="Dx12Swapchain_8cpp_source.html#l00049">Engine::Swapchain::createSwapchain()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a26aa788d77ff9865c9a798a5ce80cc91_icgraph.svg" width="595" height="171"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a26aa788d77ff9865c9a798a5ce80cc91_icgraph.svg" width="602" height="222"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -349,7 +351,7 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Device_8hpp_source.html#l00058">58</a> of file <a class="el" href="Device_8hpp_source.html">Device.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Device_8hpp_source.html#l00052">52</a> of file <a class="el" href="Device_8hpp_source.html">Device.hpp</a>.</p>
 
 </div>
 </div>
@@ -408,17 +410,17 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device()</a>.</p>
+<p class="reference">References <a class="el" href="#a243ff3c7f26ef8bc282a7e672253b397">Device()</a>, <a class="el" href="Device_8hpp_source.html#l00013">CommandList</a>, and <a class="el" href="Device_8hpp_source.html#l00012">Swapchain</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_ab3e4e1103406d2d2db5cc6689e794271_cgraph.svg" width="392" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_ab3e4e1103406d2d2db5cc6689e794271_cgraph.svg" width="432" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="a43eb423bce12c74e23a553c3d0e97796" name="a43eb423bce12c74e23a553c3d0e97796"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a43eb423bce12c74e23a553c3d0e97796">&#9670;&#160;</a></span>present()</h2>
+<a id="a0805f926bf305509bafc5510d53c0dd3" name="a0805f926bf305509bafc5510d53c0dd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0805f926bf305509bafc5510d53c0dd3">&#9670;&#160;</a></span>present()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -426,7 +428,7 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">bool Engine::Device::present </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structEngine_1_1Device_1_1PresentInfo.html">PresentInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>presentInfo</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a2420518f1639a43d38fd830ce4de7d3e">Swapchain</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>swapchain</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -441,13 +443,13 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00243">243</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00278">278</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="VulkanSwapchain_8hpp_source.html#l00018">Engine::Swapchain::Impl::currentImageIndex</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00016">Engine::Swapchain::Impl::presentSemaphores</a>, <a class="el" href="Device_8hpp_source.html#l00030">Engine::Device::PresentInfo::swapchain</a>, <a class="el" href="Dx12Swapchain_8hpp_source.html#l00011">Engine::Swapchain::Impl::swapchain</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
+<p class="reference">References <a class="el" href="VulkanSwapchain_8hpp_source.html#l00018">Engine::Swapchain::Impl::currentImageIndex</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00016">Engine::Swapchain::Impl::presentSemaphores</a>, <a class="el" href="Device_8hpp_source.html#l00012">Swapchain</a>, <a class="el" href="Dx12Swapchain_8hpp_source.html#l00011">Engine::Swapchain::Impl::swapchain</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a43eb423bce12c74e23a553c3d0e97796_cgraph.svg" width="362" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a0805f926bf305509bafc5510d53c0dd3_cgraph.svg" width="403" height="128"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -476,13 +478,50 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00195">195</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00213">213</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="VulkanSwapchain_8hpp_source.html#l00017">Engine::Swapchain::Impl::acquireIndex</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00015">Engine::Swapchain::Impl::acquireSemaphores</a>, <a class="el" href="VulkanCommandList_8hpp_source.html#l00010">Engine::CommandList::Impl::commandBuffer</a>, <a class="el" href="Device_8hpp_source.html#l00023">Engine::Device::SubmitInfo::commandList</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00018">Engine::Swapchain::Impl::currentImageIndex</a>, <a class="el" href="Device_8hpp_source.html#l00025">Engine::Device::SubmitInfo::fence</a>, <a class="el" href="Device_8hpp_source.html#l00026">Engine::Device::SubmitInfo::fenceValue</a>, <a class="el" href="CommandList_8hpp_source.html#l00068">Engine::CommandList::getImpl()</a>, <a class="el" href="Fence_8hpp_source.html#l00038">Engine::Fence::getImpl()</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00016">Engine::Swapchain::Impl::presentSemaphores</a>, <a class="el" href="Device_8hpp_source.html#l00024">Engine::Device::SubmitInfo::presentTarget</a>, <a class="el" href="VulkanFence_8hpp_source.html#l00008">Engine::Fence::Impl::timeline</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
+<p class="reference">References <a class="el" href="VulkanSwapchain_8hpp_source.html#l00017">Engine::Swapchain::Impl::acquireIndex</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00015">Engine::Swapchain::Impl::acquireSemaphores</a>, <a class="el" href="VulkanCommandList_8hpp_source.html#l00010">Engine::CommandList::Impl::commandBuffer</a>, <a class="el" href="Device_8hpp_source.html#l00019">Engine::Device::SubmitInfo::commandList</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00018">Engine::Swapchain::Impl::currentImageIndex</a>, <a class="el" href="Device_8hpp_source.html#l00021">Engine::Device::SubmitInfo::fence</a>, <a class="el" href="Device_8hpp_source.html#l00022">Engine::Device::SubmitInfo::fenceValue</a>, <a class="el" href="CommandList_8hpp_source.html#l00080">Engine::CommandList::getImpl()</a>, <a class="el" href="Fence_8hpp_source.html#l00038">Engine::Fence::getImpl()</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00016">Engine::Swapchain::Impl::presentSemaphores</a>, <a class="el" href="Device_8hpp_source.html#l00020">Engine::Device::SubmitInfo::presentTarget</a>, <a class="el" href="VulkanFence_8hpp_source.html#l00008">Engine::Fence::Impl::timeline</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_a9ed303e1fe1a80735aa85a923c1d9640_cgraph.svg" width="372" height="171"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac9823c9819429e5fbbc3f9c6b69feadd" name="ac9823c9819429e5fbbc3f9c6b69feadd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9823c9819429e5fbbc3f9c6b69feadd">&#9670;&#160;</a></span>submitImmediate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Engine::Device::submitImmediate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7a4ba63b8c8ef563c010b950ed024f33">CommandList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>commandList</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Submits with no render target. </p>
+<dl class="section note"><dt>Note</dt><dd>Add <a class="el" href="#a0e72b8d8d2a24e3d5a9e2d4bd43f388b" title="Blocks until all submitted work is done.">waitIdle()</a> after call because no fence </dd>
+<dd>
+Do not use for rendering</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">commandList</td><td>Target command list </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00263">263</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="Device_8hpp_source.html#l00013">CommandList</a>, and <a class="el" href="CommandList_8hpp_source.html#l00080">Engine::CommandList::getImpl()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Device_ac9823c9819429e5fbbc3f9c6b69feadd_cgraph.svg" width="476" height="128"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -504,7 +543,7 @@ Here is the call graph for this function:</div>
 
 <p>Blocks until all submitted work is done. </p>
 
-<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00265">265</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanDevice_8cpp_source.html#l00300">300</a> of file <a class="el" href="VulkanDevice_8cpp_source.html">VulkanDevice.cpp</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="VulkanSwapchain_8cpp_source.html#l00182">Engine::Swapchain::recreateSwapchain()</a>.</p>
 <div class="dynheader">
@@ -540,7 +579,7 @@ Here is the caller graph for this function:</div>
 
 <p class="reference">References <a class="el" href="Device_8hpp_source.html#l00013">CommandList</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Device_8hpp_source.html#l00013">CommandList</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Device_8hpp_source.html#l00013">CommandList</a>, <a class="el" href="#ab3e4e1103406d2d2db5cc6689e794271">operator=()</a>, and <a class="el" href="VulkanDevice_8cpp_source.html#l00263">submitImmediate()</a>.</p>
 
 </div>
 </div>
@@ -624,7 +663,7 @@ Here is the caller graph for this function:</div>
 
 <p class="reference">References <a class="el" href="Device_8hpp_source.html#l00012">Swapchain</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Device_8hpp_source.html#l00012">Swapchain</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ab3e4e1103406d2d2db5cc6689e794271">operator=()</a>, <a class="el" href="VulkanDevice_8cpp_source.html#l00278">present()</a>, and <a class="el" href="Device_8hpp_source.html#l00012">Swapchain</a>.</p>
 
 </div>
 </div>

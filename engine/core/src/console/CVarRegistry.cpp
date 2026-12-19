@@ -7,5 +7,8 @@ namespace Engine {
     /**
      * @brief Initializes all CVars
      */
-    void CVarRegistry::init() { registerCVar<bool>("vsync", false); }
+    void CVarRegistry::init() {
+        registerCVar<bool>("vsync", false);
+        registerCVar<bool>("wireframes", false);
+    }
 } // namespace Engine

@@ -7,6 +7,7 @@ find_package(slang CONFIG REQUIRED)
 
 if(ENGINE_RHI STREQUAL "vulkan")
     find_package(Vulkan REQUIRED)
+    find_package(VulkanMemoryAllocator CONFIG REQUIRED)
 elseif(ENGINE_RHI STREQUAL "dx12")
     find_package(directx-headers CONFIG REQUIRED)
 endif()

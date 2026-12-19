@@ -1,9 +1,7 @@
 <map id="Engine::Instance::getImpl" name="Engine::Instance::getImpl">
-<area shape="rect" id="Node000001" title=" " alt="" coords="438,35,608,61"/>
-<area shape="rect" id="Node000002" href="$classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1" title="Creates DirectX adapter and selects device." alt="" coords="195,5,390,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="420,35,390,34,390,28,425,35"/>
-<area shape="rect" id="Node000003" href="$classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307" title="Creates DX12 swapchain." alt="" coords="222,56,363,99"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="425,61,364,71,363,66,420,61"/>
-<area shape="rect" id="Node000004" href="$classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac" title=" " alt="" coords="5,56,147,99"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="203,78,147,80,147,75,208,77"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="384,13,554,40"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307" title="Creates DX12 swapchain." alt="" coords="195,5,336,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="366,27,337,29,336,24,371,27"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac" title=" " alt="" coords="5,5,147,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="177,27,147,29,147,24,182,26"/>
 </map>

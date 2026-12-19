@@ -28,7 +28,7 @@
   <td id="projectalign">
    <div id="projectname">Blu Engine
    </div>
-   <div id="projectbrief">Cross-platform C++ game engine</div>
+   <div id="projectbrief">Cross-platform C++ application engine</div>
   </td>
  </tr>
  </tbody>
@@ -96,7 +96,7 @@ $(function(){initNavTree('classEngine_1_1Device.html','',''); });
 <p>This is the complete list of members for <a class="el" href="classEngine_1_1Device.html">Engine::Device</a>, including all inherited members.</p>
 <table class="directory">
   <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a7a4ba63b8c8ef563c010b950ed024f33">CommandList</a> class</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1">createDevice</a>(const DeviceInfo &amp;deviceInfo)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043">createDevice</a>(Instance &amp;instance)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a243ff3c7f26ef8bc282a7e672253b397">Device</a>()</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a32875cf877c8ffcabd460a46bfb0dce2">Device</a>(const Device &amp;)=delete</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a83a66ba88dea4960ba17a1c6411d6370">Device</a>(Device &amp;&amp;)=delete</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
@@ -105,12 +105,13 @@ $(function(){initNavTree('classEngine_1_1Device.html','',''); });
   <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#ab28d24d54257fda13619b9ba59dc7043">getImpl</a>() const</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a605e42483680c332d3d6ed9aad290d83">operator=</a>(const Device &amp;)=delete</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#ab3e4e1103406d2d2db5cc6689e794271">operator=</a>(Device &amp;&amp;)=delete</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a43eb423bce12c74e23a553c3d0e97796">present</a>(const PresentInfo &amp;presentInfo)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a0805f926bf305509bafc5510d53c0dd3">present</a>(Swapchain &amp;swapchain)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#aebe70aacee812bed6d2510814cba9c8a">Semaphore</a> class</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a9ed303e1fe1a80735aa85a923c1d9640">submit</a>(const SubmitInfo &amp;submitInfo)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a2420518f1639a43d38fd830ce4de7d3e">Swapchain</a> class</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b">waitIdle</a>()</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a303de7991fbe2a90fc57be0d3e61e57f">~Device</a>()</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#ac9823c9819429e5fbbc3f9c6b69feadd">submitImmediate</a>(CommandList &amp;commandList)</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a2420518f1639a43d38fd830ce4de7d3e">Swapchain</a> class</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"><span class="mlabel">friend</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b">waitIdle</a>()</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classEngine_1_1Device.html#a303de7991fbe2a90fc57be0d3e61e57f">~Device</a>()</td><td class="entry"><a class="el" href="classEngine_1_1Device.html">Engine::Device</a></td><td class="entry"></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

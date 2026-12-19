@@ -2,6 +2,7 @@
 
 #include <cstdint>
 #include <glm/vec4.hpp>
+#include <memory/Buffer.hpp>
 #include <memory>
 
 namespace Engine {
@@ -27,9 +28,10 @@ namespace Engine {
         };
 
         struct CommandListInfo {
-            Device& device;
             QueueType queueType = QueueType::GRAPHICS;
         };
+
+        enum class IndexType { UINT32, UINT16 };
 
     private:
         struct Impl;
@@ -46,11 +48,13 @@ namespace Engine {
         CommandList(CommandList&&) = delete;
         CommandList& operator=(CommandList&&) = delete;
 
-        bool createCommandList(const CommandListInfo& commandListInfo);
+        bool createCommandList(Device& device, const CommandListInfo& commandListInfo);
 
         void begin();
 
         void end();
+
+        void copyBuffer(const Buffer& src, const Buffer& dst, uint64_t size);
 
         void beginRendering(const RenderingInfo& renderingInfo);
 
@@ -62,6 +66,14 @@ namespace Engine {
 
         void draw(uint32_t vertexCount, uint32_t instanceCount = 1, uint32_t firstVertex = 0,
                   uint32_t firstInstace = 0);
+
+        // TODO replace with vertex pulling
+        void bindVertexBuffer(const Buffer& buffer, uint32_t binding = 0);
+
+        void bindIndexBuffer(const Buffer& buffer, IndexType type);
+
+        void drawIndexed(uint32_t indexCount, uint32_t instanceCount = 1, uint32_t firstIndex = 0,
+                         uint32_t firstInstance = 0);
 
         void endRendering();
 

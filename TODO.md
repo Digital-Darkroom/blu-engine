@@ -12,65 +12,31 @@
 - [ ] Compile and link flags for Clang
 - [ ] Compile and link flags for MSVC
 
+## Render subsystem
+
+- [ ] Add resource pool and handles
+- [ ] Add scenes
+- [ ] Integrate ECS into renderer
+
 ## RHI subsystem
 
-### Header
-
-- [x] Instance
-- [x] Physical device
-- [x] Logical device
-- [x] Window surface
-- [x] Swapchain
-- [x] Command buffers
-- [x] Presentation
-- [x] Frames in flight
-- [x] Graphics pipeline
-- [x] Rendering
-- [ ] Vertex and index buffers
-- [ ] Indexed drawing
-
-### Vulkan
-
-- [x] Instance
-- [x] Physical device
-- [x] Logical device
-- [x] Window surface
-- [x] Swapchain
-- [x] Command buffers
-- [x] Presentation
-- [x] Frames in flight
-- [x] Graphics pipeline
-- [x] Rendering
-- [ ] Vertex and index buffers
-- [ ] Indexed drawing
-
-### DirectX 12
-
-- [x] Instance
-- [x] Physical device
-- [x] Logical device
-- [x] ~~Window surface~~ *DX 12 doesn't use window surface*
-- [x] Swapchain
-- [ ] Command buffers
-- [ ] Presentation
-- [ ] Frames in flight
-- [ ] Graphics pipeline
-- [ ] Rendering
-- [ ] Vertex and index buffers
-- [ ] Indexed drawing
-
-### Metal
-
-- [x] Instance
-- [ ] Physical device
-- [ ] Logical device
-- [ ] Window surface
-- [ ] Swapchain
-- [ ] Command buffers
-- [ ] Presentation
-- [ ] Presentation
-- [ ] Frames in flight
-- [ ] Graphics pipeline
-- [ ] Rendering
-- [ ] Vertex and index buffers
-- [ ] Indexed drawing
+| **Feature** | **Header** | **Vulkan** | **DX12** | **Metal** | **WebGPU** |
+| Instance | [x] | [x] | [x] | [x] | [ ] | 
+| Physical device | [x] | [x] | [x] | [ ] | [ ] |
+| Logical device | [x] | [x] | [x] | [ ] | [ ] | 
+| Window surface | [x] | [x] | ~~[x] DX12 doesn't use window surfaces~~ | [ ] | [ ] |
+| Swapchain | [x] | [x] | [x] | [ ] | [ ] |
+| Command lists | [x] | [x] | [ ] | [ ] | [ ] |
+| Presentation | [x] | [x] | [ ] | [ ] | [ ] |
+| Frames in flight | [x] | [x] | [ ] | [ ] | [ ] |
+| Graphics pipeline | [x] | [x] | [ ] | [ ] | [ ] |
+| Rendering | [x] | [x] | [ ] | [ ] | [ ] |
+| Vertex and index buffers | [x] | [x] | [ ] | [ ] | [ ] |
+| Indexed drawing | [x] | [x] | [ ] | [ ] | [ ] |
+| Descriptors | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Uniforms | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Push constants | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Images | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Image views | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Image samplers | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Depth buffer | [ ] | [ ] | [ ] | [ ] | [ ] |

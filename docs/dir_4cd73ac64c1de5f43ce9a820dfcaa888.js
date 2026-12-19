@@ -5,6 +5,7 @@ var dir_4cd73ac64c1de5f43ce9a820dfcaa888 =
     [ "display", "dir_b9cc96ef1d3a35298d0769c12f7657e1.html", "dir_b9cc96ef1d3a35298d0769c12f7657e1" ],
     [ "format", "dir_5f1c80038dd9a1a9703d96ff73cedfc1.html", "dir_5f1c80038dd9a1a9703d96ff73cedfc1" ],
     [ "instance", "dir_647d709898ba93396ffb2b760e26bec8.html", "dir_647d709898ba93396ffb2b760e26bec8" ],
+    [ "memory", "dir_a9cb30dedc1220d0b4b0b8671e7b7c2a.html", "dir_a9cb30dedc1220d0b4b0b8671e7b7c2a" ],
     [ "pipeline", "dir_b7352a6d145bebd605d25e5b8fe57f15.html", "dir_b7352a6d145bebd605d25e5b8fe57f15" ],
     [ "shader", "dir_2427b0b61b4c1e8aeee82bf56bb4f566.html", "dir_2427b0b61b4c1e8aeee82bf56bb4f566" ],
     [ "VulkanUtils.hpp", "VulkanUtils_8hpp.html", "VulkanUtils_8hpp" ]

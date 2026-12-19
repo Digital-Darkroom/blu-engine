@@ -1,3 +1,5 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classEngine_1_1Instance.html" title=" " alt="" coords="5,5,125,32"/>
+<area shape="rect" id="Node000000" href="$classEngine_1_1ICVar.html" title=" " alt="" coords="5,5,108,32"/>
+<area shape="rect" id="Node000001" href="$classEngine_1_1CVar.html" title=" " alt="" coords="156,5,285,32"/>
+<area shape="poly" id="edge10_Node000000_Node000001" title=" " alt="" coords="123,16,158,18,153,19,123,21"/>
 </map>

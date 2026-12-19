@@ -56,11 +56,10 @@ namespace Engine {
             return 1;
         }
 
-        if (!impl->renderer.init({.window = impl->window,
-                                  .applicationName = config.title.c_str(),
-                                  .applicationVersionMajor = config.versionMajor,
-                                  .applicationVersionMinor = config.versionMinor,
-                                  .applicationVersionPatch = config.versionPatch})) {
+        if (!impl->renderer.init(impl->window, {.applicationName = config.title.c_str(),
+                                                .applicationVersionMajor = config.versionMajor,
+                                                .applicationVersionMinor = config.versionMinor,
+                                                .applicationVersionPatch = config.versionPatch})) {
             Logger::error("Failed to initialize renderer");
             Logger::shutdown();
             return 1;
@@ -87,7 +86,7 @@ namespace Engine {
             update();
 
             impl->renderer.syncScene();
-            impl->renderer.renderFrame();
+            impl->renderer.renderFrame(impl->window);
         }
 
         shutdown();

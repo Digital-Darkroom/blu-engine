@@ -1,13 +1,12 @@
 var searchData=
 [
-  ['setscissor_0',['setScissor',['../classEngine_1_1CommandList.html#a349bd55cb8c5add7d786e8e3d82a0f52',1,'Engine::CommandList']]],
-  ['setvalue_1',['setValue',['../classEngine_1_1CVar.html#aad2fb7360ae61a79bec4c837a29c889e',1,'Engine::CVar']]],
-  ['setviewport_2',['setViewport',['../classEngine_1_1CommandList.html#a61479f1947f057289e1021a0faee6ff1',1,'Engine::CommandList']]],
-  ['shader_3',['Shader',['../classEngine_1_1Shader.html#a7e599fca532f8f9bb912c9843276533f',1,'Engine::Shader::Shader()'],['../classEngine_1_1Shader.html#a5f10549230cb8c0a6a8918a29ccf1613',1,'Engine::Shader::Shader(const Shader &amp;)=delete'],['../classEngine_1_1Shader.html#a75c5aa43ffedaa03294c1fa548b48fb6',1,'Engine::Shader::Shader(Shader &amp;&amp;)=delete']]],
-  ['shouldtick_4',['shouldTick',['../classEngine_1_1StepTimer.html#ab54577b4b8040101fdb17f8dc0bdb729',1,'Engine::StepTimer']]],
-  ['shutdown_5',['shutdown',['../classEngine_1_1Application.html#a68990948daf2e22f9a89c1a71adb3eda',1,'Engine::Application::shutdown()'],['../namespaceEngine_1_1Logger.html#a164c09a1319398f11425e124ad0250d1',1,'Engine::Logger::shutdown()']]],
-  ['steptimer_6',['StepTimer',['../classEngine_1_1StepTimer.html#a0403812257047b4d0a260353d2825f5a',1,'Engine::StepTimer']]],
-  ['submit_7',['submit',['../classEngine_1_1Device.html#a9ed303e1fe1a80735aa85a923c1d9640',1,'Engine::Device']]],
-  ['swapchain_8',['Swapchain',['../classEngine_1_1Swapchain.html#ad8f6b83ec68dfd18894b40ff1a095368',1,'Engine::Swapchain::Swapchain()'],['../classEngine_1_1Swapchain.html#a547378a4bf0185073d41261b873a810e',1,'Engine::Swapchain::Swapchain(const Swapchain &amp;)=delete'],['../classEngine_1_1Swapchain.html#a9dd7e600cea47180ca6e797e5c84922f',1,'Engine::Swapchain::Swapchain(Swapchain &amp;&amp;)=delete']]],
-  ['syncscene_9',['syncScene',['../classEngine_1_1Renderer.html#aa8d761c5e579ebf21e75b8382291c589',1,'Engine::Renderer']]]
+  ['readfile_0',['readFile',['../namespaceEngine_1_1IO.html#ad9ace3ccea7396cb27f3ef1720e3fde2',1,'Engine::IO']]],
+  ['recreateswapchain_1',['recreateSwapchain',['../classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac',1,'Engine::Swapchain']]],
+  ['registercvar_2',['registerCVar',['../classEngine_1_1CVarRegistry.html#a2ff4b2e1cd47c7039a0e49e6146572b5',1,'Engine::CVarRegistry']]],
+  ['removelistener_3',['removeListener',['../classEngine_1_1EventBus.html#af5cf850ee19f88c738afda0dbc4ef287',1,'Engine::EventBus']]],
+  ['renderer_4',['Renderer',['../classEngine_1_1Renderer.html#a09d1b50ba3051f762fdead488b84c3f7',1,'Engine::Renderer::Renderer()'],['../classEngine_1_1Renderer.html#a1473a89d5333e1f609f2447f03865f74',1,'Engine::Renderer::Renderer(const Renderer &amp;)=delete'],['../classEngine_1_1Renderer.html#a209ed8a324f391b206137efce6946be7',1,'Engine::Renderer::Renderer(Renderer &amp;&amp;)=delete']]],
+  ['renderframe_5',['renderFrame',['../classEngine_1_1Renderer.html#a159cd70f51e76de50e60282f7175e81f',1,'Engine::Renderer']]],
+  ['requestquit_6',['requestQuit',['../classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b',1,'Engine::Application']]],
+  ['reset_7',['reset',['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer']]],
+  ['run_8',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application']]]
 ];

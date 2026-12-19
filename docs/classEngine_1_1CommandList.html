@@ -28,7 +28,7 @@
   <td id="projectalign">
    <div id="projectname">Blu Engine
    </div>
-   <div id="projectbrief">Cross-platform C++ game engine</div>
+   <div id="projectbrief">Cross-platform C++ application engine</div>
   </td>
  </tr>
  </tbody>
@@ -107,6 +107,9 @@ Public Types</h2></td></tr>
 , <a class="el" href="#a9e217b8b2606dd916d6cfaea3ffcc7f5aac404d7ce6ca5862e9b8a2641fbafd90">COMPUTE</a>
 , <a class="el" href="#a9e217b8b2606dd916d6cfaea3ffcc7f5ae8606d021da140a92c7eba8d9b8af84f">COPY</a>
  }</td></tr>
+<tr class="memitem:a4def0e24d9976dfdbca320fb97b2afa9" id="r_a4def0e24d9976dfdbca320fb97b2afa9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9">IndexType</a> { <a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9a17266551181f69a1b4a3ad5c9e270afc">UINT32</a>
+, <a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9a48d8f1a723d44ff4a87db1bb6c551c62">UINT16</a>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -116,18 +119,22 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a15aa40708ec19caf22b9ad39eb472fc4" id="r_a15aa40708ec19caf22b9ad39eb472fc4"><td class="memItemLeft"><a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a15aa40708ec19caf22b9ad39eb472fc4">operator=</a> (const <a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList</a> &amp;)=delete</td></tr>
 <tr class="memitem:a79551c1de9ba81427a9ae79aff90f000" id="r_a79551c1de9ba81427a9ae79aff90f000"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a79551c1de9ba81427a9ae79aff90f000">CommandList</a> (CommandList &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a76c10d41ff12f92e735a37c81a42b64f" id="r_a76c10d41ff12f92e735a37c81a42b64f"><td class="memItemLeft"><a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a76c10d41ff12f92e735a37c81a42b64f">operator=</a> (<a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList</a> &amp;&amp;)=delete</td></tr>
-<tr class="memitem:a8b197de056a7872e83576856a3e6d6f5" id="r_a8b197de056a7872e83576856a3e6d6f5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8b197de056a7872e83576856a3e6d6f5">createCommandList</a> (const <a class="el" href="structEngine_1_1CommandList_1_1CommandListInfo.html">CommandListInfo</a> &amp;commandListInfo)</td></tr>
-<tr class="memdesc:a8b197de056a7872e83576856a3e6d6f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan command pool and buffer.  <br /></td></tr>
+<tr class="memitem:a409955f5306114f783596d1e6b4beeb4" id="r_a409955f5306114f783596d1e6b4beeb4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a409955f5306114f783596d1e6b4beeb4">createCommandList</a> (<a class="el" href="#a520fa05e0bf58785da428f7a0241eee2">Device</a> &amp;device, const <a class="el" href="structEngine_1_1CommandList_1_1CommandListInfo.html">CommandListInfo</a> &amp;commandListInfo)</td></tr>
+<tr class="memdesc:a409955f5306114f783596d1e6b4beeb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates Vulkan command pool and buffer.  <br /></td></tr>
 <tr class="memitem:ab5abda6a164f1fcfe5b48336aae195d5" id="r_ab5abda6a164f1fcfe5b48336aae195d5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab5abda6a164f1fcfe5b48336aae195d5">begin</a> ()</td></tr>
 <tr class="memdesc:ab5abda6a164f1fcfe5b48336aae195d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets buffer and begins.  <br /></td></tr>
 <tr class="memitem:ac720fd58148ea3fd3063bf6d9f44a1e4" id="r_ac720fd58148ea3fd3063bf6d9f44a1e4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac720fd58148ea3fd3063bf6d9f44a1e4">end</a> ()</td></tr>
 <tr class="memdesc:ac720fd58148ea3fd3063bf6d9f44a1e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends command buffer.  <br /></td></tr>
+<tr class="memitem:a2ce0b060d629eb8d9b5ef62cfc840f8b" id="r_a2ce0b060d629eb8d9b5ef62cfc840f8b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ce0b060d629eb8d9b5ef62cfc840f8b">copyBuffer</a> (const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;src, const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;dst, uint64_t size)</td></tr>
 <tr class="memitem:a5e0cbf4bb3f27c11ba5499fd95e9152c" id="r_a5e0cbf4bb3f27c11ba5499fd95e9152c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e0cbf4bb3f27c11ba5499fd95e9152c">beginRendering</a> (const <a class="el" href="structEngine_1_1CommandList_1_1RenderingInfo.html">RenderingInfo</a> &amp;renderingInfo)</td></tr>
 <tr class="memdesc:a5e0cbf4bb3f27c11ba5499fd95e9152c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts rendering.  <br /></td></tr>
 <tr class="memitem:a262db5e1f0f33e891af8f4c6557abfa0" id="r_a262db5e1f0f33e891af8f4c6557abfa0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a262db5e1f0f33e891af8f4c6557abfa0">bindPipeline</a> (const <a class="el" href="classEngine_1_1Pipeline.html">Pipeline</a> &amp;pipeline)</td></tr>
 <tr class="memitem:a61479f1947f057289e1021a0faee6ff1" id="r_a61479f1947f057289e1021a0faee6ff1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a61479f1947f057289e1021a0faee6ff1">setViewport</a> (float x, float y, float width, float height, float minDepth=0, float maxDepth=1)</td></tr>
 <tr class="memitem:a349bd55cb8c5add7d786e8e3d82a0f52" id="r_a349bd55cb8c5add7d786e8e3d82a0f52"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a349bd55cb8c5add7d786e8e3d82a0f52">setScissor</a> (int x, int y, uint32_t width, uint32_t height)</td></tr>
 <tr class="memitem:a2b194362775ea56c6ae9393976ed54f1" id="r_a2b194362775ea56c6ae9393976ed54f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2b194362775ea56c6ae9393976ed54f1">draw</a> (uint32_t vertexCount, uint32_t instanceCount=1, uint32_t firstVertex=0, uint32_t firstInstace=0)</td></tr>
+<tr class="memitem:a55100840c48dd460a9c84f3c013ad482" id="r_a55100840c48dd460a9c84f3c013ad482"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a55100840c48dd460a9c84f3c013ad482">bindVertexBuffer</a> (const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;buffer, uint32_t binding=0)</td></tr>
+<tr class="memitem:ac7e5af90b46a57898f60d648de604f46" id="r_ac7e5af90b46a57898f60d648de604f46"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac7e5af90b46a57898f60d648de604f46">bindIndexBuffer</a> (const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;buffer, <a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9">IndexType</a> type)</td></tr>
+<tr class="memitem:aed35669515ea42cbf909f617ee0128e3" id="r_aed35669515ea42cbf909f617ee0128e3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aed35669515ea42cbf909f617ee0128e3">drawIndexed</a> (uint32_t indexCount, uint32_t instanceCount=1, uint32_t firstIndex=0, uint32_t firstInstance=0)</td></tr>
 <tr class="memitem:a7090cb0c2fd9797038197ea450484608" id="r_a7090cb0c2fd9797038197ea450484608"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7090cb0c2fd9797038197ea450484608">endRendering</a> ()</td></tr>
 <tr class="memitem:ab87fd6e2848cafdcbb95dc5df8d4d97a" id="r_ab87fd6e2848cafdcbb95dc5df8d4d97a"><td class="memItemLeft"><a class="el" href="structEngine_1_1CommandList_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab87fd6e2848cafdcbb95dc5df8d4d97a">getImpl</a> ()</td></tr>
 <tr class="memitem:a7af076373f283f3b294a8998592d276e" id="r_a7af076373f283f3b294a8998592d276e"><td class="memItemLeft">const <a class="el" href="structEngine_1_1CommandList_1_1Impl.html">Impl</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a7af076373f283f3b294a8998592d276e">getImpl</a> () const</td></tr>
@@ -138,8 +145,36 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00012">12</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00013">13</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="a4def0e24d9976dfdbca320fb97b2afa9" name="a4def0e24d9976dfdbca320fb97b2afa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4def0e24d9976dfdbca320fb97b2afa9">&#9670;&#160;</a></span>IndexType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9">Engine::CommandList::IndexType</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a4def0e24d9976dfdbca320fb97b2afa9a17266551181f69a1b4a3ad5c9e270afc" name="a4def0e24d9976dfdbca320fb97b2afa9a17266551181f69a1b4a3ad5c9e270afc"></a>UINT32&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a4def0e24d9976dfdbca320fb97b2afa9a48d8f1a723d44ff4a87db1bb6c551c62" name="a4def0e24d9976dfdbca320fb97b2afa9a48d8f1a723d44ff4a87db1bb6c551c62"></a>UINT16&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00034">34</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a9e217b8b2606dd916d6cfaea3ffcc7f5" name="a9e217b8b2606dd916d6cfaea3ffcc7f5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9e217b8b2606dd916d6cfaea3ffcc7f5">&#9670;&#160;</a></span>QueueType</h2>
 
@@ -165,7 +200,7 @@ Friends</h2></td></tr>
 <tr><td class="fieldname"><a id="a9e217b8b2606dd916d6cfaea3ffcc7f5ae8606d021da140a92c7eba8d9b8af84f" name="a9e217b8b2606dd916d6cfaea3ffcc7f5ae8606d021da140a92c7eba8d9b8af84f"></a>COPY&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00017">17</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00018">18</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
 
 </div>
 </div>
@@ -309,7 +344,7 @@ Here is the call graph for this function:</div>
 
 <p>Resets buffer and begins. </p>
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00076">76</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00080">80</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 </div>
 </div>
@@ -336,13 +371,43 @@ Here is the call graph for this function:</div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00091">91</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00095">95</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00026">Engine::CommandList::RenderingInfo::clearColor</a>, <a class="el" href="VulkanCommandList_8hpp_source.html#l00011">Engine::CommandList::Impl::currentSwapChain</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="CommandList_8hpp_source.html#l00025">Engine::CommandList::RenderingInfo::imageIndex</a>, <a class="el" href="CommandList_8hpp_source.html#l00024">Engine::CommandList::RenderingInfo::swapchain</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00014">Engine::Swapchain::Impl::swapchainExtent</a>, <a class="el" href="Dx12Swapchain_8hpp_source.html#l00012">Engine::Swapchain::Impl::swapchainImages</a>, and <a class="el" href="VulkanSwapchain_8hpp_source.html#l00012">Engine::Swapchain::Impl::swapchainImageViews</a>.</p>
+<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00027">Engine::CommandList::RenderingInfo::clearColor</a>, <a class="el" href="VulkanCommandList_8hpp_source.html#l00011">Engine::CommandList::Impl::currentSwapChain</a>, <a class="el" href="Swapchain_8hpp_source.html#l00054">Engine::Swapchain::getImpl()</a>, <a class="el" href="CommandList_8hpp_source.html#l00026">Engine::CommandList::RenderingInfo::imageIndex</a>, <a class="el" href="CommandList_8hpp_source.html#l00025">Engine::CommandList::RenderingInfo::swapchain</a>, <a class="el" href="VulkanSwapchain_8hpp_source.html#l00014">Engine::Swapchain::Impl::swapchainExtent</a>, <a class="el" href="Dx12Swapchain_8hpp_source.html#l00012">Engine::Swapchain::Impl::swapchainImages</a>, and <a class="el" href="VulkanSwapchain_8hpp_source.html#l00012">Engine::Swapchain::Impl::swapchainImageViews</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a5e0cbf4bb3f27c11ba5499fd95e9152c_cgraph.svg" width="351" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac7e5af90b46a57898f60d648de604f46" name="ac7e5af90b46a57898f60d648de604f46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7e5af90b46a57898f60d648de604f46">&#9670;&#160;</a></span>bindIndexBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Engine::CommandList::bindIndexBuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a4def0e24d9976dfdbca320fb97b2afa9">IndexType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00172">172</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="Buffer_8hpp_source.html#l00053">Engine::Buffer::getImpl()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_ac7e5af90b46a57898f60d648de604f46_cgraph.svg" width="364" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -362,7 +427,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00139">139</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00143">143</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="Pipeline_8hpp_source.html#l00062">Engine::Pipeline::getImpl()</a>.</p>
 <div class="dynheader">
@@ -373,8 +438,73 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a8b197de056a7872e83576856a3e6d6f5" name="a8b197de056a7872e83576856a3e6d6f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b197de056a7872e83576856a3e6d6f5">&#9670;&#160;</a></span>createCommandList()</h2>
+<a id="a55100840c48dd460a9c84f3c013ad482" name="a55100840c48dd460a9c84f3c013ad482"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55100840c48dd460a9c84f3c013ad482">&#9670;&#160;</a></span>bindVertexBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Engine::CommandList::bindVertexBuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>binding</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00166">166</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="VulkanCommandList_8hpp_source.html#l00010">Engine::CommandList::Impl::commandBuffer</a>, and <a class="el" href="Buffer_8hpp_source.html#l00053">Engine::Buffer::getImpl()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a55100840c48dd460a9c84f3c013ad482_cgraph.svg" width="364" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2ce0b060d629eb8d9b5ef62cfc840f8b" name="a2ce0b060d629eb8d9b5ef62cfc840f8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ce0b060d629eb8d9b5ef62cfc840f8b">&#9670;&#160;</a></span>copyBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Engine::CommandList::copyBuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classEngine_1_1Buffer.html">Buffer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00160">160</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="Buffer_8hpp_source.html#l00053">Engine::Buffer::getImpl()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a2ce0b060d629eb8d9b5ef62cfc840f8b_cgraph.svg" width="364" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a409955f5306114f783596d1e6b4beeb4" name="a409955f5306114f783596d1e6b4beeb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a409955f5306114f783596d1e6b4beeb4">&#9670;&#160;</a></span>createCommandList()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -382,8 +512,12 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">bool Engine::CommandList::createCommandList </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structEngine_1_1CommandList_1_1CommandListInfo.html">CommandListInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>commandListInfo</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a520fa05e0bf58785da428f7a0241eee2">Device</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>device</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const <a class="el" href="structEngine_1_1CommandList_1_1CommandListInfo.html">CommandListInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>commandListInfo</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -397,13 +531,13 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>False on failure </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00049">49</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00053">53</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00030">Engine::CommandList::CommandListInfo::device</a>, <a class="el" href="Dx12Device_8hpp_source.html#l00011">Engine::Device::Impl::device</a>, <a class="el" href="Device_8hpp_source.html#l00056">Engine::Device::getImpl()</a>, <a class="el" href="VulkanDevice_8hpp_source.html#l00011">Engine::Device::Impl::queueIndex</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
+<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00014">Device</a>, <a class="el" href="Dx12Device_8hpp_source.html#l00011">Engine::Device::Impl::device</a>, <a class="el" href="Device_8hpp_source.html#l00050">Engine::Device::getImpl()</a>, <a class="el" href="VulkanDevice_8hpp_source.html#l00014">Engine::Device::Impl::queueIndex</a>, and <a class="el" href="VulkanUtils_8hpp_source.html#l00016">VK_TRY</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a8b197de056a7872e83576856a3e6d6f5_cgraph.svg" width="371" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a409955f5306114f783596d1e6b4beeb4_cgraph.svg" width="371" height="128"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -437,7 +571,68 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00156">156</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00184">184</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="VulkanCommandList_8cpp_source.html#l00184">draw()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="VulkanCommandList_8cpp_source.html#l00184">draw()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a2b194362775ea56c6ae9393976ed54f1_cgraph.svg" width="162" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a2b194362775ea56c6ae9393976ed54f1_icgraph.svg" width="162" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aed35669515ea42cbf909f617ee0128e3" name="aed35669515ea42cbf909f617ee0128e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed35669515ea42cbf909f617ee0128e3">&#9670;&#160;</a></span>drawIndexed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Engine::CommandList::drawIndexed </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>indexCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>instanceCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstIndex</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>firstInstance</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00188">188</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="VulkanCommandList_8cpp_source.html#l00188">drawIndexed()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="VulkanCommandList_8cpp_source.html#l00188">drawIndexed()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_aed35669515ea42cbf909f617ee0128e3_cgraph.svg" width="162" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_aed35669515ea42cbf909f617ee0128e3_icgraph.svg" width="162" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -458,7 +653,7 @@ Here is the call graph for this function:</div>
 
 <p>Ends command buffer. </p>
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00084">84</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00088">88</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 </div>
 </div>
@@ -477,7 +672,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00126">126</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00130">130</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 </div>
 </div>
@@ -504,13 +699,13 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00068">68</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00080">80</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="VulkanDevice_8cpp_source.html#l00195">Engine::Device::submit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="VulkanDevice_8cpp_source.html#l00213">Engine::Device::submit()</a>, and <a class="el" href="VulkanDevice_8cpp_source.html#l00263">Engine::Device::submitImmediate()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_ab87fd6e2848cafdcbb95dc5df8d4d97a_icgraph.svg" width="367" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_ab87fd6e2848cafdcbb95dc5df8d4d97a_icgraph.svg" width="428" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -538,7 +733,7 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00070">70</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00082">82</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
 
 </div>
 </div>
@@ -565,11 +760,11 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList()</a>.</p>
+<p class="reference">References <a class="el" href="#aadcc25031680051ce152c950432935e2">CommandList()</a>, and <a class="el" href="CommandList_8hpp_source.html#l00014">Device</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a76c10d41ff12f92e735a37c81a42b64f_cgraph.svg" width="360" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1CommandList_a76c10d41ff12f92e735a37c81a42b64f_cgraph.svg" width="360" height="144"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -635,7 +830,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00150">150</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00154">154</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 </div>
 </div>
@@ -678,7 +873,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00143">143</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="VulkanCommandList_8cpp_source.html#l00147">147</a> of file <a class="el" href="VulkanCommandList_8cpp_source.html">VulkanCommandList.cpp</a>.</p>
 
 </div>
 </div>
@@ -703,11 +898,11 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00013">13</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CommandList_8hpp_source.html#l00014">14</a> of file <a class="el" href="CommandList_8hpp_source.html">CommandList.hpp</a>.</p>
 
-<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00013">Device</a>.</p>
+<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00014">Device</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="CommandList_8hpp_source.html#l00013">Device</a>.</p>
+<p class="reference">Referenced by <a class="el" href="VulkanCommandList_8cpp_source.html#l00053">createCommandList()</a>, <a class="el" href="CommandList_8hpp_source.html#l00014">Device</a>, and <a class="el" href="#a76c10d41ff12f92e735a37c81a42b64f">operator=()</a>.</p>
 
 </div>
 </div>

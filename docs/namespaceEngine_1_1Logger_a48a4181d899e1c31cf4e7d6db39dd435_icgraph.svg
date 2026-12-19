@@ -212,7 +212,7 @@ var sectionId = 'dynsection-11';
 <!-- Node7 -->
 <g id="Node000007" class="node">
 <title>Node7</title>
-<g id="a_Node000007"><a xlink:href="classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1" target="_top" xlink:title="Creates DirectX adapter and selects device.">
+<g id="a_Node000007"><a xlink:href="classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043" target="_top" xlink:title="Creates DirectX adapter and selects device.">
 <polygon fill="white" stroke="#666666" points="475.5,-284 329,-284 329,-264 475.5,-264 475.5,-284"/>
 <text xml:space="preserve" text-anchor="middle" x="402.25" y="-270.5" font-family="Helvetica,sans-Serif" font-size="10.00">Engine::Device::createDevice</text>
 </a>
@@ -377,7 +377,7 @@ var sectionId = 'dynsection-11';
 <!-- Node11 -->
 <g id="Node000011" class="node">
 <title>Node11</title>
-<g id="a_Node000011"><a xlink:href="classEngine_1_1Renderer.html#a937767ea91af4ea95cf2e46365c5665b" target="_top" xlink:title=" ">
+<g id="a_Node000011"><a xlink:href="classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="110.5,-275 0,-275 0,-255 110.5,-255 110.5,-275"/>
 <text xml:space="preserve" text-anchor="middle" x="55.25" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">Engine::Renderer::init</text>
 </a>

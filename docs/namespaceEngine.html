@@ -28,7 +28,7 @@
   <td id="projectalign">
    <div id="projectname">Blu Engine
    </div>
-   <div id="projectbrief">Cross-platform C++ game engine</div>
+   <div id="projectbrief">Cross-platform C++ application engine</div>
   </td>
  </tr>
  </tbody>
@@ -117,12 +117,14 @@ Classes</h2></td></tr>
 <tr class="memitem:StepTimer" id="r_StepTimer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1StepTimer.html">StepTimer</a></td></tr>
 <tr class="memitem:Platform" id="r_Platform"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Platform.html">Platform</a></td></tr>
 <tr class="memitem:Window" id="r_Window"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Window.html">Window</a></td></tr>
+<tr class="memitem:Vertex" id="r_Vertex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structEngine_1_1Vertex.html">Vertex</a></td></tr>
 <tr class="memitem:Renderer" id="r_Renderer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Renderer.html">Renderer</a></td></tr>
 <tr class="memitem:CommandList" id="r_CommandList"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1CommandList.html">CommandList</a></td></tr>
 <tr class="memitem:Device" id="r_Device"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Device.html">Device</a></td></tr>
 <tr class="memitem:Fence" id="r_Fence"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Fence.html">Fence</a></td></tr>
 <tr class="memitem:Swapchain" id="r_Swapchain"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Swapchain.html">Swapchain</a></td></tr>
 <tr class="memitem:Instance" id="r_Instance"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Instance.html">Instance</a></td></tr>
+<tr class="memitem:Buffer" id="r_Buffer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Buffer.html">Buffer</a></td></tr>
 <tr class="memitem:Pipeline" id="r_Pipeline"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Pipeline.html">Pipeline</a></td></tr>
 <tr class="memitem:PipelineLayout" id="r_PipelineLayout"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1PipelineLayout.html">PipelineLayout</a></td></tr>
 <tr class="memitem:Shader" id="r_Shader"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classEngine_1_1Shader.html">Shader</a></td></tr>
@@ -153,6 +155,8 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a7bf598350ddfac19f6f0fb51830bad2c" id="r_a7bf598350ddfac19f6f0fb51830bad2c"><td class="memItemLeft">constexpr <a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7bf598350ddfac19f6f0fb51830bad2c">operator|</a> (<a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> a, <a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> b)</td></tr>
+<tr class="memitem:a0faf4011b340ba10ddebfe8f96ad5b5d" id="r_a0faf4011b340ba10ddebfe8f96ad5b5d"><td class="memItemLeft">constexpr <a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0faf4011b340ba10ddebfe8f96ad5b5d">operator&amp;</a> (<a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> a, <a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> b)</td></tr>
 <tr class="memitem:a7ed7f462c4a4899334b2aacfa1b72fb1" id="r_a7ed7f462c4a4899334b2aacfa1b72fb1"><td class="memItemLeft">vk::Format&#160;</td><td class="memItemRight"><a class="el" href="#a7ed7f462c4a4899334b2aacfa1b72fb1">toVkFormat</a> (<a class="el" href="#ab8995eb22a227bf3bb022d7bc9381b31">TextureFormat</a> format)</td></tr>
 <tr class="memitem:a412b200f7a06be8f3862ced7aa918dfa" id="r_a412b200f7a06be8f3862ced7aa918dfa"><td class="memItemLeft"><a class="el" href="#ab8995eb22a227bf3bb022d7bc9381b31">TextureFormat</a>&#160;</td><td class="memItemRight"><a class="el" href="#a412b200f7a06be8f3862ced7aa918dfa">fromVkFormat</a> (vk::Format format)</td></tr>
 </table>
@@ -246,6 +250,68 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceEngine_a412b200f7a06be8f3862ced7aa918dfa_icgraph.svg" width="352" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
+
+</div>
+</div>
+<a id="a0faf4011b340ba10ddebfe8f96ad5b5d" name="a0faf4011b340ba10ddebfe8f96ad5b5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0faf4011b340ba10ddebfe8f96ad5b5d">&#9670;&#160;</a></span>operator&amp;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> Engine::operator&amp; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="Buffer_8hpp_source.html#l00062">62</a> of file <a class="el" href="Buffer_8hpp_source.html">Buffer.hpp</a>.</p>
+
+</div>
+</div>
+<a id="a7bf598350ddfac19f6f0fb51830bad2c" name="a7bf598350ddfac19f6f0fb51830bad2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bf598350ddfac19f6f0fb51830bad2c">&#9670;&#160;</a></span>operator|()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a> Engine::operator| </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda">Buffer::BufferUsage</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="Buffer_8hpp_source.html#l00058">58</a> of file <a class="el" href="Buffer_8hpp_source.html">Buffer.hpp</a>.</p>
 
 </div>
 </div>

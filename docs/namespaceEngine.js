@@ -21,12 +21,14 @@ var namespaceEngine =
     [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
     [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
     [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
+    [ "Vertex", "structEngine_1_1Vertex.html", "structEngine_1_1Vertex" ],
     [ "Renderer", "classEngine_1_1Renderer.html", "classEngine_1_1Renderer" ],
     [ "CommandList", "classEngine_1_1CommandList.html", "classEngine_1_1CommandList" ],
     [ "Device", "classEngine_1_1Device.html", "classEngine_1_1Device" ],
     [ "Fence", "classEngine_1_1Fence.html", "classEngine_1_1Fence" ],
     [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
     [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
+    [ "Buffer", "classEngine_1_1Buffer.html", "classEngine_1_1Buffer" ],
     [ "Pipeline", "classEngine_1_1Pipeline.html", "classEngine_1_1Pipeline" ],
     [ "PipelineLayout", "classEngine_1_1PipelineLayout.html", "classEngine_1_1PipelineLayout" ],
     [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
@@ -48,5 +50,7 @@ var namespaceEngine =
       [ "D32_SFLOAT", "namespaceEngine.html#ab8995eb22a227bf3bb022d7bc9381b31a23a4ce33815655871d103d3071d91072", null ]
     ] ],
     [ "fromVkFormat", "namespaceEngine.html#a412b200f7a06be8f3862ced7aa918dfa", null ],
+    [ "operator&", "namespaceEngine.html#a0faf4011b340ba10ddebfe8f96ad5b5d", null ],
+    [ "operator|", "namespaceEngine.html#a7bf598350ddfac19f6f0fb51830bad2c", null ],
     [ "toVkFormat", "namespaceEngine.html#a7ed7f462c4a4899334b2aacfa1b72fb1", null ]
 ];

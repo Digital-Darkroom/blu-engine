@@ -1,6 +1,6 @@
 <map id="Engine::EventBus::getInstance" name="Engine::EventBus::getInstance">
 <area shape="rect" id="Node000001" title=" " alt="" coords="241,81,443,108"/>
-<area shape="rect" id="Node000002" href="$classEngine_1_1Renderer.html#a937767ea91af4ea95cf2e46365c5665b" title=" " alt="" coords="25,5,173,32"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" title=" " alt="" coords="25,5,173,32"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="286,77,192,47,154,35,153,30,193,41,290,75"/>
 <area shape="rect" id="Node000003" href="$classEngine_1_1Platform.html#acafd678c139a44920f5c131acd343f84" title="Polls SDL events." alt="" coords="5,56,193,83"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,83,193,82,193,76,228,82"/>

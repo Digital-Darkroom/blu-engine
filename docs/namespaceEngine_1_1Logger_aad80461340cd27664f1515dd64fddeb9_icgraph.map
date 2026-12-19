@@ -1,6 +1,6 @@
 <map id="Engine::Logger::error" name="Engine::Logger::error">
 <area shape="rect" id="Node000001" title=" " alt="" coords="687,256,830,283"/>
-<area shape="rect" id="Node000002" href="$classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1" title="Creates DirectX adapter and selects device." alt="" coords="444,5,639,32"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043" title="Creates DirectX adapter and selects device." alt="" coords="444,5,639,32"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="748,240,734,198,712,145,680,91,660,67,638,46,620,35,620,30,641,42,664,64,684,88,717,143,739,196,753,242"/>
 <area shape="rect" id="Node000003" href="$classEngine_1_1Pipeline.html#a5add6e6f94b284d13cc280d80ea0d3e1" title=" " alt="" coords="462,56,621,99"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="741,242,701,178,672,143,638,113,620,102,620,97,641,109,675,139,705,175,746,243"/>
@@ -18,7 +18,7 @@
 <area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="742,294,700,349,672,376,641,398,612,411,610,406,638,394,669,371,696,345,737,297"/>
 <area shape="rect" id="Node000012" href="$classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b" title=" " alt="" coords="462,459,621,485"/>
 <area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="749,295,733,332,709,373,679,414,641,449,619,461,617,456,638,444,675,411,705,370,728,330,744,298"/>
-<area shape="rect" id="Node000006" href="$classEngine_1_1Renderer.html#a937767ea91af4ea95cf2e46365c5665b" title=" " alt="" coords="5,332,153,359"/>
+<area shape="rect" id="Node000006" href="$classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" title=" " alt="" coords="5,332,153,359"/>
 <area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="182,346,154,348,152,343,187,344"/>
 <area shape="rect" id="Node000008" href="$classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac" title=" " alt="" coords="228,189,369,232"/>
 <area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="453,212,370,213,369,208,458,210"/>

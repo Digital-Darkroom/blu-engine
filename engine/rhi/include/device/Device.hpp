@@ -15,19 +15,11 @@ namespace Engine {
         friend class Fence;
 
     public:
-        struct DeviceInfo {
-            Instance& instance;
-        };
-
         struct SubmitInfo {
             CommandList& commandList;
             Swapchain& presentTarget;
             Fence& fence;
             uint64_t fenceValue;
-        };
-
-        struct PresentInfo {
-            Swapchain& swapchain;
         };
 
     private:
@@ -45,11 +37,13 @@ namespace Engine {
         Device(Device&&) = delete;
         Device& operator=(Device&&) = delete;
 
-        bool createDevice(const DeviceInfo& deviceInfo);
+        bool createDevice(Instance& instance);
 
         bool submit(const SubmitInfo& submitInfo);
 
-        bool present(const PresentInfo& presentInfo);
+        void submitImmediate(CommandList& commandList);
+
+        bool present(Swapchain& swapchain);
 
         void waitIdle();
 

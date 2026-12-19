@@ -20,7 +20,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1" target="_top" xlink:title="Creates DirectX adapter and selects device.">
+<g id="a_Node000002"><a xlink:href="classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043" target="_top" xlink:title="Creates DirectX adapter and selects device.">
 <polygon fill="white" stroke="#666666" points="475.5,-360 329,-360 329,-340 475.5,-340 475.5,-360"/>
 <text xml:space="preserve" text-anchor="middle" x="402.25" y="-346.5" font-family="Helvetica,sans-Serif" font-size="10.00">Engine::Device::createDevice</text>
 </a>
@@ -185,7 +185,7 @@
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="classEngine_1_1Renderer.html#a937767ea91af4ea95cf2e46365c5665b" target="_top" xlink:title=" ">
+<g id="a_Node000006"><a xlink:href="classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="110.5,-115 0,-115 0,-95 110.5,-95 110.5,-115"/>
 <text xml:space="preserve" text-anchor="middle" x="55.25" y="-101.5" font-family="Helvetica,sans-Serif" font-size="10.00">Engine::Renderer::init</text>
 </a>

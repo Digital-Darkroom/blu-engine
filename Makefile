@@ -2,7 +2,7 @@ PRESET ?= default
 
 .PHONY: all configure build clean test package docs
 
-all: configure build
+all: configure clean build
 
 configure:
 	cmake --preset $(PRESET)

@@ -28,7 +28,7 @@
   <td id="projectalign">
    <div id="projectname">Blu Engine
    </div>
-   <div id="projectbrief">Cross-platform C++ game engine</div>
+   <div id="projectbrief">Cross-platform C++ application engine</div>
   </td>
  </tr>
  </tbody>
@@ -102,15 +102,20 @@ $(function(){initNavTree('functions_func.html','',''); });
 <h3 class="doxsection"><a id="index_b" name="index_b"></a>- b -</h3><ul>
 <li>begin()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#ab5abda6a164f1fcfe5b48336aae195d5">Engine::CommandList</a></li>
 <li>beginRendering()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a5e0cbf4bb3f27c11ba5499fd95e9152c">Engine::CommandList</a></li>
+<li>bindIndexBuffer()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#ac7e5af90b46a57898f60d648de604f46">Engine::CommandList</a></li>
 <li>bindPipeline()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a262db5e1f0f33e891af8f4c6557abfa0">Engine::CommandList</a></li>
+<li>bindVertexBuffer()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a55100840c48dd460a9c84f3c013ad482">Engine::CommandList</a></li>
+<li>Buffer()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a9bc8d2e8407a40d57e1a5eb2ee844b4a">Engine::Buffer</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_c" name="index_c"></a>- c -</h3><ul>
 <li>cleanUp()&#160;:&#160;<a class="el" href="classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069">Engine::Platform</a>, <a class="el" href="classEngine_1_1Renderer.html#afb66c5dfbd75173e4c6bc9742c7c52a8">Engine::Renderer</a>, <a class="el" href="classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5">Engine::Swapchain</a>, <a class="el" href="classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290">Engine::Window</a></li>
 <li>CommandList()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#aadcc25031680051ce152c950432935e2">Engine::CommandList</a></li>
-<li>createCommandList()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a8b197de056a7872e83576856a3e6d6f5">Engine::CommandList</a></li>
-<li>createDevice()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a8add1dc26c791998699397be78da85e1">Engine::Device</a></li>
+<li>copyBuffer()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a2ce0b060d629eb8d9b5ef62cfc840f8b">Engine::CommandList</a></li>
+<li>createBuffer()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#aab5bfc8e945c600896c58544b343f2b4">Engine::Buffer</a></li>
+<li>createCommandList()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a409955f5306114f783596d1e6b4beeb4">Engine::CommandList</a></li>
+<li>createDevice()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043">Engine::Device</a></li>
 <li>createFence()&#160;:&#160;<a class="el" href="classEngine_1_1Fence.html#a488e5d4f3e5fa96125818a691460dc86">Engine::Fence</a></li>
 <li>createGraphicsPipeline()&#160;:&#160;<a class="el" href="classEngine_1_1Pipeline.html#a5add6e6f94b284d13cc280d80ea0d3e1">Engine::Pipeline</a></li>
 <li>createInstance()&#160;:&#160;<a class="el" href="classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87">Engine::Instance</a></li>
@@ -125,6 +130,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>Device()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a243ff3c7f26ef8bc282a7e672253b397">Engine::Device</a></li>
 <li>dispatch()&#160;:&#160;<a class="el" href="classEngine_1_1EventBus.html#aca32012ec7ec803256ae1684b8c4f827">Engine::EventBus</a></li>
 <li>draw()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a2b194362775ea56c6ae9393976ed54f1">Engine::CommandList</a></li>
+<li>drawIndexed()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#aed35669515ea42cbf909f617ee0128e3">Engine::CommandList</a></li>
 </ul>
 
 
@@ -147,11 +153,14 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>getExtent()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#ae6a606d2a61ac56f1c5fbc8691b0be7b">Engine::Swapchain</a></li>
 <li>getFixedDeltaTime()&#160;:&#160;<a class="el" href="classEngine_1_1StepTimer.html#a6a950d6c406aad27f9dec4bd949ea691">Engine::StepTimer</a></li>
 <li>getImageCount()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#a6437a294d31ee067920931468b307449">Engine::Swapchain</a></li>
-<li>getImpl()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#ab87fd6e2848cafdcbb95dc5df8d4d97a">Engine::CommandList</a>, <a class="el" href="classEngine_1_1Device.html#a26aa788d77ff9865c9a798a5ce80cc91">Engine::Device</a>, <a class="el" href="classEngine_1_1Fence.html#acc07d58aaf000154bac9fe4c6ba3a0b2">Engine::Fence</a>, <a class="el" href="classEngine_1_1Instance.html#a6a539440a4509a7830bf4d2873b5cf2a">Engine::Instance</a>, <a class="el" href="classEngine_1_1Pipeline.html#acecde40d664c4acf79b4db60db28b301">Engine::Pipeline</a>, <a class="el" href="classEngine_1_1PipelineLayout.html#a1eef883e0aa994e0720e3672c9a679e3">Engine::PipelineLayout</a>, <a class="el" href="classEngine_1_1Shader.html#a8a48ed381e0187879c43e06f260fb201">Engine::Shader</a>, <a class="el" href="classEngine_1_1Swapchain.html#a41beb8ba458becbdfba1ab04015de63d">Engine::Swapchain</a></li>
+<li>getImpl()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#aca0d776b771fca7867399d0f1719052e">Engine::Buffer</a>, <a class="el" href="classEngine_1_1CommandList.html#ab87fd6e2848cafdcbb95dc5df8d4d97a">Engine::CommandList</a>, <a class="el" href="classEngine_1_1Device.html#a26aa788d77ff9865c9a798a5ce80cc91">Engine::Device</a>, <a class="el" href="classEngine_1_1Fence.html#acc07d58aaf000154bac9fe4c6ba3a0b2">Engine::Fence</a>, <a class="el" href="classEngine_1_1Instance.html#a6a539440a4509a7830bf4d2873b5cf2a">Engine::Instance</a>, <a class="el" href="classEngine_1_1Pipeline.html#acecde40d664c4acf79b4db60db28b301">Engine::Pipeline</a>, <a class="el" href="classEngine_1_1PipelineLayout.html#a1eef883e0aa994e0720e3672c9a679e3">Engine::PipelineLayout</a>, <a class="el" href="classEngine_1_1Shader.html#a8a48ed381e0187879c43e06f260fb201">Engine::Shader</a>, <a class="el" href="classEngine_1_1Swapchain.html#a41beb8ba458becbdfba1ab04015de63d">Engine::Swapchain</a></li>
 <li>getInstance()&#160;:&#160;<a class="el" href="classEngine_1_1CVarRegistry.html#afdac67c19d14124c348e7591b2dcf6af">Engine::CVarRegistry</a>, <a class="el" href="classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3">Engine::EventBus</a></li>
 <li>getName()&#160;:&#160;<a class="el" href="classEngine_1_1ICVar.html#a84bc86f3d30ee359ae250fcfbaba88fb">Engine::ICVar</a></li>
+<li>getSize()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a307e45414eca26baca4a1e175ad4d114">Engine::Buffer</a></li>
 <li>getTextureFormat()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#a372b3a8b6dcf6d3f37c42b0c13bc9407">Engine::Swapchain</a></li>
 <li>getValue()&#160;:&#160;<a class="el" href="classEngine_1_1CVar.html#ae0369c461d01105055fc8cfebd58af37">Engine::CVar&lt; T &gt;</a></li>
+<li>getVertexAttributes()&#160;:&#160;<a class="el" href="structEngine_1_1Vertex.html#a7dc2818595c1d8fbdfa3ee820a4dbfa3">Engine::Vertex</a></li>
+<li>getVertexBinding()&#160;:&#160;<a class="el" href="structEngine_1_1Vertex.html#a903928157e9a0e61682082f6a224663b">Engine::Vertex</a></li>
 <li>getWindow()&#160;:&#160;<a class="el" href="classEngine_1_1Window.html#a3a4c0597e92d97821693c5f6dcd4066f">Engine::Window</a></li>
 </ul>
 
@@ -159,14 +168,19 @@ $(function(){initNavTree('functions_func.html','',''); });
 <h3 class="doxsection"><a id="index_i" name="index_i"></a>- i -</h3><ul>
 <li>ICVar()&#160;:&#160;<a class="el" href="classEngine_1_1ICVar.html#a70a1893addb02f3ad9886c3dd636c1d4">Engine::ICVar</a></li>
 <li>Impl()&#160;:&#160;<a class="el" href="structEngine_1_1Application_1_1Impl.html#a45c8dedc55227d6a07924f8fa1430696">Engine::Application::Impl</a></li>
-<li>init()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a1d7d24614fdaee0f84ea1c467e023a21">Engine::Application</a>, <a class="el" href="classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243">Engine::CVarRegistry</a>, <a class="el" href="classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919">Engine::Platform</a>, <a class="el" href="classEngine_1_1Renderer.html#a937767ea91af4ea95cf2e46365c5665b">Engine::Renderer</a>, <a class="el" href="classEngine_1_1Window.html#a835b2d5c255624ede4c56fd9dd25231d">Engine::Window</a></li>
+<li>init()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a1d7d24614fdaee0f84ea1c467e023a21">Engine::Application</a>, <a class="el" href="classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243">Engine::CVarRegistry</a>, <a class="el" href="classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919">Engine::Platform</a>, <a class="el" href="classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091">Engine::Renderer</a>, <a class="el" href="classEngine_1_1Window.html#a835b2d5c255624ede4c56fd9dd25231d">Engine::Window</a></li>
 <li>Instance()&#160;:&#160;<a class="el" href="classEngine_1_1Instance.html#a1141b0d5ea0b3f0ceeb6515722ee876a">Engine::Instance</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_m" name="index_m"></a>- m -</h3><ul>
+<li>map()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a3aa3a1ffd785cd6506866cdae107a41c">Engine::Buffer</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_o" name="index_o"></a>- o -</h3><ul>
 <li>onEvent()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a68fe6b738faf0d96e7ca6cdce2722069">Engine::Application</a>, <a class="el" href="classEngine_1_1EventListener.html#a5c46e59e3b2562eb54a8e01c742fed7f">Engine::EventListener&lt; T &gt;</a>, <a class="el" href="classEngine_1_1Renderer.html#af77411ce64c743c4aaa4bc56e4869131">Engine::Renderer</a></li>
-<li>operator=()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a15aa40708ec19caf22b9ad39eb472fc4">Engine::CommandList</a>, <a class="el" href="classEngine_1_1Device.html#a605e42483680c332d3d6ed9aad290d83">Engine::Device</a>, <a class="el" href="classEngine_1_1Fence.html#a7e394373d462f702cd2176e63bae0128">Engine::Fence</a>, <a class="el" href="classEngine_1_1Instance.html#ab4e2982e18da75c4cba8196158451d61">Engine::Instance</a>, <a class="el" href="classEngine_1_1Pipeline.html#acde575bf389571d0a6f457b379402ef8">Engine::Pipeline</a>, <a class="el" href="classEngine_1_1PipelineLayout.html#a57df0645de748611ada80cffb551e77d">Engine::PipelineLayout</a>, <a class="el" href="classEngine_1_1Renderer.html#a6b2c351d619af0af1e76607f22303e4b">Engine::Renderer</a>, <a class="el" href="classEngine_1_1Shader.html#af2941af657c034fcc4032c8b3f0a08b5">Engine::Shader</a>, <a class="el" href="classEngine_1_1Swapchain.html#a5e0e5c42bfa41f799235fff59d1ce7c0">Engine::Swapchain</a></li>
+<li>operator=()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#ade970bfc7fa0ec5e913f16ebe6c1b548">Engine::Buffer</a>, <a class="el" href="classEngine_1_1CommandList.html#a15aa40708ec19caf22b9ad39eb472fc4">Engine::CommandList</a>, <a class="el" href="classEngine_1_1Device.html#a605e42483680c332d3d6ed9aad290d83">Engine::Device</a>, <a class="el" href="classEngine_1_1Fence.html#a7e394373d462f702cd2176e63bae0128">Engine::Fence</a>, <a class="el" href="classEngine_1_1Instance.html#ab4e2982e18da75c4cba8196158451d61">Engine::Instance</a>, <a class="el" href="classEngine_1_1Pipeline.html#acde575bf389571d0a6f457b379402ef8">Engine::Pipeline</a>, <a class="el" href="classEngine_1_1PipelineLayout.html#a57df0645de748611ada80cffb551e77d">Engine::PipelineLayout</a>, <a class="el" href="classEngine_1_1Renderer.html#a6b2c351d619af0af1e76607f22303e4b">Engine::Renderer</a>, <a class="el" href="classEngine_1_1Shader.html#af2941af657c034fcc4032c8b3f0a08b5">Engine::Shader</a>, <a class="el" href="classEngine_1_1Swapchain.html#a5e0e5c42bfa41f799235fff59d1ce7c0">Engine::Swapchain</a></li>
 </ul>
 
 
@@ -174,7 +188,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>Pipeline()&#160;:&#160;<a class="el" href="classEngine_1_1Pipeline.html#a267c656400efce5044a76890dfdc3fed">Engine::Pipeline</a></li>
 <li>PipelineLayout()&#160;:&#160;<a class="el" href="classEngine_1_1PipelineLayout.html#a0fd255bc8bd3ad267634bca79d0231d1">Engine::PipelineLayout</a></li>
 <li>pollEvents()&#160;:&#160;<a class="el" href="classEngine_1_1Platform.html#acafd678c139a44920f5c131acd343f84">Engine::Platform</a></li>
-<li>present()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a43eb423bce12c74e23a553c3d0e97796">Engine::Device</a></li>
+<li>present()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a0805f926bf305509bafc5510d53c0dd3">Engine::Device</a></li>
 </ul>
 
 
@@ -183,7 +197,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>registerCVar()&#160;:&#160;<a class="el" href="classEngine_1_1CVarRegistry.html#a2ff4b2e1cd47c7039a0e49e6146572b5">Engine::CVarRegistry</a></li>
 <li>removeListener()&#160;:&#160;<a class="el" href="classEngine_1_1EventBus.html#af5cf850ee19f88c738afda0dbc4ef287">Engine::EventBus</a></li>
 <li>Renderer()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#a09d1b50ba3051f762fdead488b84c3f7">Engine::Renderer</a></li>
-<li>renderFrame()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#a0f9ff8a9c5c642aa60d2cb3e9d107fe1">Engine::Renderer</a></li>
+<li>renderFrame()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#a159cd70f51e76de50e60282f7175e81f">Engine::Renderer</a></li>
 <li>requestQuit()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b">Engine::Application</a></li>
 <li>reset()&#160;:&#160;<a class="el" href="classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7">Engine::StepTimer</a></li>
 <li>run()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b">Engine::Application</a></li>
@@ -199,6 +213,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>shutdown()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a68990948daf2e22f9a89c1a71adb3eda">Engine::Application</a></li>
 <li>StepTimer()&#160;:&#160;<a class="el" href="classEngine_1_1StepTimer.html#a0403812257047b4d0a260353d2825f5a">Engine::StepTimer</a></li>
 <li>submit()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a9ed303e1fe1a80735aa85a923c1d9640">Engine::Device</a></li>
+<li>submitImmediate()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#ac9823c9819429e5fbbc3f9c6b69feadd">Engine::Device</a></li>
 <li>Swapchain()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#ad8f6b83ec68dfd18894b40ff1a095368">Engine::Swapchain</a></li>
 <li>syncScene()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#aa8d761c5e579ebf21e75b8382291c589">Engine::Renderer</a></li>
 </ul>
@@ -210,6 +225,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_u" name="index_u"></a>- u -</h3><ul>
+<li>unmap()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a9cc0c36fceeb409d9fdb71f87a3ddc69">Engine::Buffer</a></li>
 <li>update()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#aabb4caa51e9eba4e089dec33a70812fc">Engine::Application</a></li>
 </ul>
 
@@ -218,11 +234,13 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>wait()&#160;:&#160;<a class="el" href="classEngine_1_1Fence.html#a90554c67d086d08bd0781c776ba8489b">Engine::Fence</a></li>
 <li>waitIdle()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b">Engine::Device</a></li>
 <li>Window()&#160;:&#160;<a class="el" href="classEngine_1_1Window.html#a21ece5882659fd80ab8410e3245203fa">Engine::Window</a></li>
+<li>write()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a0b964cc6d0aeea8ef9c9430b9299b969">Engine::Buffer</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index__7E" name="index__7E"></a>- ~ -</h3><ul>
 <li>~Application()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#aa8a9745dbd56969a77cab6c81a16cdda">Engine::Application</a></li>
+<li>~Buffer()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#adfe6d3dd4e658992847e5432d1ccb210">Engine::Buffer</a></li>
 <li>~CommandList()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#ae36fc1288fc3154c5a0ac2d34e42da7e">Engine::CommandList</a></li>
 <li>~Device()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a303de7991fbe2a90fc57be0d3e61e57f">Engine::Device</a></li>
 <li>~Event()&#160;:&#160;<a class="el" href="classEngine_1_1Event.html#ad78db1286a81fa76e8764912cb0a7eba">Engine::Event</a></li>

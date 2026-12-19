@@ -1,7 +1,10 @@
 #include "vulkan/command/VulkanCommandList.hpp"
 #include <command/CommandList.hpp>
+#include <cstdint>
+#include <device/Device.hpp>
 #include <display/Swapchain.hpp>
 #include <log/Logger.hpp>
+#include <memory/Buffer.hpp>
 #include <memory>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_core.h>
@@ -9,6 +12,7 @@
 #include "vulkan/VulkanUtils.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
+#include "vulkan/memory/VulkanBuffer.hpp"
 #include "vulkan/pipeline/VulkanPipeline.hpp"
 #include "vulkan/vulkan.hpp"
 
@@ -46,8 +50,8 @@ namespace Engine {
      * @param commandListInfo Command buffer and pool create info
      * @return False on failure
      */
-    bool CommandList::createCommandList(const CommandListInfo& commandListInfo) {
-        const Device::Impl* deviceImpl = commandListInfo.device.getImpl();
+    bool CommandList::createCommandList(Device& device, const CommandListInfo& commandListInfo) {
+        const Device::Impl* deviceImpl = device.getImpl();
 
         auto newImpl = std::make_unique<Impl>();
 
@@ -153,7 +157,36 @@ namespace Engine {
         impl->commandBuffer.setScissor(0, scissor);
     }
 
+    void CommandList::copyBuffer(const Buffer& src, const Buffer& dst, uint64_t size) {
+        vk::BufferCopy region{.srcOffset = 0, .dstOffset = 0, .size = size};
+
+        impl->commandBuffer.copyBuffer(src.getImpl()->buffer, dst.getImpl()->buffer, region);
+    }
+
+    void CommandList::bindVertexBuffer(const Buffer& buffer, uint32_t binding) {
+        vk::Buffer vkBuffer = buffer.getImpl()->buffer;
+
+        impl->commandBuffer.bindVertexBuffers(binding, vkBuffer, {0});
+    }
+
+    void CommandList::bindIndexBuffer(const Buffer& buffer, IndexType type) {
+        impl->commandBuffer.bindIndexBuffer(buffer.getImpl()->buffer, 0, [type]() {
+            switch (type) {
+                case IndexType::UINT16:
+                    return vk::IndexType::eUint16;
+                case IndexType::UINT32:
+                    return vk::IndexType::eUint32;
+            }
+        }());
+    }
+
+    [[deprecated("Use drawIndexed instead")]]
     void CommandList::draw(uint32_t vertexCount, uint32_t instanceCount, uint32_t firstVertex, uint32_t firstInstace) {
         impl->commandBuffer.draw(vertexCount, instanceCount, firstVertex, firstInstace);
+    }
+
+    void CommandList::drawIndexed(uint32_t indexCount, uint32_t instanceCount, uint32_t firstIndex,
+                                  uint32_t firstInstance) {
+        impl->commandBuffer.drawIndexed(indexCount, instanceCount, firstIndex, 0, firstInstance);
     }
 } // namespace Engine

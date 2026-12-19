@@ -1,0 +1,9 @@
+<map id="Engine::Buffer::unmap" name="Engine::Buffer::unmap">
+<area shape="rect" id="Node000001" title="Unmaps memory." alt="" coords="402,31,552,57"/>
+<area shape="rect" id="Node000002" href="$classEngine_1_1Buffer.html#adfe6d3dd4e658992847e5432d1ccb210" title=" " alt="" coords="201,5,354,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="384,33,354,31,354,26,389,32"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1Buffer.html#a0b964cc6d0aeea8ef9c9430b9299b969" title="Writes data to buffer." alt="" coords="208,56,347,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="390,55,347,63,347,58,384,56"/>
+<area shape="rect" id="Node000004" href="$classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" title=" " alt="" coords="5,56,153,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="189,69,153,72,153,67,195,69"/>
+</map>

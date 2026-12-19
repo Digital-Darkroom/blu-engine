@@ -16,11 +16,11 @@ namespace Engine {
     class Fence;
     class PipelineLayout;
     class Pipeline;
+    class Buffer;
 
     class Renderer : public EventListener<WindowResizeEvent> {
     public:
         struct Config {
-            Window& window;
             const char* applicationName = "Blu Engine";
             uint32_t applicationVersionMajor = 1;
             uint32_t applicationVersionMinor = 0;
@@ -36,12 +36,13 @@ namespace Engine {
         std::unique_ptr<Fence> frameFence;
         std::unique_ptr<PipelineLayout> pipelineLayout;
         std::unique_ptr<Pipeline> pipeline;
+        std::unique_ptr<Buffer> vertexBuffer;
+        std::unique_ptr<Buffer> indexBuffer;
         uint64_t nextFenceValue = 0;
         std::array<uint64_t, FRAMES_IN_FLIGHT> frameFenceValues{};
         std::vector<std::unique_ptr<CommandList>> commandLists;
         uint32_t frameIndex = 0;
         bool frameBufferResized = false;
-        Window* window = nullptr;
 
     public:
         Renderer();
@@ -52,9 +53,9 @@ namespace Engine {
         Renderer(Renderer&&) = delete;
         Renderer& operator=(Renderer&&) = delete;
 
-        bool init(const Config& config);
+        bool init(Window& window, const Config& config);
         void syncScene();
-        void renderFrame();
+        void renderFrame(Window& window);
         void cleanUp();
 
         void onEvent(const WindowResizeEvent& event) override;
