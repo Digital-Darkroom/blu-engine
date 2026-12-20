@@ -1,33 +1,39 @@
 <map id="Engine::Application::run" name="Engine::Application::run">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,365,165,392"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,461,165,488"/>
 <area shape="rect" id="Node000002" href="$classEngine_1_1EventBus.html#adbba7107abdcc0f9a7d598d27b4d04a2" title=" " alt="" coords="213,5,414,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,364,92,305,111,218,127,171,149,124,176,80,211,42,219,38,216,43,215,46,181,83,153,126,132,173,116,220,97,306,90,365"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,461,85,388,90,335,99,275,115,213,137,151,169,93,211,42,218,38,215,43,215,46,173,96,142,153,120,214,104,276,95,335,90,388,89,461"/>
 <area shape="rect" id="Node000003" href="$classEngine_1_1StepTimer.html#aac7de9528f1a3fac8c6a467b6bcd8731" title="Updates timer." alt="" coords="245,56,382,99"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="86,364,98,316,121,247,158,173,182,139,211,109,232,96,229,100,214,113,186,142,162,176,126,249,103,317,91,365"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="84,461,91,398,109,304,125,252,147,200,175,152,211,109,233,95,230,99,214,113,180,155,152,203,130,254,114,305,96,399,90,461"/>
 <area shape="rect" id="Node000004" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="243,123,385,149"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="88,364,101,324,126,268,162,209,185,182,211,159,230,150,226,154,214,163,189,186,167,212,131,271,106,326,93,366"/>
-<area shape="rect" id="Node000006" href="$classEngine_1_1CVarRegistry.html#afdac67c19d14124c348e7591b2dcf6af" title=" " alt="" coords="240,173,388,216"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="92,364,137,298,171,259,211,226,228,218,225,222,214,230,175,263,141,301,97,366"/>
-<area shape="rect" id="Node000007" href="$classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3" title=" " alt="" coords="213,240,415,267"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="98,363,145,320,177,296,211,276,229,270,226,274,214,281,180,301,149,324,102,366"/>
-<area shape="rect" id="Node000008" href="$classEngine_1_1Application.html#a1d7d24614fdaee0f84ea1c467e023a21" title=" " alt="" coords="247,291,380,333"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="132,363,234,334,231,338,135,367"/>
-<area shape="rect" id="Node000009" href="$classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243" title="Initializes all CVars." alt="" coords="240,357,388,400"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="164,376,227,377,223,380,166,381"/>
-<area shape="rect" id="Node000011" href="$namespaceEngine_1_1Logger.html#ac0c6c923b333dfcc249668e4bc9ba4fd" title="Initializes logger." alt="" coords="247,424,380,451"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="138,390,213,409,245,418,240,421,212,415,139,395"/>
-<area shape="rect" id="Node000012" href="$classEngine_1_1StepTimer.html#ab54577b4b8040101fdb17f8dc0bdb729" title=" " alt="" coords="245,475,382,517"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="103,390,153,425,214,460,234,470,229,472,211,465,150,429,104,395"/>
-<area shape="rect" id="Node000013" href="$classEngine_1_1Application.html#a68990948daf2e22f9a89c1a71adb3eda" title=" " alt="" coords="247,541,380,584"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="94,390,141,456,175,494,214,527,235,540,230,541,211,532,171,498,137,459,94,395"/>
-<area shape="rect" id="Node000014" href="$namespaceEngine_1_1Logger.html#a164c09a1319398f11425e124ad0250d1" title="Flushes text output." alt="" coords="228,608,400,635"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="90,390,106,432,131,487,167,545,189,571,214,594,223,601,217,601,211,598,185,575,162,548,126,489,101,434,90,395"/>
-<area shape="rect" id="Node000015" href="$classEngine_1_1Application.html#a532c9b20d164337da2e806da7983e17e" title=" " alt="" coords="247,659,380,701"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="89,390,103,440,126,508,162,581,186,615,214,645,236,660,230,660,211,649,182,618,158,584,121,510,98,441,89,395"/>
-<area shape="rect" id="Node000016" href="$classEngine_1_1Application.html#aabb4caa51e9eba4e089dec33a70812fc" title=" " alt="" coords="247,725,380,768"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="88,390,98,450,118,536,134,583,155,629,182,673,214,711,236,728,230,727,211,715,177,676,150,632,129,585,113,537,93,451,87,395"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="85,460,93,405,114,323,130,279,151,235,178,195,211,159,230,149,227,153,214,163,182,198,156,238,135,281,119,325,98,406,90,461"/>
+<area shape="rect" id="Node000006" href="$classEngine_1_1CVarRegistry.html#a1162a9937ffcdb5c1127a0a73be35f7d" title=" " alt="" coords="240,173,388,216"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="87,461,99,416,123,353,160,285,184,254,211,226,228,216,225,220,214,230,188,257,164,288,128,355,105,418,92,462"/>
+<area shape="rect" id="Node000007" href="$classEngine_1_1CVarRegistry.html#afdac67c19d14124c348e7591b2dcf6af" title=" " alt="" coords="240,240,388,283"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="90,460,106,426,133,381,168,334,211,293,228,284,225,288,214,297,172,337,137,384,111,428,95,462"/>
+<area shape="rect" id="Node000008" href="$classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3" title=" " alt="" coords="213,307,415,333"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="93,460,140,403,173,370,211,343,226,337,223,341,214,348,176,375,143,406,98,462"/>
+<area shape="rect" id="Node000009" href="$classEngine_1_1Application.html#a1d7d24614fdaee0f84ea1c467e023a21" title=" " alt="" coords="247,357,380,400"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="110,459,212,410,234,402,231,406,214,414,113,463"/>
+<area shape="rect" id="Node000010" href="$classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243" title="Initializes all CVars." alt="" coords="240,424,388,467"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="163,462,227,455,223,459,166,467"/>
+<area shape="rect" id="Node000012" href="$namespaceEngine_1_1Logger.html#ac0c6c923b333dfcc249668e4bc9ba4fd" title="Initializes logger." alt="" coords="247,491,380,517"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="164,482,234,492,230,495,166,487"/>
+<area shape="rect" id="Node000013" href="$classEngine_1_1FramePacer.html#a5417291800f7b833d2005e67a442d70a" title=" " alt="" coords="244,541,384,584"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="115,486,214,527,232,535,227,537,212,532,117,491"/>
+<area shape="rect" id="Node000014" href="$classEngine_1_1StepTimer.html#ab54577b4b8040101fdb17f8dc0bdb729" title=" " alt="" coords="245,608,382,651"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="97,486,146,538,178,568,214,594,233,605,228,606,211,598,175,572,142,542,97,491"/>
+<area shape="rect" id="Node000015" href="$classEngine_1_1Application.html#a68990948daf2e22f9a89c1a71adb3eda" title=" " alt="" coords="247,675,380,717"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="92,486,110,522,136,569,171,618,214,661,235,674,230,675,211,665,167,621,131,571,105,524,92,491"/>
+<area shape="rect" id="Node000016" href="$namespaceEngine_1_1Logger.html#a164c09a1319398f11425e124ad0250d1" title="Flushes text output." alt="" coords="228,741,400,768"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="89,486,103,534,126,599,162,668,186,700,214,727,221,733,216,734,211,731,182,704,158,671,121,601,98,535,89,491"/>
+<area shape="rect" id="Node000017" href="$classEngine_1_1Application.html#a532c9b20d164337da2e806da7983e17e" title=" " alt="" coords="247,792,380,835"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="88,486,100,542,121,620,138,662,158,704,184,744,214,778,236,794,230,794,211,782,179,747,154,707,133,664,116,621,95,543,88,491"/>
+<area shape="rect" id="Node000018" href="$classEngine_1_1Application.html#aabb4caa51e9eba4e089dec33a70812fc" title=" " alt="" coords="247,859,380,901"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="87,486,95,552,113,647,129,700,151,752,179,802,214,845,236,861,230,861,211,849,175,805,146,755,124,702,108,649,90,553,87,491"/>
+<area shape="rect" id="Node000019" href="$classEngine_1_1FramePacer.html#a429d73796345f6a8acfab44c839cfc46" title="Sleeps until next frame time." alt="" coords="244,925,384,968"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="86,486,91,562,96,615,106,675,121,738,144,800,174,859,215,911,233,927,227,926,211,915,170,862,139,803,116,739,101,676,91,616,86,562,86,491"/>
 <area shape="rect" id="Node000005" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="464,123,609,149"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="384,134,451,135,447,137,387,138"/>
-<area shape="rect" id="Node000010" href="$classEngine_1_1CVarRegistry.html#a2ff4b2e1cd47c7039a0e49e6146572b5" title=" " alt="" coords="463,357,610,400"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="387,376,450,378,445,380,389,381"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="384,134,451,134,447,138,387,138"/>
+<area shape="rect" id="Node000011" href="$classEngine_1_1CVarRegistry.html#a2ff4b2e1cd47c7039a0e49e6146572b5" title=" " alt="" coords="463,424,610,467"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="387,443,450,444,445,447,389,448"/>
 </map>

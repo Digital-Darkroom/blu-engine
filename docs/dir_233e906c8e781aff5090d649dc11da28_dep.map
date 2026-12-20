@@ -1,0 +1,10 @@
+<map id="platform/src/io" name="platform/src/io">
+<area shape="rect" id="node1" href="dir_233e906c8e781aff5090d649dc11da28.html" title="io" alt="" coords="56,53,94,80"/>
+<area shape="rect" id="node2" href="dir_36588e4213a630c1bb8e076a76be9366.html" title="include" alt="" coords="5,128,68,155"/>
+<area shape="poly" id="edge1" href="dir_000031_000022.html" alt="" coords="71,79,53,116,48,113,66,82"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000031_000022.html" title="1" alt="" coords="56,108,63,124"/>
+<area shape="rect" id="node3" href="dir_4270bfced15e0e73154b13468c7c9ad9.html" title="core" alt="" coords="92,128,138,155"/>
+<area shape="poly" id="edge2" href="dir_000031_000007.html" alt="" coords="83,78,104,114,98,114,81,83"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000031_000007.html" title="1" alt="" coords="103,100,110,116"/>
+<area shape="rect" id="clust1" href="dir_d6ecaa01a0d1ce6c1f26f84893654be6.html" title="src" alt="" coords="46,16,104,91"/>
+</map>

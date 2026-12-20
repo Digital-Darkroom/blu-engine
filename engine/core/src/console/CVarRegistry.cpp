@@ -10,5 +10,6 @@ namespace Engine {
     void CVarRegistry::init() {
         registerCVar<bool>("vsync", false);
         registerCVar<bool>("wireframes", false);
+        registerCVar<uint32_t>("max_fps", 60);
     }
 } // namespace Engine

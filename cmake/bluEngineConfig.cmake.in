@@ -12,6 +12,7 @@ find_dependency(slang CONFIG)
 
 if("@ENGINE_RHI@" STREQUAL "vulkan")
     find_dependency(Vulkan)
+    find_dependency(VulkanMemoryAllocator CONFIG)
 elseif("@ENGINE_RHI@" STREQUAL "dx12")
     find_dependency(directx-headers CONFIG)
 endif()

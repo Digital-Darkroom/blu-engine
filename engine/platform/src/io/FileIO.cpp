@@ -1,9 +1,7 @@
 #include <SDL3/SDL_error.h>
 #include <SDL3/SDL_iostream.h>
-#include <fstream>
+#include <filesystem>
 #include <io/FileIO.hpp>
-#include <ios>
-#include <iosfwd>
 #include <log/Logger.hpp>
 
 namespace Engine::IO {

@@ -142,6 +142,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 <h3 class="doxsection"><a id="index_f" name="index_f"></a>- f -</h3><ul>
 <li>Fence()&#160;:&#160;<a class="el" href="classEngine_1_1Fence.html#a98d7858d9b8a382df55d0051cc0e53cd">Engine::Fence</a></li>
+<li>FramePacer()&#160;:&#160;<a class="el" href="classEngine_1_1FramePacer.html#a4ff4519f224ae2f2bd062b6fdc34c107">Engine::FramePacer</a></li>
 </ul>
 
 
@@ -155,6 +156,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>getImageCount()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#a6437a294d31ee067920931468b307449">Engine::Swapchain</a></li>
 <li>getImpl()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#aca0d776b771fca7867399d0f1719052e">Engine::Buffer</a>, <a class="el" href="classEngine_1_1CommandList.html#ab87fd6e2848cafdcbb95dc5df8d4d97a">Engine::CommandList</a>, <a class="el" href="classEngine_1_1Device.html#a26aa788d77ff9865c9a798a5ce80cc91">Engine::Device</a>, <a class="el" href="classEngine_1_1Fence.html#acc07d58aaf000154bac9fe4c6ba3a0b2">Engine::Fence</a>, <a class="el" href="classEngine_1_1Instance.html#a6a539440a4509a7830bf4d2873b5cf2a">Engine::Instance</a>, <a class="el" href="classEngine_1_1Pipeline.html#acecde40d664c4acf79b4db60db28b301">Engine::Pipeline</a>, <a class="el" href="classEngine_1_1PipelineLayout.html#a1eef883e0aa994e0720e3672c9a679e3">Engine::PipelineLayout</a>, <a class="el" href="classEngine_1_1Shader.html#a8a48ed381e0187879c43e06f260fb201">Engine::Shader</a>, <a class="el" href="classEngine_1_1Swapchain.html#a41beb8ba458becbdfba1ab04015de63d">Engine::Swapchain</a></li>
 <li>getInstance()&#160;:&#160;<a class="el" href="classEngine_1_1CVarRegistry.html#afdac67c19d14124c348e7591b2dcf6af">Engine::CVarRegistry</a>, <a class="el" href="classEngine_1_1EventBus.html#af773a0007a1ac8e738ef3434c9333df3">Engine::EventBus</a></li>
+<li>getMaxFps()&#160;:&#160;<a class="el" href="classEngine_1_1FramePacer.html#acfffa25058cd7b8f41a889c6052575c3">Engine::FramePacer</a></li>
 <li>getName()&#160;:&#160;<a class="el" href="classEngine_1_1ICVar.html#a84bc86f3d30ee359ae250fcfbaba88fb">Engine::ICVar</a></li>
 <li>getSize()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a307e45414eca26baca4a1e175ad4d114">Engine::Buffer</a></li>
 <li>getTextureFormat()&#160;:&#160;<a class="el" href="classEngine_1_1Swapchain.html#a372b3a8b6dcf6d3f37c42b0c13bc9407">Engine::Swapchain</a></li>
@@ -199,12 +201,13 @@ $(function(){initNavTree('functions_func.html','',''); });
 <li>Renderer()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#a09d1b50ba3051f762fdead488b84c3f7">Engine::Renderer</a></li>
 <li>renderFrame()&#160;:&#160;<a class="el" href="classEngine_1_1Renderer.html#a159cd70f51e76de50e60282f7175e81f">Engine::Renderer</a></li>
 <li>requestQuit()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b">Engine::Application</a></li>
-<li>reset()&#160;:&#160;<a class="el" href="classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7">Engine::StepTimer</a></li>
+<li>reset()&#160;:&#160;<a class="el" href="classEngine_1_1FramePacer.html#a1cae47b69848d521e38728b036ffe41a">Engine::FramePacer</a>, <a class="el" href="classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7">Engine::StepTimer</a></li>
 <li>run()&#160;:&#160;<a class="el" href="classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b">Engine::Application</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_s" name="index_s"></a>- s -</h3><ul>
+<li>setMaxFps()&#160;:&#160;<a class="el" href="classEngine_1_1FramePacer.html#a5417291800f7b833d2005e67a442d70a">Engine::FramePacer</a></li>
 <li>setScissor()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a349bd55cb8c5add7d786e8e3d82a0f52">Engine::CommandList</a></li>
 <li>setValue()&#160;:&#160;<a class="el" href="classEngine_1_1CVar.html#aad2fb7360ae61a79bec4c837a29c889e">Engine::CVar&lt; T &gt;</a></li>
 <li>setViewport()&#160;:&#160;<a class="el" href="classEngine_1_1CommandList.html#a61479f1947f057289e1021a0faee6ff1">Engine::CommandList</a></li>
@@ -231,7 +234,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_w" name="index_w"></a>- w -</h3><ul>
-<li>wait()&#160;:&#160;<a class="el" href="classEngine_1_1Fence.html#a90554c67d086d08bd0781c776ba8489b">Engine::Fence</a></li>
+<li>wait()&#160;:&#160;<a class="el" href="classEngine_1_1Fence.html#a90554c67d086d08bd0781c776ba8489b">Engine::Fence</a>, <a class="el" href="classEngine_1_1FramePacer.html#a429d73796345f6a8acfab44c839cfc46">Engine::FramePacer</a></li>
 <li>waitIdle()&#160;:&#160;<a class="el" href="classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b">Engine::Device</a></li>
 <li>Window()&#160;:&#160;<a class="el" href="classEngine_1_1Window.html#a21ece5882659fd80ab8410e3245203fa">Engine::Window</a></li>
 <li>write()&#160;:&#160;<a class="el" href="classEngine_1_1Buffer.html#a0b964cc6d0aeea8ef9c9430b9299b969">Engine::Buffer</a></li>

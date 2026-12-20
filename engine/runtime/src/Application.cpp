@@ -7,6 +7,7 @@
 #include <events/impl/platform/WindowCloseEvent.hpp>
 #include <log/Logger.hpp>
 #include <mimalloc.h>
+#include <time/FramePacer.hpp>
 #include <time/StepTimer.hpp>
 #ifdef _WIN32
 #include <mimalloc-new-delete.h>
@@ -71,10 +72,16 @@ namespace Engine {
             return 1;
         }
 
+        auto maxFps = CVarRegistry::getInstance().getCVarByName<uint32_t>("max_fps")->getValue();
+
         running = true;
         StepTimer timer(config.tickRate);
+        FramePacer pacer(maxFps);
 
         while (running) {
+            pacer.setMaxFps(maxFps);
+            pacer.wait();
+
             impl->platform.pollEvents();
 
             timer.advance();

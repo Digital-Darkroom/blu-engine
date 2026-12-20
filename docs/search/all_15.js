@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['wait_0',['wait',['../classEngine_1_1Fence.html#a90554c67d086d08bd0781c776ba8489b',1,'Engine::Fence']]],
+  ['wait_0',['wait',['../classEngine_1_1FramePacer.html#a429d73796345f6a8acfab44c839cfc46',1,'Engine::FramePacer::wait()'],['../classEngine_1_1Fence.html#a90554c67d086d08bd0781c776ba8489b',1,'Engine::Fence::wait()']]],
   ['waitidle_1',['waitIdle',['../classEngine_1_1Device.html#a0e72b8d8d2a24e3d5a9e2d4bd43f388b',1,'Engine::Device']]],
   ['warn_2',['Warn',['../namespaceEngine_1_1Logger.html#afba9199f0c1a857bea56398d87f44dc5a56525ae64d370c0b448ac0d60710ef17',1,'Engine::Logger']]],
   ['warn_3',['warn',['../namespaceEngine_1_1Logger.html#aa48a5c93770aafaf8190c1140682371e',1,'Engine::Logger']]],

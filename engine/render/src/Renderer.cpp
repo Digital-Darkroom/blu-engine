@@ -221,8 +221,8 @@ namespace Engine {
     }
 
     void Renderer::onEvent(const WindowResizeEvent& event) {
-        while (event.width == 0 || event.height == 0) {
-        }
+        if (event.width == 0 || event.height == 0)
+            return;
 
         frameBufferResized = true;
     }

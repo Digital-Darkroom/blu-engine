@@ -19,7 +19,7 @@ var searchData=
   ['renderinginfo_16',['RenderingInfo',['../structEngine_1_1CommandList_1_1RenderingInfo.html',1,'Engine::CommandList']]],
   ['repeat_17',['repeat',['../structEngine_1_1KeyPressEvent.html#a1f968607e1533a1e92f5f10831dc0901',1,'Engine::KeyPressEvent']]],
   ['requestquit_18',['requestQuit',['../classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b',1,'Engine::Application']]],
-  ['reset_19',['reset',['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer']]],
+  ['reset_19',['reset',['../classEngine_1_1FramePacer.html#a1cae47b69848d521e38728b036ffe41a',1,'Engine::FramePacer::reset()'],['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer::reset()']]],
   ['resizable_20',['resizable',['../structEngine_1_1Window_1_1Config.html#a881afe291eccd7200292dcf219c04276',1,'Engine::Window::Config']]],
   ['rhi_20render_20hardware_20interface_21',['RHI (render hardware interface)',['../dir_39a8b1ab2133a41230223953e4bb392c.html#autotoc_md7',1,'']]],
   ['run_22',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application']]],

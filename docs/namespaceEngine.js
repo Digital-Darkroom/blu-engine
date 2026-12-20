@@ -1,10 +1,10 @@
 var namespaceEngine =
 [
     [ "ShaderCompiler", "namespaceEngine_1_1ShaderCompiler.html", "namespaceEngine_1_1ShaderCompiler" ],
+    [ "Logger", "namespaceEngine_1_1Logger.html", "namespaceEngine_1_1Logger" ],
     [ "IO", "namespaceEngine_1_1IO.html", [
       [ "readFile", "namespaceEngine_1_1IO.html#ad9ace3ccea7396cb27f3ef1720e3fde2", null ]
     ] ],
-    [ "Logger", "namespaceEngine_1_1Logger.html", "namespaceEngine_1_1Logger" ],
     [ "CVar", "classEngine_1_1CVar.html", "classEngine_1_1CVar" ],
     [ "CVarRegistry", "classEngine_1_1CVarRegistry.html", "classEngine_1_1CVarRegistry" ],
     [ "ICVar", "classEngine_1_1ICVar.html", "classEngine_1_1ICVar" ],
@@ -18,6 +18,7 @@ var namespaceEngine =
     [ "MouseMoveEvent", "structEngine_1_1MouseMoveEvent.html", "structEngine_1_1MouseMoveEvent" ],
     [ "WindowCloseEvent", "structEngine_1_1WindowCloseEvent.html", "structEngine_1_1WindowCloseEvent" ],
     [ "WindowResizeEvent", "structEngine_1_1WindowResizeEvent.html", "structEngine_1_1WindowResizeEvent" ],
+    [ "FramePacer", "classEngine_1_1FramePacer.html", "classEngine_1_1FramePacer" ],
     [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
     [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
     [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],

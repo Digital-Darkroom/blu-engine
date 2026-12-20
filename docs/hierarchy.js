@@ -29,6 +29,7 @@ var hierarchy =
     ] ],
     [ "Engine::Fence", "classEngine_1_1Fence.html", null ],
     [ "Engine::Fence::FenceInfo", "structEngine_1_1Fence_1_1FenceInfo.html", null ],
+    [ "Engine::FramePacer", "classEngine_1_1FramePacer.html", null ],
     [ "Engine::Pipeline::GraphicsPipelineInfo", "structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html", null ],
     [ "Engine::ICVar", "classEngine_1_1ICVar.html", [
       [ "Engine::CVar< T >", "classEngine_1_1CVar.html", null ]

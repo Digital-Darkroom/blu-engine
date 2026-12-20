@@ -7,6 +7,6 @@ var searchData=
   ['renderer_4',['Renderer',['../classEngine_1_1Renderer.html#a09d1b50ba3051f762fdead488b84c3f7',1,'Engine::Renderer::Renderer()'],['../classEngine_1_1Renderer.html#a1473a89d5333e1f609f2447f03865f74',1,'Engine::Renderer::Renderer(const Renderer &amp;)=delete'],['../classEngine_1_1Renderer.html#a209ed8a324f391b206137efce6946be7',1,'Engine::Renderer::Renderer(Renderer &amp;&amp;)=delete']]],
   ['renderframe_5',['renderFrame',['../classEngine_1_1Renderer.html#a159cd70f51e76de50e60282f7175e81f',1,'Engine::Renderer']]],
   ['requestquit_6',['requestQuit',['../classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b',1,'Engine::Application']]],
-  ['reset_7',['reset',['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer']]],
+  ['reset_7',['reset',['../classEngine_1_1FramePacer.html#a1cae47b69848d521e38728b036ffe41a',1,'Engine::FramePacer::reset()'],['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer::reset()']]],
   ['run_8',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application']]]
 ];

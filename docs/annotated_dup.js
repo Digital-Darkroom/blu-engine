@@ -21,6 +21,7 @@ var annotated_dup =
       [ "MouseMoveEvent", "structEngine_1_1MouseMoveEvent.html", "structEngine_1_1MouseMoveEvent" ],
       [ "WindowCloseEvent", "structEngine_1_1WindowCloseEvent.html", "structEngine_1_1WindowCloseEvent" ],
       [ "WindowResizeEvent", "structEngine_1_1WindowResizeEvent.html", "structEngine_1_1WindowResizeEvent" ],
+      [ "FramePacer", "classEngine_1_1FramePacer.html", "classEngine_1_1FramePacer" ],
       [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
       [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
       [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],

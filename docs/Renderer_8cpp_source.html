@@ -322,8 +322,8 @@ $(function(){initNavTree('Renderer_8cpp_source.html','',''); });
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
 <div class="foldopen" id="foldopen00223" data-start="{" data-end="}">
 <div class="line"><a id="l00223" name="l00223"></a><span class="lineno"><a class="line" href="classEngine_1_1Renderer.html#af77411ce64c743c4aaa4bc56e4869131">  223</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classEngine_1_1Renderer.html#af77411ce64c743c4aaa4bc56e4869131">Renderer::onEvent</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structEngine_1_1WindowResizeEvent.html">WindowResizeEvent</a>&amp; event) {</div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        <span class="keywordflow">while</span> (event.<a class="code hl_variable" href="structEngine_1_1WindowResizeEvent.html#afa97b8f1c8cd2062e09871fcffce1e60">width</a> == 0 || event.<a class="code hl_variable" href="structEngine_1_1WindowResizeEvent.html#a356eaec58505b770b7c2c88da5964d61">height</a> == 0) {</div>
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>        }</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        <span class="keywordflow">if</span> (event.<a class="code hl_variable" href="structEngine_1_1WindowResizeEvent.html#afa97b8f1c8cd2062e09871fcffce1e60">width</a> == 0 || event.<a class="code hl_variable" href="structEngine_1_1WindowResizeEvent.html#a356eaec58505b770b7c2c88da5964d61">height</a> == 0)</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>            <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span> </div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>        frameBufferResized = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    }</div>

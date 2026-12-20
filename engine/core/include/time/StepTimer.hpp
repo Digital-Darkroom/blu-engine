@@ -17,7 +17,7 @@ namespace Engine {
     public:
         explicit StepTimer(uint32_t tickRate, double maxFrameTime = 0.25) :
             fixedDeltaTime(1 / static_cast<double>(tickRate)), maxFrameTime(maxFrameTime), previousTime(clock::now()) {
-            static_assert(std::chrono::steady_clock::is_steady);
+            static_assert(clock::is_steady);
         }
 
         void reset();

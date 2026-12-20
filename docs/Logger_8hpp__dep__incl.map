@@ -1,51 +1,51 @@
 <map id="core/include/log/Logger.hpp" name="core/include/log/Logger.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="1339,5,1519,32"/>
-<area shape="rect" id="Node000002" href="$FileIO_8cpp.html" title=" " alt="" coords="5,88,152,115"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1321,24,729,45,402,61,267,72,164,83,127,90,125,85,163,77,267,66,402,56,729,39,1326,21"/>
-<area shape="rect" id="Node000003" href="$Logger_8cpp.html" title=" " alt="" coords="176,88,333,115"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1320,20,1138,26,895,35,621,53,346,83,305,90,304,85,345,77,621,48,895,30,1138,21,1326,20"/>
-<area shape="rect" id="Node000004" href="$Platform_8cpp.html" title=" " alt="" coords="357,88,525,115"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1321,23,974,41,756,58,538,83,496,90,495,85,537,77,755,53,973,36,1326,22"/>
-<area shape="rect" id="Node000005" href="$Window_8cpp.html" title=" " alt="" coords="549,88,714,115"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1321,25,1052,46,889,62,727,83,686,90,685,85,726,77,889,57,1052,41,1326,25"/>
-<area shape="rect" id="Node000006" href="$Renderer_8cpp.html" title=" " alt="" coords="739,88,900,115"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1321,30,1132,52,914,83,875,90,874,85,913,77,1132,47,1326,29"/>
-<area shape="rect" id="Node000007" href="$Dx12Device_8cpp.html" title=" " alt="" coords="925,80,1056,123"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1328,34,1203,57,1070,83,1057,85,1056,80,1069,77,1202,52,1323,35"/>
-<area shape="rect" id="Node000008" href="$Dx12Swapchain_8cpp.html" title=" " alt="" coords="1080,80,1226,123"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1374,36,1225,82,1224,77,1369,37"/>
-<area shape="rect" id="Node000009" href="$Dx12Instance_8cpp.html" title=" " alt="" coords="1250,80,1392,123"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1402,41,1350,82,1348,77,1397,43"/>
-<area shape="rect" id="Node000010" href="$VulkanUtils_8hpp.html" title=" " alt="" coords="1517,88,1712,115"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1473,36,1588,88,1583,87,1472,41"/>
-<area shape="rect" id="Node000011" href="$VulkanCommandList_8cpp.html" title=" " alt="" coords="1363,171,1533,213"/>
-<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="1441,45,1450,80,1454,128,1452,172,1448,168,1448,128,1445,80,1438,49"/>
-<area shape="rect" id="Node000012" href="$VulkanDevice_8cpp.html" title=" " alt="" coords="1557,171,1698,213"/>
-<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1535,25,1593,32,1649,43,1696,58,1713,67,1726,78,1733,90,1734,101,1726,124,1704,152,1675,173,1673,168,1700,148,1722,121,1729,100,1728,91,1722,82,1710,72,1694,63,1648,48,1592,38,1535,30"/>
-<area shape="rect" id="Node000013" href="$VulkanInstance_8cpp.html" title=" " alt="" coords="1186,171,1339,213"/>
-<area shape="poly" id="edge25_Node000001_Node000013" title=" " alt="" coords="1431,46,1425,86,1417,106,1406,124,1374,153,1336,173,1334,167,1371,148,1402,121,1412,104,1419,85,1427,49"/>
-<area shape="rect" id="Node000014" href="$VulkanDevice_8hpp.html" title=" " alt="" coords="1877,80,2018,123"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1526,32,1819,77,1879,89,1874,89,1818,83,1526,38"/>
-<area shape="rect" id="Node000016" href="$VulkanSwapchain_8cpp.html" title=" " alt="" coords="1723,171,1876,213"/>
-<area shape="poly" id="edge24_Node000001_Node000016" title=" " alt="" coords="1535,27,1659,46,1712,60,1748,78,1768,98,1782,123,1798,172,1794,169,1777,125,1764,102,1745,82,1710,65,1658,51,1535,32"/>
-<area shape="rect" id="Node000018" href="$VulkanPipeline_8cpp.html" title=" " alt="" coords="2444,171,2591,213"/>
-<area shape="poly" id="edge26_Node000001_Node000018" title=" " alt="" coords="1535,21,1663,28,1805,39,1937,55,1991,65,2032,78,2049,88,2061,99,2072,110,2089,120,2138,138,2181,148,2256,155,2333,157,2378,160,2431,168,2446,173,2440,173,2430,173,2378,166,2333,162,2256,161,2180,153,2136,143,2087,125,2069,115,2057,103,2046,92,2029,82,1989,71,1936,60,1805,44,1662,33,1535,26"/>
-<area shape="rect" id="Node000020" href="$VulkanShader_8cpp.html" title=" " alt="" coords="2615,171,2758,213"/>
-<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="1535,20,1673,25,1830,36,1976,53,2035,64,2080,78,2096,88,2107,99,2117,111,2133,120,2200,144,2259,156,2312,161,2362,161,2469,157,2531,159,2603,168,2617,173,2612,173,2602,173,2531,164,2469,162,2362,166,2312,166,2258,161,2199,149,2131,125,2114,115,2103,103,2093,92,2077,82,2033,69,1975,58,1830,41,1673,31,1535,25"/>
-<area shape="rect" id="Node000021" href="$Application_8cpp.html" title=" " alt="" coords="2144,88,2323,115"/>
-<area shape="poly" id="edge28_Node000001_Node000021" title=" " alt="" coords="1535,23,1803,43,1965,58,2126,77,2174,88,2168,87,2125,83,1964,63,1803,48,1535,29"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1580,122,1487,173,1486,168,1574,123"/>
-<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="1620,128,1627,172,1623,169,1617,132"/>
-<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="1552,119,1339,174,1338,169,1547,119"/>
-<area shape="poly" id="edge16_Node000014_Node000011" title=" " alt="" coords="1865,116,1546,173,1534,176,1533,170,1545,168,1859,116"/>
-<area shape="poly" id="edge17_Node000014_Node000012" title=" " alt="" coords="1865,126,1699,174,1698,169,1859,127"/>
-<area shape="rect" id="Node000015" href="$VulkanFence_8cpp.html" title=" " alt="" coords="2100,171,2244,213"/>
-<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="2015,126,2122,170,2117,170,2014,131"/>
-<area shape="poly" id="edge19_Node000014_Node000016" title=" " alt="" coords="1903,130,1835,173,1834,168,1898,132"/>
-<area shape="rect" id="Node000017" href="$VulkanBuffer_8cpp.html" title=" " alt="" coords="2269,171,2419,213"/>
-<area shape="poly" id="edge20_Node000014_Node000017" title=" " alt="" coords="2034,119,2038,120,2256,168,2271,174,2266,173,2255,173,2037,125,2034,125"/>
-<area shape="poly" id="edge21_Node000014_Node000018" title=" " alt="" coords="2034,119,2038,120,2148,136,2234,144,2321,152,2431,168,2446,173,2440,173,2430,173,2320,157,2234,149,2147,141,2037,125,2034,125"/>
-<area shape="rect" id="Node000019" href="$VulkanPipelineLayout_8cpp.html" title=" " alt="" coords="1901,171,2075,213"/>
-<area shape="poly" id="edge22_Node000014_Node000019" title=" " alt="" coords="1965,134,1981,172,1976,169,1962,139"/>
-<area shape="poly" id="edge23_Node000014_Node000020" title=" " alt="" coords="2034,113,2088,120,2233,134,2346,140,2459,149,2603,168,2617,173,2612,173,2602,173,2458,154,2346,145,2232,139,2088,125,2034,118"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1360,5,1541,32"/>
+<area shape="rect" id="Node000002" href="$Logger_8cpp.html" title=" " alt="" coords="5,88,163,115"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1342,19,1130,23,839,30,509,49,340,64,175,83,135,90,133,85,174,77,339,58,508,44,839,25,1130,17,1347,19"/>
+<area shape="rect" id="Node000003" href="$Platform_8cpp.html" title=" " alt="" coords="186,88,355,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1342,21,1160,27,916,36,643,54,367,83,325,90,324,85,366,77,642,49,916,31,1160,22,1347,20"/>
+<area shape="rect" id="Node000004" href="$Window_8cpp.html" title=" " alt="" coords="379,88,544,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1342,23,994,41,775,58,556,83,515,90,514,85,556,77,775,52,994,36,1347,22"/>
+<area shape="rect" id="Node000005" href="$FileIO_8cpp.html" title=" " alt="" coords="568,88,736,115"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1342,25,1074,46,911,62,748,83,707,90,706,85,748,77,910,57,1073,41,1347,25"/>
+<area shape="rect" id="Node000006" href="$Renderer_8cpp.html" title=" " alt="" coords="761,88,922,115"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1342,30,1154,52,935,83,896,90,896,85,934,77,1153,47,1348,29"/>
+<area shape="rect" id="Node000007" href="$Dx12Device_8cpp.html" title=" " alt="" coords="946,80,1078,123"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1350,35,1225,57,1091,83,1078,85,1078,80,1090,77,1224,52,1345,35"/>
+<area shape="rect" id="Node000008" href="$Dx12Swapchain_8cpp.html" title=" " alt="" coords="1102,80,1247,123"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1396,36,1246,82,1245,77,1390,37"/>
+<area shape="rect" id="Node000009" href="$Dx12Instance_8cpp.html" title=" " alt="" coords="1272,80,1414,123"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1424,41,1371,82,1369,77,1419,43"/>
+<area shape="rect" id="Node000010" href="$VulkanUtils_8hpp.html" title=" " alt="" coords="1539,88,1733,115"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1494,36,1610,88,1605,87,1493,41"/>
+<area shape="rect" id="Node000011" href="$VulkanCommandList_8cpp.html" title=" " alt="" coords="1384,171,1554,213"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="1463,45,1472,80,1475,128,1473,172,1469,168,1470,128,1467,80,1459,49"/>
+<area shape="rect" id="Node000012" href="$VulkanDevice_8cpp.html" title=" " alt="" coords="1579,171,1720,213"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1556,25,1614,32,1671,43,1717,58,1735,67,1747,78,1754,90,1756,101,1748,124,1725,152,1696,173,1694,168,1722,148,1743,121,1750,100,1749,91,1743,82,1732,72,1715,63,1669,48,1614,38,1556,30"/>
+<area shape="rect" id="Node000013" href="$VulkanInstance_8cpp.html" title=" " alt="" coords="1208,171,1360,213"/>
+<area shape="poly" id="edge25_Node000001_Node000013" title=" " alt="" coords="1452,46,1446,86,1439,106,1427,124,1395,153,1357,173,1356,167,1392,148,1423,121,1434,104,1441,85,1448,49"/>
+<area shape="rect" id="Node000014" href="$VulkanDevice_8hpp.html" title=" " alt="" coords="1899,80,2040,123"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1548,32,1840,77,1901,89,1896,89,1840,83,1547,38"/>
+<area shape="rect" id="Node000016" href="$VulkanSwapchain_8cpp.html" title=" " alt="" coords="1745,171,1898,213"/>
+<area shape="poly" id="edge24_Node000001_Node000016" title=" " alt="" coords="1557,27,1680,46,1733,60,1770,78,1789,98,1804,123,1820,172,1815,169,1799,125,1785,102,1766,82,1731,65,1679,51,1556,32"/>
+<area shape="rect" id="Node000018" href="$VulkanPipeline_8cpp.html" title=" " alt="" coords="2465,171,2612,213"/>
+<area shape="poly" id="edge26_Node000001_Node000018" title=" " alt="" coords="1556,21,1684,28,1827,39,1959,55,2012,65,2053,78,2071,88,2083,99,2094,110,2110,120,2159,138,2202,148,2277,155,2355,157,2400,160,2452,168,2467,173,2462,173,2452,173,2399,166,2355,162,2277,161,2201,153,2158,143,2108,125,2091,115,2079,103,2068,92,2051,82,2011,71,1958,60,1826,44,1684,33,1556,26"/>
+<area shape="rect" id="Node000020" href="$VulkanShader_8cpp.html" title=" " alt="" coords="2637,171,2779,213"/>
+<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="1556,20,1695,25,1852,36,1997,53,2056,64,2101,78,2118,88,2129,99,2139,111,2154,120,2222,144,2280,156,2333,161,2384,161,2490,157,2552,159,2624,168,2639,173,2634,173,2624,173,2552,164,2490,162,2384,166,2333,166,2279,161,2220,149,2152,125,2135,115,2125,103,2115,92,2099,82,2055,69,1996,58,1851,41,1694,31,1556,25"/>
+<area shape="rect" id="Node000021" href="$Application_8cpp.html" title=" " alt="" coords="2165,88,2344,115"/>
+<area shape="poly" id="edge28_Node000001_Node000021" title=" " alt="" coords="1556,23,1825,43,1986,58,2147,77,2195,88,2190,87,2146,83,1985,63,1824,48,1556,29"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1601,122,1509,173,1507,168,1596,123"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="1642,128,1648,172,1644,169,1638,132"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="1573,119,1361,174,1360,169,1568,119"/>
+<area shape="poly" id="edge16_Node000014_Node000011" title=" " alt="" coords="1886,116,1567,173,1555,176,1554,170,1566,168,1881,116"/>
+<area shape="poly" id="edge17_Node000014_Node000012" title=" " alt="" coords="1886,126,1721,174,1720,169,1881,127"/>
+<area shape="rect" id="Node000015" href="$VulkanFence_8cpp.html" title=" " alt="" coords="2121,171,2266,213"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="2036,126,2143,170,2138,170,2035,131"/>
+<area shape="poly" id="edge19_Node000014_Node000016" title=" " alt="" coords="1924,130,1857,173,1855,168,1919,132"/>
+<area shape="rect" id="Node000017" href="$VulkanBuffer_8cpp.html" title=" " alt="" coords="2290,171,2440,213"/>
+<area shape="poly" id="edge20_Node000014_Node000017" title=" " alt="" coords="2056,119,2059,120,2278,168,2293,174,2287,173,2277,173,2058,125,2055,125"/>
+<area shape="poly" id="edge21_Node000014_Node000018" title=" " alt="" coords="2055,119,2059,120,2169,136,2256,144,2342,152,2452,168,2467,173,2462,173,2452,173,2341,157,2255,149,2169,141,2058,125,2055,125"/>
+<area shape="rect" id="Node000019" href="$VulkanPipelineLayout_8cpp.html" title=" " alt="" coords="1922,171,2096,213"/>
+<area shape="poly" id="edge22_Node000014_Node000019" title=" " alt="" coords="1986,134,2002,172,1998,169,1983,139"/>
+<area shape="poly" id="edge23_Node000014_Node000020" title=" " alt="" coords="2055,113,2110,120,2254,134,2367,140,2480,149,2624,168,2639,173,2634,173,2624,173,2480,154,2367,145,2254,139,2109,125,2055,118"/>
 </map>

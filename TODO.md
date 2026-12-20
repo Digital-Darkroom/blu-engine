@@ -18,6 +18,7 @@
 - [ ] Add resource pool and handles
 - [ ] Add scenes
 - [ ] Integrate ECS into renderer
+- [x] Add frame pacer
 
 ## RHI subsystem
 
