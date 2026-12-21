@@ -11,5 +11,5 @@ var classEngine_1_1Renderer =
     [ "operator=", "classEngine_1_1Renderer.html#a6b2c351d619af0af1e76607f22303e4b", null ],
     [ "operator=", "classEngine_1_1Renderer.html#a6f80fe5167319864f28fe650cc5584be", null ],
     [ "renderFrame", "classEngine_1_1Renderer.html#a159cd70f51e76de50e60282f7175e81f", null ],
-    [ "syncScene", "classEngine_1_1Renderer.html#aa8d761c5e579ebf21e75b8382291c589", null ]
+    [ "syncScene", "classEngine_1_1Renderer.html#a901ef55d00986bf77bb5ee6b32f28a57", null ]
 ];

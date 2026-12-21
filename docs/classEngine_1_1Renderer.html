@@ -118,7 +118,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a209ed8a324f391b206137efce6946be7" id="r_a209ed8a324f391b206137efce6946be7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a209ed8a324f391b206137efce6946be7">Renderer</a> (Renderer &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a6f80fe5167319864f28fe650cc5584be" id="r_a6f80fe5167319864f28fe650cc5584be"><td class="memItemLeft"><a class="el" href="#a09d1b50ba3051f762fdead488b84c3f7">Renderer</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a6f80fe5167319864f28fe650cc5584be">operator=</a> (<a class="el" href="#a09d1b50ba3051f762fdead488b84c3f7">Renderer</a> &amp;&amp;)=delete</td></tr>
 <tr class="memitem:ae81a1d74761dc66f30ef207b17f9e091" id="r_ae81a1d74761dc66f30ef207b17f9e091"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae81a1d74761dc66f30ef207b17f9e091">init</a> (<a class="el" href="classEngine_1_1Window.html">Window</a> &amp;window, const <a class="el" href="structEngine_1_1Renderer_1_1Config.html">Config</a> &amp;config)</td></tr>
-<tr class="memitem:aa8d761c5e579ebf21e75b8382291c589" id="r_aa8d761c5e579ebf21e75b8382291c589"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa8d761c5e579ebf21e75b8382291c589">syncScene</a> ()</td></tr>
+<tr class="memitem:a901ef55d00986bf77bb5ee6b32f28a57" id="r_a901ef55d00986bf77bb5ee6b32f28a57"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a901ef55d00986bf77bb5ee6b32f28a57">syncScene</a> (double alpha)</td></tr>
 <tr class="memitem:a159cd70f51e76de50e60282f7175e81f" id="r_a159cd70f51e76de50e60282f7175e81f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a159cd70f51e76de50e60282f7175e81f">renderFrame</a> (<a class="el" href="classEngine_1_1Window.html">Window</a> &amp;window)</td></tr>
 <tr class="memitem:afb66c5dfbd75173e4c6bc9742c7c52a8" id="r_afb66c5dfbd75173e4c6bc9742c7c52a8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afb66c5dfbd75173e4c6bc9742c7c52a8">cleanUp</a> ()</td></tr>
 <tr class="memitem:af77411ce64c743c4aaa4bc56e4869131" id="r_af77411ce64c743c4aaa4bc56e4869131"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af77411ce64c743c4aaa4bc56e4869131">onEvent</a> (const <a class="el" href="structEngine_1_1WindowResizeEvent.html">WindowResizeEvent</a> &amp;event) override</td></tr>
@@ -128,7 +128,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="Renderer_8hpp_source.html#l00021">21</a> of file <a class="el" href="Renderer_8hpp_source.html">Renderer.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8hpp_source.html#l00024">24</a> of file <a class="el" href="Renderer_8hpp_source.html">Renderer.hpp</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a09d1b50ba3051f762fdead488b84c3f7" name="a09d1b50ba3051f762fdead488b84c3f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a09d1b50ba3051f762fdead488b84c3f7">&#9670;&#160;</a></span>Renderer() <span class="overload">[1/3]</span></h2>
@@ -267,7 +267,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00218">218</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00269">269</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
 
 </div>
 </div>
@@ -290,9 +290,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00034">34</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00038">38</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="EventBus_8hpp_source.html#l00035">Engine::EventBus::addListener()</a>, <a class="el" href="VulkanBuffer_8cpp_source.html#l00032">Engine::Buffer::createBuffer()</a>, <a class="el" href="VulkanShader_8cpp_source.html#l00024">Engine::Shader::createShader()</a>, <a class="el" href="EventBus_8hpp_source.html#l00052">Engine::EventBus::getInstance()</a>, <a class="el" href="Vertex_8hpp_source.html#l00016">Engine::Vertex::getVertexAttributes()</a>, <a class="el" href="Vertex_8hpp_source.html#l00014">Engine::Vertex::getVertexBinding()</a>, and <a class="el" href="VulkanBuffer_8cpp_source.html#l00126">Engine::Buffer::write()</a>.</p>
+<p class="reference">References <a class="el" href="EventBus_8hpp_source.html#l00035">Engine::EventBus::addListener()</a>, <a class="el" href="VulkanBuffer_8cpp_source.html#l00032">Engine::Buffer::createBuffer()</a>, <a class="el" href="VulkanShader_8cpp_source.html#l00024">Engine::Shader::createShader()</a>, <a class="el" href="EventBus_8hpp_source.html#l00052">Engine::EventBus::getInstance()</a>, <a class="el" href="Vertex_8hpp_source.html#l00016">Engine::Vertex::getVertexAttributes()</a>, <a class="el" href="Vertex_8hpp_source.html#l00014">Engine::Vertex::getVertexBinding()</a>, <a class="el" href="DescriptorSetLayout_8hpp_source.html#l00009">Engine::DescriptorSetLayout::UNIFORM_BUFFER</a>, <a class="el" href="Shader_8hpp_source.html#l00013">Engine::Shader::VERTEX</a>, and <a class="el" href="VulkanBuffer_8cpp_source.html#l00126">Engine::Buffer::write()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -324,7 +324,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00223">223</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00274">274</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="WindowResizeEvent_8hpp_source.html#l00010">Engine::WindowResizeEvent::height</a>, and <a class="el" href="WindowResizeEvent_8hpp_source.html#l00009">Engine::WindowResizeEvent::width</a>.</p>
 
@@ -409,14 +409,14 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00163">163</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00204">204</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="CommandList_8hpp_source.html#l00034">Engine::CommandList::UINT32</a>.</p>
+<p class="reference">References <a class="el" href="GpuStructs_8hpp_source.html#l00007">Engine::FrameUniform::modelView</a>, <a class="el" href="GpuStructs_8hpp_source.html#l00008">Engine::FrameUniform::projection</a>, and <a class="el" href="CommandList_8hpp_source.html#l00036">Engine::CommandList::UINT32</a>.</p>
 
 </div>
 </div>
-<a id="aa8d761c5e579ebf21e75b8382291c589" name="aa8d761c5e579ebf21e75b8382291c589"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa8d761c5e579ebf21e75b8382291c589">&#9670;&#160;</a></span>syncScene()</h2>
+<a id="a901ef55d00986bf77bb5ee6b32f28a57" name="a901ef55d00986bf77bb5ee6b32f28a57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a901ef55d00986bf77bb5ee6b32f28a57">&#9670;&#160;</a></span>syncScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -424,13 +424,13 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void Engine::Renderer::syncScene </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00161">161</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Renderer_8cpp_source.html#l00200">200</a> of file <a class="el" href="Renderer_8cpp_source.html">Renderer.cpp</a>.</p>
 
 </div>
 </div>

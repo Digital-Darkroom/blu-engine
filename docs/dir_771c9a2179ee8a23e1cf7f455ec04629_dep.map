@@ -1,22 +1,25 @@
 <map id="rhi/src/vulkan/command" name="rhi/src/vulkan/command">
-<area shape="rect" id="node1" href="dir_a9cb30dedc1220d0b4b0b8671e7b7c2a.html" title="memory" alt="" coords="27,128,96,155"/>
-<area shape="rect" id="node2" href="dir_b7352a6d145bebd605d25e5b8fe57f15.html" title="pipeline" alt="" coords="119,128,185,155"/>
-<area shape="rect" id="node3" href="dir_b9cc96ef1d3a35298d0769c12f7657e1.html" title="display" alt="" coords="209,128,271,155"/>
-<area shape="rect" id="node4" href="dir_c2c35b505d6e5fcb34aca09d8399fec2.html" title="device" alt="" coords="296,128,355,155"/>
-<area shape="rect" id="node5" href="dir_771c9a2179ee8a23e1cf7f455ec04629.html" title="command" alt="" coords="238,53,316,80"/>
-<area shape="poly" id="edge3" href="dir_000003_000035.html" alt="" coords="240,83,111,126,109,121,240,78"/>
-<area shape="rect" id="edge3-headlabel" href="dir_000003_000035.html" title="1" alt="" coords="112,123,119,139"/>
-<area shape="poly" id="edge4" href="dir_000003_000040.html" alt="" coords="258,80,188,122,186,118,253,81"/>
-<area shape="rect" id="edge4-headlabel" href="dir_000003_000040.html" title="1" alt="" coords="190,118,197,134"/>
-<area shape="poly" id="edge5" href="dir_000003_000013.html" alt="" coords="273,79,255,116,251,112,269,82"/>
-<area shape="rect" id="edge5-headlabel" href="dir_000003_000013.html" title="1" alt="" coords="259,107,266,123"/>
-<area shape="poly" id="edge6" href="dir_000003_000010.html" alt="" coords="287,78,311,116,306,114,285,83"/>
-<area shape="rect" id="edge6-headlabel" href="dir_000003_000010.html" title="1" alt="" coords="311,100,318,116"/>
-<area shape="rect" id="node6" href="dir_4270bfced15e0e73154b13468c7c9ad9.html" title="core" alt="" coords="380,128,426,155"/>
-<area shape="poly" id="edge1" href="dir_000003_000007.html" alt="" coords="300,78,371,120,365,120,299,83"/>
-<area shape="rect" id="edge1-headlabel" href="dir_000003_000007.html" title="1" alt="" coords="366,103,373,119"/>
-<area shape="rect" id="node7" href="dir_510990c5ba9a7d1747348d1fa41cac01.html" title="include" alt="" coords="450,128,512,155"/>
-<area shape="poly" id="edge2" href="dir_000003_000024.html" alt="" coords="313,78,438,123,432,124,312,83"/>
-<area shape="rect" id="edge2-headlabel" href="dir_000003_000024.html" title="6" alt="" coords="432,107,439,123"/>
-<area shape="rect" id="clust1" href="dir_4cd73ac64c1de5f43ce9a820dfcaa888.html" title="vulkan" alt="" coords="16,16,365,165"/>
+<area shape="rect" id="node1" href="dir_644b871cd97ae1a875fd561b4d2ad361.html" title="descriptor" alt="" coords="26,128,104,155"/>
+<area shape="rect" id="node2" href="dir_a9cb30dedc1220d0b4b0b8671e7b7c2a.html" title="memory" alt="" coords="128,128,197,155"/>
+<area shape="rect" id="node3" href="dir_b7352a6d145bebd605d25e5b8fe57f15.html" title="pipeline" alt="" coords="221,128,286,155"/>
+<area shape="rect" id="node4" href="dir_b9cc96ef1d3a35298d0769c12f7657e1.html" title="display" alt="" coords="310,128,372,155"/>
+<area shape="rect" id="node5" href="dir_c2c35b505d6e5fcb34aca09d8399fec2.html" title="device" alt="" coords="397,128,456,155"/>
+<area shape="rect" id="node6" href="dir_771c9a2179ee8a23e1cf7f455ec04629.html" title="command" alt="" coords="302,53,380,80"/>
+<area shape="poly" id="edge3" href="dir_000003_000009.html" alt="" coords="302,81,120,128,119,123,301,76"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000003_000009.html" title="1" alt="" coords="121,125,128,141"/>
+<area shape="poly" id="edge4" href="dir_000003_000037.html" alt="" coords="313,80,209,124,207,119,308,81"/>
+<area shape="rect" id="edge4-headlabel" href="dir_000003_000037.html" title="1" alt="" coords="211,120,218,136"/>
+<area shape="poly" id="edge5" href="dir_000003_000042.html" alt="" coords="328,80,281,120,279,116,324,82"/>
+<area shape="rect" id="edge5-headlabel" href="dir_000003_000042.html" title="2" alt="" coords="284,115,291,131"/>
+<area shape="poly" id="edge6" href="dir_000003_000015.html" alt="" coords="343,79,344,114,339,111,340,83"/>
+<area shape="rect" id="edge6-headlabel" href="dir_000003_000015.html" title="1" alt="" coords="346,101,353,117"/>
+<area shape="poly" id="edge7" href="dir_000003_000012.html" alt="" coords="357,78,403,118,398,118,355,83"/>
+<area shape="rect" id="edge7-headlabel" href="dir_000003_000012.html" title="1" alt="" coords="400,101,407,117"/>
+<area shape="rect" id="node7" href="dir_4270bfced15e0e73154b13468c7c9ad9.html" title="core" alt="" coords="481,128,527,155"/>
+<area shape="poly" id="edge1" href="dir_000003_000007.html" alt="" coords="370,78,469,123,464,123,369,83"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000003_000007.html" title="1" alt="" coords="464,106,471,122"/>
+<area shape="rect" id="node8" href="dir_510990c5ba9a7d1747348d1fa41cac01.html" title="include" alt="" coords="552,128,614,155"/>
+<area shape="poly" id="edge2" href="dir_000003_000026.html" alt="" coords="381,77,539,126,534,127,380,82"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000003_000026.html" title="6" alt="" coords="533,109,540,125"/>
+<area shape="rect" id="clust1" href="dir_4cd73ac64c1de5f43ce9a820dfcaa888.html" title="vulkan" alt="" coords="16,16,467,165"/>
 </map>

@@ -187,6 +187,20 @@ namespace Engine {
             VK_TRY(deviceImpl->device = vk::raii::Device(deviceImpl->physicalDevice, deviceCreateInfo));
             VK_TRY(deviceImpl->graphicsQueue = vk::raii::Queue(deviceImpl->device, deviceImpl->queueIndex, 0));
 
+            std::array poolSizes{
+                    vk::DescriptorPoolSize{.type = vk::DescriptorType::eUniformBuffer, .descriptorCount = 1000},
+                    vk::DescriptorPoolSize{.type = vk::DescriptorType::eStorageBuffer, .descriptorCount = 1000},
+                    vk::DescriptorPoolSize{.type = vk::DescriptorType::eSampledImage, .descriptorCount = 1000},
+                    vk::DescriptorPoolSize{.type = vk::DescriptorType::eSampler, .descriptorCount = 1000},
+            };
+
+            vk::DescriptorPoolCreateInfo poolInfo{.flags = vk::DescriptorPoolCreateFlagBits::eFreeDescriptorSet,
+                                                  .maxSets = 1000,
+                                                  .poolSizeCount = poolSizes.size(),
+                                                  .pPoolSizes = poolSizes.data()};
+
+            deviceImpl->descriptorPool = vk::raii::DescriptorPool(deviceImpl->device, poolInfo);
+
             VmaAllocatorCreateInfo createInfo{.physicalDevice = *deviceImpl->physicalDevice,
                                               .device = *deviceImpl->device,
                                               .instance = *instanceImpl->instance,

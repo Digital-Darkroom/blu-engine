@@ -1,5 +1,6 @@
 #pragma once
 
+#include <descriptor/DescriptorSetLayout.hpp>
 #include <memory>
 
 namespace Engine {
@@ -8,7 +9,7 @@ namespace Engine {
     class PipelineLayout {
     public:
         struct PipelineLayoutInfo {
-            Device& device;
+            std::span<const DescriptorSetLayout* const> setLayouts;
         };
 
     private:
@@ -26,7 +27,7 @@ namespace Engine {
         PipelineLayout(PipelineLayout&&) = delete;
         PipelineLayout& operator=(PipelineLayout&&) = delete;
 
-        bool createPipelineLayout(const PipelineLayoutInfo& info);
+        bool createPipelineLayout(Device& device, const PipelineLayoutInfo& info);
 
         Impl* getImpl() { return impl.get(); }
 

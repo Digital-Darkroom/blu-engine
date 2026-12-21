@@ -9,6 +9,11 @@ var hierarchy =
     [ "Engine::Renderer::Config", "structEngine_1_1Renderer_1_1Config.html", null ],
     [ "Engine::Window::Config", "structEngine_1_1Window_1_1Config.html", null ],
     [ "Engine::CVarRegistry", "classEngine_1_1CVarRegistry.html", null ],
+    [ "Engine::DescriptorSetLayout::DescriptorBinding", "structEngine_1_1DescriptorSetLayout_1_1DescriptorBinding.html", null ],
+    [ "Engine::DescriptorSet", "classEngine_1_1DescriptorSet.html", null ],
+    [ "Engine::DescriptorSet::DescriptorSetInfo", "structEngine_1_1DescriptorSet_1_1DescriptorSetInfo.html", null ],
+    [ "Engine::DescriptorSetLayout", "classEngine_1_1DescriptorSetLayout.html", null ],
+    [ "Engine::DescriptorSetLayout::DescriptorSetLayoutInfo", "structEngine_1_1DescriptorSetLayout_1_1DescriptorSetLayoutInfo.html", null ],
     [ "Engine::Device", "classEngine_1_1Device.html", null ],
     [ "Engine::Event", "classEngine_1_1Event.html", [
       [ "Engine::CVarValueChangeEvent", "structEngine_1_1CVarValueChangeEvent.html", null ],
@@ -30,6 +35,7 @@ var hierarchy =
     [ "Engine::Fence", "classEngine_1_1Fence.html", null ],
     [ "Engine::Fence::FenceInfo", "structEngine_1_1Fence_1_1FenceInfo.html", null ],
     [ "Engine::FramePacer", "classEngine_1_1FramePacer.html", null ],
+    [ "Engine::FrameUniform", "structEngine_1_1FrameUniform.html", null ],
     [ "Engine::Pipeline::GraphicsPipelineInfo", "structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html", null ],
     [ "Engine::ICVar", "classEngine_1_1ICVar.html", [
       [ "Engine::CVar< T >", "classEngine_1_1CVar.html", null ]
@@ -37,6 +43,8 @@ var hierarchy =
     [ "Engine::Application::Impl", "structEngine_1_1Application_1_1Impl.html", null ],
     [ "Engine::Buffer::Impl", "structEngine_1_1Buffer_1_1Impl.html", null ],
     [ "Engine::CommandList::Impl", "structEngine_1_1CommandList_1_1Impl.html", null ],
+    [ "Engine::DescriptorSet::Impl", "structEngine_1_1DescriptorSet_1_1Impl.html", null ],
+    [ "Engine::DescriptorSetLayout::Impl", "structEngine_1_1DescriptorSetLayout_1_1Impl.html", null ],
     [ "Engine::Device::Impl", "structEngine_1_1Device_1_1Impl.html", null ],
     [ "Engine::Fence::Impl", "structEngine_1_1Fence_1_1Impl.html", null ],
     [ "Engine::Instance::Impl", "structEngine_1_1Instance_1_1Impl.html", null ],

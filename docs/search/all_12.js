@@ -14,5 +14,6 @@ var searchData=
   ['trace_11',['Trace',['../namespaceEngine_1_1Logger.html#afba9199f0c1a857bea56398d87f44dc5add4ec0ac4e58f7c32a01244ae91150b1',1,'Engine::Logger']]],
   ['trace_12',['trace',['../namespaceEngine_1_1Logger.html#afcbed2599cc62cb64999b3d68cb87950',1,'Engine::Logger']]],
   ['transfer_5fdst_13',['TRANSFER_DST',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaaa2cee11490659fde799da7092ac289cf',1,'Engine::Buffer']]],
-  ['transfer_5fsrc_14',['TRANSFER_SRC',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaa816eb338929983b8742f9395bea0a1de',1,'Engine::Buffer']]]
+  ['transfer_5fsrc_14',['TRANSFER_SRC',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaa816eb338929983b8742f9395bea0a1de',1,'Engine::Buffer']]],
+  ['type_15',['type',['../structEngine_1_1DescriptorSetLayout_1_1DescriptorBinding.html#a442d5b1405d9657b442a1fa9698e8e94',1,'Engine::DescriptorSetLayout::DescriptorBinding']]]
 ];

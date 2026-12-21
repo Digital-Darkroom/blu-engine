@@ -36,8 +36,8 @@
 | Rendering | [x] | [x] | [ ] | [ ] | [ ] |
 | Vertex and index buffers | [x] | [x] | [ ] | [ ] | [ ] |
 | Indexed drawing | [x] | [x] | [ ] | [ ] | [ ] |
-| Descriptors | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Uniforms | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Descriptors | [x] | [ ] | [ ] | [ ] | [ ] |
+| Uniforms | [x] | [ ] | [ ] | [ ] | [ ] |
 | Push constants | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Images | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Image views | [ ] | [ ] | [ ] | [ ] | [ ] |

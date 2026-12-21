@@ -1,9 +1,11 @@
 #pragma once
 
 #include <cstdint>
+#include <descriptor/DescriptorSet.hpp>
 #include <glm/vec4.hpp>
 #include <memory/Buffer.hpp>
 #include <memory>
+#include <pipeline/PipelineLayout.hpp>
 
 namespace Engine {
     class Swapchain;
@@ -60,10 +62,13 @@ namespace Engine {
 
         void bindPipeline(const Pipeline& pipeline);
 
+        void bindDescriptorSet(const PipelineLayout& layout, uint32_t setIndex, const DescriptorSet& set);
+
         void setViewport(float x, float y, float width, float height, float minDepth = 0, float maxDepth = 1);
 
         void setScissor(int x, int y, uint32_t width, uint32_t height);
 
+        [[deprecated("Use draw indexed instead")]]
         void draw(uint32_t vertexCount, uint32_t instanceCount = 1, uint32_t firstVertex = 0,
                   uint32_t firstInstace = 0);
 

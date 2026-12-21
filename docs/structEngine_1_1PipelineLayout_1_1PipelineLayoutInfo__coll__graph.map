@@ -1,5 +1,7 @@
 <map id="Engine::PipelineLayout::PipelineLayoutInfo" name="Engine::PipelineLayout::PipelineLayoutInfo">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,104,160,147"/>
-<area shape="rect" id="Node000002" href="$classEngine_1_1Device.html" title=" " alt="" coords="27,5,138,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,46,85,104,80,103,80,49"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="22,235,177,277"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="18,104,181,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,177,102,235,97,234,97,180"/>
+<area shape="rect" id="Node000003" href="$classEngine_1_1DescriptorSetLayout.html" title=" " alt="" coords="5,5,194,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,45,102,104,97,103,99,50"/>
 </map>

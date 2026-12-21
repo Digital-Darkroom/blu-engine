@@ -1,3 +1,3 @@
 engine_add_module(platform
-    SOURCES src/Window.cpp src/Platform.cpp src/io/FileIO.cpp
+    SOURCES src/window/Window.cpp src/Platform.cpp src/io/FileIO.cpp
     PRIVATE_DEPS SDL3::SDL3 engine::core)

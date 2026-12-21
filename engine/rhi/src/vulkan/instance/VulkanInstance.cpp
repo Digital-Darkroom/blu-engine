@@ -1,7 +1,6 @@
 #include "vulkan/instance/VulkanInstance.hpp"
 #include <SDL3/SDL_stdinc.h>
 #include <SDL3/SDL_vulkan.h>
-#include <Window.hpp>
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
@@ -16,6 +15,7 @@
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
 #include <vulkan/vulkan_to_string.hpp>
+#include <window/Window.hpp>
 #include "vulkan/VulkanUtils.hpp"
 
 namespace Engine {

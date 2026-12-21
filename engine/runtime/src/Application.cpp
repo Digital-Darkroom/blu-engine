@@ -1,7 +1,6 @@
 #include <Application.hpp>
 #include <Platform.hpp>
 #include <Renderer.hpp>
-#include <Window.hpp>
 #include <console/CVarRegistry.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowCloseEvent.hpp>
@@ -9,6 +8,7 @@
 #include <mimalloc.h>
 #include <time/FramePacer.hpp>
 #include <time/StepTimer.hpp>
+#include <window/Window.hpp>
 #ifdef _WIN32
 #include <mimalloc-new-delete.h>
 #include <mimalloc-override.h>
@@ -92,7 +92,7 @@ namespace Engine {
 
             update();
 
-            impl->renderer.syncScene();
+            impl->renderer.syncScene(timer.getAlpha());
             impl->renderer.renderFrame(impl->window);
         }
 

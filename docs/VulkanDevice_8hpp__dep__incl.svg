@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 1053;
+var viewWidth = 1372;
 var viewHeight = 108;
 var sectionId = 'dynsection-1';
 </script>
@@ -59,9 +59,9 @@ var sectionId = 'dynsection-1';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="572.88,-100 466.88,-100 466.88,-68 572.88,-68 572.88,-100"/>
-<text xml:space="preserve" text-anchor="start" x="474.88" y="-86.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/device</text>
-<text xml:space="preserve" text-anchor="middle" x="519.88" y="-74.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDevice.hpp</text>
+<polygon fill="#999999" stroke="#666666" points="760.88,-100 654.88,-100 654.88,-68 760.88,-68 760.88,-100"/>
+<text xml:space="preserve" text-anchor="start" x="662.88" y="-86.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/device</text>
+<text xml:space="preserve" text-anchor="middle" x="707.88" y="-74.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDevice.hpp</text>
 </a>
 </g>
 </g>
@@ -79,18 +79,18 @@ var sectionId = 'dynsection-1';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M455.1,-75.78C378.77,-66.95 248.23,-50.83 136.88,-32 133.94,-31.5 130.94,-30.98 127.92,-30.43"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="454.57,-79.24 464.91,-76.91 455.37,-72.29 454.57,-79.24"/>
+<path fill="none" stroke="#63b8ff" d="M642.91,-79.68C536.51,-73.68 318.62,-59.09 135.88,-32 133.35,-31.63 130.78,-31.22 128.18,-30.78"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="642.71,-83.17 652.89,-80.23 643.1,-76.18 642.71,-83.17"/>
 </a>
 </g>
 </g>
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="VulkanDevice_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="251.88,-32 145.88,-32 145.88,0 251.88,0 251.88,-32"/>
-<text xml:space="preserve" text-anchor="start" x="153.88" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/device</text>
-<text xml:space="preserve" text-anchor="middle" x="198.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDevice.cpp</text>
+<g id="a_Node000003"><a xlink:href="VulkanDescriptorSet_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="272.38,-32 145.38,-32 145.38,0 272.38,0 272.38,-32"/>
+<text xml:space="preserve" text-anchor="start" x="153.38" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/descriptor</text>
+<text xml:space="preserve" text-anchor="middle" x="208.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDescriptorSet.cpp</text>
 </a>
 </g>
 </g>
@@ -98,18 +98,18 @@ var sectionId = 'dynsection-1';
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M455.5,-71.12C403,-61.24 326.98,-46.5 260.88,-32 258.06,-31.38 255.18,-30.74 252.28,-30.07"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="454.7,-74.53 465.17,-72.93 455.99,-67.65 454.7,-74.53"/>
+<path fill="none" stroke="#63b8ff" d="M643.19,-76.95C559.5,-68.74 409.33,-52.69 281.88,-32 278.81,-31.5 275.68,-30.97 272.52,-30.4"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="642.75,-80.43 653.04,-77.91 643.42,-73.46 642.75,-80.43"/>
 </a>
 </g>
 </g>
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="VulkanFence_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="378,-32 269.75,-32 269.75,0 378,0 378,-32"/>
-<text xml:space="preserve" text-anchor="start" x="277.75" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/display</text>
-<text xml:space="preserve" text-anchor="middle" x="323.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanFence.cpp</text>
+<g id="a_Node000004"><a xlink:href="VulkanDescriptorSetLayout_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="447,-32 290.75,-32 290.75,0 447,0 447,-32"/>
+<text xml:space="preserve" text-anchor="start" x="298.75" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/descriptor</text>
+<text xml:space="preserve" text-anchor="middle" x="368.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDescriptorSetLayout.cpp</text>
 </a>
 </g>
 </g>
@@ -117,18 +117,18 @@ var sectionId = 'dynsection-1';
 <g id="edge3_Node000001_Node000004" class="edge">
 <title>Node1&#45;&gt;Node4</title>
 <g id="a_edge3_Node000001_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M463.3,-63.95C433.65,-53.97 397.8,-41.89 369.88,-32.49"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="461.89,-67.17 472.49,-67.04 464.13,-60.53 461.89,-67.17"/>
+<path fill="none" stroke="#63b8ff" d="M643.39,-70.44C587.65,-59.59 506.92,-43.88 447.43,-32.29"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="642.56,-73.85 653.05,-72.33 643.9,-66.98 642.56,-73.85"/>
 </a>
 </g>
 </g>
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="VulkanSwapchain_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="511.38,-32 396.38,-32 396.38,0 511.38,0 511.38,-32"/>
-<text xml:space="preserve" text-anchor="start" x="404.38" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/display</text>
-<text xml:space="preserve" text-anchor="middle" x="453.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanSwapchain.cpp</text>
+<g id="a_Node000005"><a xlink:href="VulkanDevice_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="570.88,-32 464.88,-32 464.88,0 570.88,0 570.88,-32"/>
+<text xml:space="preserve" text-anchor="start" x="472.88" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/device</text>
+<text xml:space="preserve" text-anchor="middle" x="517.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanDevice.cpp</text>
 </a>
 </g>
 </g>
@@ -136,18 +136,18 @@ var sectionId = 'dynsection-1';
 <g id="edge4_Node000001_Node000005" class="edge">
 <title>Node1&#45;&gt;Node5</title>
 <g id="a_edge4_Node000001_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M496.58,-59.71C487.46,-50.59 477.25,-40.37 469.1,-32.22"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="493.95,-62.03 503.5,-66.62 498.9,-57.08 493.95,-62.03"/>
+<path fill="none" stroke="#63b8ff" d="M652.66,-63.82C623.99,-53.86 589.42,-41.85 562.47,-32.49"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="651.3,-67.05 661.9,-67.03 653.6,-60.44 651.3,-67.05"/>
 </a>
 </g>
 </g>
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="VulkanBuffer_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="642.25,-32 529.5,-32 529.5,0 642.25,0 642.25,-32"/>
-<text xml:space="preserve" text-anchor="start" x="537.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/memory</text>
-<text xml:space="preserve" text-anchor="middle" x="585.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanBuffer.cpp</text>
+<g id="a_Node000006"><a xlink:href="VulkanFence_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="697,-32 588.75,-32 588.75,0 697,0 697,-32"/>
+<text xml:space="preserve" text-anchor="start" x="596.75" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/display</text>
+<text xml:space="preserve" text-anchor="middle" x="642.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanFence.cpp</text>
 </a>
 </g>
 </g>
@@ -155,18 +155,18 @@ var sectionId = 'dynsection-1';
 <g id="edge5_Node000001_Node000006" class="edge">
 <title>Node1&#45;&gt;Node6</title>
 <g id="a_edge5_Node000001_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M543.17,-59.71C552.29,-50.59 562.5,-40.37 570.65,-32.22"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="540.85,-57.08 536.25,-66.62 545.8,-62.03 540.85,-57.08"/>
+<path fill="none" stroke="#63b8ff" d="M684.94,-59.71C675.95,-50.59 665.89,-40.37 657.87,-32.22"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="682.23,-61.95 691.74,-66.61 687.21,-57.03 682.23,-61.95"/>
 </a>
 </g>
 </g>
 <!-- Node7 -->
 <g id="Node000007" class="node">
 <title>Node7</title>
-<g id="a_Node000007"><a xlink:href="VulkanPipeline_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="771.12,-32 660.62,-32 660.62,0 771.12,0 771.12,-32"/>
-<text xml:space="preserve" text-anchor="start" x="668.62" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/pipeline</text>
-<text xml:space="preserve" text-anchor="middle" x="715.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanPipeline.cpp</text>
+<g id="a_Node000007"><a xlink:href="VulkanSwapchain_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="830.38,-32 715.38,-32 715.38,0 830.38,0 830.38,-32"/>
+<text xml:space="preserve" text-anchor="start" x="723.38" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/display</text>
+<text xml:space="preserve" text-anchor="middle" x="772.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanSwapchain.cpp</text>
 </a>
 </g>
 </g>
@@ -174,18 +174,18 @@ var sectionId = 'dynsection-1';
 <g id="edge6_Node000001_Node000007" class="edge">
 <title>Node1&#45;&gt;Node7</title>
 <g id="a_edge6_Node000001_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M576.45,-63.95C606.1,-53.97 641.95,-41.89 669.87,-32.49"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="575.62,-60.53 567.26,-67.04 577.86,-67.17 575.62,-60.53"/>
+<path fill="none" stroke="#63b8ff" d="M730.81,-59.71C739.8,-50.59 749.86,-40.37 757.88,-32.22"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="728.54,-57.03 724.01,-66.61 733.52,-61.95 728.54,-57.03"/>
 </a>
 </g>
 </g>
 <!-- Node8 -->
 <g id="Node000008" class="node">
 <title>Node8</title>
-<g id="a_Node000008"><a xlink:href="VulkanPipelineLayout_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="920.25,-32 789.5,-32 789.5,0 920.25,0 920.25,-32"/>
-<text xml:space="preserve" text-anchor="start" x="797.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/pipeline</text>
-<text xml:space="preserve" text-anchor="middle" x="854.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanPipelineLayout.cpp</text>
+<g id="a_Node000008"><a xlink:href="VulkanBuffer_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="961.25,-32 848.5,-32 848.5,0 961.25,0 961.25,-32"/>
+<text xml:space="preserve" text-anchor="start" x="856.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/memory</text>
+<text xml:space="preserve" text-anchor="middle" x="904.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanBuffer.cpp</text>
 </a>
 </g>
 </g>
@@ -193,18 +193,18 @@ var sectionId = 'dynsection-1';
 <g id="edge7_Node000001_Node000008" class="edge">
 <title>Node1&#45;&gt;Node8</title>
 <g id="a_edge7_Node000001_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M584.36,-70.42C636.98,-60.14 713.24,-45.2 779.88,-32 782.87,-31.41 785.93,-30.8 789.03,-30.18"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="583.8,-66.96 574.65,-72.32 585.14,-73.83 583.8,-66.96"/>
+<path fill="none" stroke="#63b8ff" d="M764.73,-63.95C794.54,-53.97 830.57,-41.89 858.64,-32.49"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="763.87,-60.55 755.5,-67.05 766.09,-67.19 763.87,-60.55"/>
 </a>
 </g>
 </g>
 <!-- Node9 -->
 <g id="Node000009" class="node">
 <title>Node9</title>
-<g id="a_Node000009"><a xlink:href="VulkanShader_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1045.25,-32 938.5,-32 938.5,0 1045.25,0 1045.25,-32"/>
-<text xml:space="preserve" text-anchor="start" x="946.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/shader</text>
-<text xml:space="preserve" text-anchor="middle" x="991.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanShader.cpp</text>
+<g id="a_Node000009"><a xlink:href="VulkanPipeline_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1090.12,-32 979.62,-32 979.62,0 1090.12,0 1090.12,-32"/>
+<text xml:space="preserve" text-anchor="start" x="987.62" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/pipeline</text>
+<text xml:space="preserve" text-anchor="middle" x="1034.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanPipeline.cpp</text>
 </a>
 </g>
 </g>
@@ -212,8 +212,46 @@ var sectionId = 'dynsection-1';
 <g id="edge8_Node000001_Node000009" class="edge">
 <title>Node1&#45;&gt;Node9</title>
 <g id="a_edge8_Node000001_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M584.08,-77.19C664.91,-69.38 807.82,-53.89 928.88,-32 931.86,-31.46 934.92,-30.87 938,-30.24"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="584.23,-73.66 574.61,-78.1 584.9,-80.63 584.23,-73.66"/>
+<path fill="none" stroke="#63b8ff" d="M772.46,-71.07C825.57,-61.11 902.73,-46.28 969.88,-32 972.93,-31.35 976.07,-30.67 979.23,-29.97"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="771.85,-67.63 762.66,-72.9 773.14,-74.51 771.85,-67.63"/>
+</a>
+</g>
+</g>
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="VulkanPipelineLayout_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1239.25,-32 1108.5,-32 1108.5,0 1239.25,0 1239.25,-32"/>
+<text xml:space="preserve" text-anchor="start" x="1116.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/pipeline</text>
+<text xml:space="preserve" text-anchor="middle" x="1173.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanPipelineLayout.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node10 -->
+<g id="edge9_Node000001_Node000010" class="edge">
+<title>Node1&#45;&gt;Node10</title>
+<g id="a_edge9_Node000001_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M772.2,-75.96C849.85,-67.16 984.28,-50.91 1098.88,-32 1101.89,-31.5 1104.97,-30.97 1108.07,-30.42"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="772.22,-72.44 762.67,-77.04 773,-79.39 772.22,-72.44"/>
+</a>
+</g>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="VulkanShader_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1364.25,-32 1257.5,-32 1257.5,0 1364.25,0 1364.25,-32"/>
+<text xml:space="preserve" text-anchor="start" x="1265.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">rhi/src/vulkan/shader</text>
+<text xml:space="preserve" text-anchor="middle" x="1310.88" y="-6.5" font-family="Helvetica,sans-Serif" font-size="10.00">/VulkanShader.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node11 -->
+<g id="edge10_Node000001_Node000011" class="edge">
+<title>Node1&#45;&gt;Node11</title>
+<g id="a_edge10_Node000001_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M772.37,-79.83C874.02,-74.17 1077.46,-60.19 1247.88,-32 1250.87,-31.5 1253.93,-30.95 1257.02,-30.35"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="772.38,-76.32 762.59,-80.36 772.77,-83.31 772.38,-76.32"/>
 </a>
 </g>
 </g>

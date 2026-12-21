@@ -24,7 +24,7 @@ android {
         externalNativeBuild {
             cmake {
                 arguments(
-                    "-DCMAKE_TOOLCHAIN_FILE=${file("../../toolchains/android-arm64-vulkan.cmake").absolutePath}",
+                    "-DCMAKE_TOOLCHAIN_FILE=${file("../../cmake/toolchains/android-arm64-vulkan.cmake").absolutePath}",
                     "-DENGINE_BUILD_EXAMPLES=ON",
                     "-DENGINE_SHARED_MODULES=OFF"
                 )

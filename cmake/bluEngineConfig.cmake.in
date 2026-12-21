@@ -9,6 +9,7 @@ find_dependency(TBB CONFIG)
 find_dependency(mimalloc CONFIG)
 find_dependency(Shaderc CONFIG)
 find_dependency(slang CONFIG)
+find_dependency(magic_enum CONFIG)
 
 if("@ENGINE_RHI@" STREQUAL "vulkan")
     find_dependency(Vulkan)

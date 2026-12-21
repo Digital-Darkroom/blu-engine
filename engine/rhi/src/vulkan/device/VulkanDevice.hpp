@@ -11,6 +11,7 @@ namespace Engine {
         vk::raii::PhysicalDevice physicalDevice = nullptr;
         vk::raii::Device device = nullptr;
         vk::raii::Queue graphicsQueue = nullptr;
+        vk::raii::DescriptorPool descriptorPool = nullptr;
         uint32_t queueIndex = 0;
         VmaAllocator allocator = VK_NULL_HANDLE;
     };

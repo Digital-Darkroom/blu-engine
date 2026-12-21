@@ -10,10 +10,12 @@
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/VulkanUtils.hpp"
+#include "vulkan/descriptor/VulkanDescriptorSet.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include "vulkan/memory/VulkanBuffer.hpp"
 #include "vulkan/pipeline/VulkanPipeline.hpp"
+#include "vulkan/pipeline/VulkanPipelineLayout.hpp"
 #include "vulkan/vulkan.hpp"
 
 namespace Engine {
@@ -144,6 +146,11 @@ namespace Engine {
         impl->commandBuffer.bindPipeline(vk::PipelineBindPoint::eGraphics, *pipeline.getImpl()->pipeline);
     }
 
+    void CommandList::bindDescriptorSet(const PipelineLayout& layout, uint32_t setIndex, const DescriptorSet& set) {
+        impl->commandBuffer.bindDescriptorSets(vk::PipelineBindPoint::eGraphics, layout.getImpl()->layout, setIndex,
+                                               *set.getImpl()->descriptorSet, nullptr);
+    }
+
     void CommandList::setViewport(float x, float y, float width, float height, float minDepth, float maxDepth) {
         vk::Viewport viewport{
                 .x = x, .y = y, .width = width, .height = height, .minDepth = minDepth, .maxDepth = maxDepth};
@@ -180,7 +187,6 @@ namespace Engine {
         }());
     }
 
-    [[deprecated("Use drawIndexed instead")]]
     void CommandList::draw(uint32_t vertexCount, uint32_t instanceCount, uint32_t firstVertex, uint32_t firstInstace) {
         impl->commandBuffer.draw(vertexCount, instanceCount, firstVertex, firstInstace);
     }

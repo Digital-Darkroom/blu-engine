@@ -18,6 +18,7 @@ var classEngine_1_1CommandList =
     [ "CommandList", "classEngine_1_1CommandList.html#a79551c1de9ba81427a9ae79aff90f000", null ],
     [ "begin", "classEngine_1_1CommandList.html#ab5abda6a164f1fcfe5b48336aae195d5", null ],
     [ "beginRendering", "classEngine_1_1CommandList.html#a5e0cbf4bb3f27c11ba5499fd95e9152c", null ],
+    [ "bindDescriptorSet", "classEngine_1_1CommandList.html#aa12046f5c37d97908ba9b8e90eff1032", null ],
     [ "bindIndexBuffer", "classEngine_1_1CommandList.html#ac7e5af90b46a57898f60d648de604f46", null ],
     [ "bindPipeline", "classEngine_1_1CommandList.html#a262db5e1f0f33e891af8f4c6557abfa0", null ],
     [ "bindVertexBuffer", "classEngine_1_1CommandList.html#a55100840c48dd460a9c84f3c013ad482", null ],

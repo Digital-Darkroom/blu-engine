@@ -15,57 +15,57 @@
         {
             "name": "tc-linux-x86_64-vulkan",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/linux-x86_64-vulkan.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/linux-x86_64-vulkan.cmake"
         },
         {
             "name": "tc-linux-arm64-vulkan",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/linux-arm64-vulkan.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/linux-arm64-vulkan.cmake"
         },
         {
             "name": "tc-windows-x86_64-vulkan",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/windows-x86_64-vulkan.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/windows-x86_64-vulkan.cmake"
         },
         {
             "name": "tc-windows-arm64-vulkan",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/windows-arm64-vulkan.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/windows-arm64-vulkan.cmake"
         },
         {
             "name": "tc-windows-x86_64-dx12",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/windows-x86_64-dx12.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/windows-x86_64-dx12.cmake"
         },
         {
             "name": "tc-windows-arm64-dx12",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/windows-arm64-dx12.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/windows-arm64-dx12.cmake"
         },
         {
             "name": "tc-macos-x86_64-metal",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/macos-x86_64-metal.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/macos-x86_64-metal.cmake"
         },
         {
             "name": "tc-macos-arm64-metal",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/macos-arm64-metal.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/macos-arm64-metal.cmake"
         },
         {
             "name": "tc-ios-arm64-metal",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/ios-arm64-metal.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/ios-arm64-metal.cmake"
         },
         {
             "name": "tc-android-arm64-vulkan",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/android-arm64-vulkan.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/android-arm64-vulkan.cmake"
         },
         {
             "name": "tc-wasm-emscripten-wgpu",
             "hidden": true,
-            "toolchainFile": "${sourceDir}/toolchains/wasm-emscripten-wgpu.cmake"
+            "toolchainFile": "${sourceDir}/cmake/toolchains/wasm-emscripten-wgpu.cmake"
         },
         {
             "name": "debug",

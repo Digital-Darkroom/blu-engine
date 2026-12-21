@@ -1,6 +1,5 @@
 #include "vulkan/display/VulkanSwapchain.hpp"
 #include <SDL3/SDL_video.h>
-#include <Window.hpp>
 #include <console/CVar.hpp>
 #include <console/CVarRegistry.hpp>
 #include <cstdint>
@@ -14,6 +13,7 @@
 #include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
+#include <window/Window.hpp>
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/format/VulkanTextureFormat.hpp"
 #include "vulkan/instance/VulkanInstance.hpp"

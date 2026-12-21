@@ -48,7 +48,8 @@
         "steam-audio",
         "joltphysics",
         "sol2",
-        "openxr-loader"
+        "openxr-loader",
+        "magic-enum"
     ],
     "features": {
         "vulkan": {

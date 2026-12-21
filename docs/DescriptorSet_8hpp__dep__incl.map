@@ -1,0 +1,21 @@
+<map id="rhi/include/descriptor/DescriptorSet.hpp" name="rhi/include/descriptor/DescriptorSet.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="436,5,577,48"/>
+<area shape="rect" id="Node000002" href="$CommandList_8hpp.html" title=" " alt="" coords="256,96,397,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="448,57,370,98,367,93,453,54"/>
+<area shape="rect" id="Node000007" href="$VulkanDescriptorSet_8cpp.html" title=" " alt="" coords="483,187,653,229"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="514,61,536,138,559,187,554,185,531,140,512,65"/>
+<area shape="rect" id="Node000008" href="$VulkanDescriptorSet_8hpp.html" title=" " alt="" coords="545,96,714,139"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="548,55,603,95,598,95,547,60"/>
+<area shape="rect" id="Node000003" href="$Renderer_8cpp.html" title=" " alt="" coords="246,195,407,221"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,152,329,196,324,193,325,156"/>
+<area shape="rect" id="Node000004" href="$VulkanCommandList_8cpp.html" title=" " alt="" coords="360,277,530,320"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="380,145,403,163,422,185,434,208,441,233,447,278,443,275,436,234,429,210,418,188,400,167,379,150"/>
+<area shape="rect" id="Node000005" href="$VulkanCommandList_8hpp.html" title=" " alt="" coords="52,187,222,229"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="266,147,183,189,180,184,271,144"/>
+<area shape="rect" id="Node000006" href="$VulkanDevice_8cpp.html" title=" " alt="" coords="5,277,147,320"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="238,129,181,139,122,152,72,168,54,178,42,188,34,209,37,232,48,255,62,277,56,277,43,258,32,234,29,208,38,185,51,173,70,163,121,146,180,134,243,126"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="224,231,375,276,371,278,223,237"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="117,241,92,279,88,275,112,244"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="656,149,667,169,675,190,676,211,668,231,640,258,606,277,568,290,531,297,531,292,567,285,603,273,636,254,663,228,670,210,669,191,663,171,653,154"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="609,150,584,189,581,184,604,153"/>
+</map>

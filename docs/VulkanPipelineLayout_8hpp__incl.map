@@ -1,9 +1,19 @@
 <map id="rhi/src/vulkan/pipeline/VulkanPipelineLayout.hpp" name="rhi/src/vulkan/pipeline/VulkanPipelineLayout.hpp">
 <area shape="rect" id="Node000001" title=" " alt="" coords="102,5,277,48"/>
 <area shape="rect" id="Node000002" href="$PipelineLayout_8hpp.html" title=" " alt="" coords="5,96,185,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,50,123,88,120,84,167,47"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="209,96,360,123"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="215,46,261,85,255,86,213,51"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="61,171,129,197"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,121,98,156,92,154,93,125"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,51,124,87,119,84,167,46"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="209,96,360,123"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="214,46,260,85,255,86,214,51"/>
+<area shape="rect" id="Node000003" href="$DescriptorSetLayout_8hpp.html" title=" " alt="" coords="74,171,236,213"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="104,121,133,158,128,159,104,126"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="53,336,121,363"/>
+<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="84,126,75,146,64,171,59,211,62,252,79,321,74,321,57,253,54,211,59,170,70,143,87,121"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="125,261,185,288"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="156,212,158,246,152,245,154,216"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="142,212,115,262,95,322,90,320,110,260,138,216"/>
+<area shape="rect" id="Node000006" href="$Shader_8hpp.html" title=" " alt="" coords="210,261,340,288"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="186,211,246,252,241,253,185,217"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="245,289,135,332,133,327,240,289"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="234,336,316,363"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="277,287,277,322,273,319,273,290"/>
 </map>

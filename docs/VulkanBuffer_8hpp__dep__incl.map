@@ -1,7 +1,9 @@
 <map id="rhi/src/vulkan/memory/VulkanBuffer.hpp" name="rhi/src/vulkan/memory/VulkanBuffer.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="107,5,258,48"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="209,5,359,48"/>
 <area shape="rect" id="Node000002" href="$VulkanCommandList_8cpp.html" title=" " alt="" coords="5,96,176,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,58,113,98,110,94,148,60"/>
-<area shape="rect" id="Node000003" href="$VulkanBuffer_8cpp.html" title=" " alt="" coords="199,96,350,139"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="216,56,256,96,251,95,214,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,54,137,98,135,93,222,56"/>
+<area shape="rect" id="Node000003" href="$VulkanDescriptorSet_8cpp.html" title=" " alt="" coords="199,96,368,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="286,62,286,97,282,94,282,66"/>
+<area shape="rect" id="Node000004" href="$VulkanBuffer_8cpp.html" title=" " alt="" coords="393,96,543,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="341,53,428,95,422,96,340,58"/>
 </map>

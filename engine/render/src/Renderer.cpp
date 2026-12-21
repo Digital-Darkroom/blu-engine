@@ -1,28 +1,32 @@
 #include <Renderer.hpp>
+#include <array>
 #include <command/CommandList.hpp>
+#include <descriptor/DescriptorSetLayout.hpp>
 #include <device/Device.hpp>
 #include <display/Fence.hpp>
 #include <display/Swapchain.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
 #include <format/TextureFormat.hpp>
+#include <glm/ext/matrix_clip_space.hpp>
 #include <glm/ext/vector_float4.hpp>
+#include <glm/gtc/matrix_transform.hpp>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
 #include <memory/Buffer.hpp>
 #include <memory>
 #include <pipeline/Pipeline.hpp>
 #include <pipeline/PipelineLayout.hpp>
-#include <primitives/Vertex.hpp>
 #include <shader/Shader.hpp>
+#include <types/GpuStructs.hpp>
+#include <types/Vertex.hpp>
 #include <utility>
 #include <vector>
 
 namespace Engine {
     namespace {
-        inline std::vector<Vertex> vertices = {{{0.0f, -0.5f}, {1.0f, 0.0f, 0.0f}},
-                                               {{0.5f, 0.5f}, {0.0f, 1.0f, 0.0f}},
-                                               {{-0.5f, 0.5f}, {0.0f, 0.0f, 1.0f}}};
+        inline std::vector<Vertex> vertices = {
+                {{0, -0.5f}, {1, 0, 0}}, {{0.5f, 0.5f}, {0, 1, 0}}, {{-0.5f, 0.5f}, {0, 0, 1}}};
 
         inline std::vector<uint32_t> indices = {0, 1, 2};
     } // namespace
@@ -72,7 +76,20 @@ namespace Engine {
                                       .entryPoint = "fragMain"}))
             return false;
 
-        if (!pipelineLayout->createPipelineLayout({.device = *device}))
+        std::array<DescriptorSetLayout::DescriptorBinding, 1> descriptorBindings{
+                {{.binding = 0,
+                  .type = DescriptorSetLayout::DescriptorType::UNIFORM_BUFFER,
+                  .count = 1,
+                  .stage = Shader::ShaderStage::VERTEX}}};
+
+        frameSetLayout = std::make_unique<DescriptorSetLayout>();
+
+        if (!frameSetLayout->createDescriptorSetLayout(*device, {.bindings = descriptorBindings}))
+            return false;
+
+        std::array<const DescriptorSetLayout*, 1> layouts{frameSetLayout.get()};
+
+        if (!pipelineLayout->createPipelineLayout(*device, {.setLayouts = layouts}))
             return false;
 
         std::array<const Shader*, 2> shaders{&vertShader, &fragShader};
@@ -95,7 +112,11 @@ namespace Engine {
             return false;
 
         commandLists.clear();
+        uniformBuffers.clear();
+        descriptorSets.clear();
         commandLists.reserve(FRAMES_IN_FLIGHT);
+        uniformBuffers.reserve(FRAMES_IN_FLIGHT);
+        descriptorSets.reserve(FRAMES_IN_FLIGHT);
 
         for (uint32_t i = 0; i < FRAMES_IN_FLIGHT; i++) {
             auto commandList = std::make_unique<CommandList>();
@@ -104,6 +125,24 @@ namespace Engine {
                 return false;
 
             commandLists.push_back(std::move(commandList));
+
+            auto uniformBuffer = std::make_unique<Buffer>();
+
+            if (!uniformBuffer->createBuffer(*device, {.size = sizeof(FrameUniform),
+                                                       .usage = Buffer::BufferUsage::UNIFORM,
+                                                       .memoryUsage = Buffer::MemoryUsage::CPU_TO_GPU}))
+                return false;
+
+            auto set = std::make_unique<DescriptorSet>();
+
+            if (!set->createDescriptorSet(*device, {.layout = *frameSetLayout}))
+                return false;
+
+            set->writeBuffer(0, *uniformBuffer, sizeof(FrameUniform),
+                             DescriptorSetLayout::DescriptorType::UNIFORM_BUFFER);
+
+            uniformBuffers.push_back(std::move(uniformBuffer));
+            descriptorSets.push_back(std::move(set));
         }
 
         vertexBuffer = std::make_unique<Buffer>();
@@ -158,7 +197,9 @@ namespace Engine {
         return true;
     }
 
-    void Renderer::syncScene() {}
+    void Renderer::syncScene(double alpha) {
+        // Create render proxies from scene
+    }
 
     void Renderer::renderFrame(Window& window) {
         // wait for inflight fences
@@ -181,6 +222,16 @@ namespace Engine {
         commandLists[frameIndex]->bindPipeline(*pipeline);
 
         auto [width, height] = swapChain->getExtent();
+
+        FrameUniform uniform{};
+
+        uniform.modelView = glm::mat4{1} * glm::lookAt(glm::vec3(0, 0, 2), glm::vec3(0), glm::vec3(0, 1, 0));
+        uniform.projection = glm::perspective(glm::radians(60.0f) /* TODO add FOV */,
+                                              static_cast<float>(width) / static_cast<float>(height), 0.1f, 100.0f);
+
+        uniformBuffers[frameIndex]->write(&uniform);
+
+        commandLists[frameIndex]->bindDescriptorSet(*pipelineLayout, 0, *descriptorSets[frameIndex]);
 
         commandLists[frameIndex]->setViewport(0, 0, width, height); // TODO remove hard coded viewport
 

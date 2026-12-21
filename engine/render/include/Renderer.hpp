@@ -5,6 +5,7 @@
 #include <events/EventListener.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
 #include <memory>
+#include <types/GpuStructs.hpp>
 #include <vector>
 
 namespace Engine {
@@ -17,6 +18,8 @@ namespace Engine {
     class PipelineLayout;
     class Pipeline;
     class Buffer;
+    class DescriptorSet;
+    class DescriptorSetLayout;
 
     class Renderer : public EventListener<WindowResizeEvent> {
     public:
@@ -38,9 +41,12 @@ namespace Engine {
         std::unique_ptr<Pipeline> pipeline;
         std::unique_ptr<Buffer> vertexBuffer;
         std::unique_ptr<Buffer> indexBuffer;
+        std::unique_ptr<DescriptorSetLayout> frameSetLayout;
         uint64_t nextFenceValue = 0;
         std::array<uint64_t, FRAMES_IN_FLIGHT> frameFenceValues{};
         std::vector<std::unique_ptr<CommandList>> commandLists;
+        std::vector<std::unique_ptr<Buffer>> uniformBuffers;
+        std::vector<std::unique_ptr<DescriptorSet>> descriptorSets;
         uint32_t frameIndex = 0;
         bool frameBufferResized = false;
 
@@ -54,7 +60,7 @@ namespace Engine {
         Renderer& operator=(Renderer&&) = delete;
 
         bool init(Window& window, const Config& config);
-        void syncScene();
+        void syncScene(double alpha);
         void renderFrame(Window& window);
         void cleanUp();
 
