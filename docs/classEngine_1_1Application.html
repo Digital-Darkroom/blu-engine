@@ -124,8 +124,8 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a1d7d24614fdaee0f84ea1c467e023a21" id="r_a1d7d24614fdaee0f84ea1c467e023a21"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a1d7d24614fdaee0f84ea1c467e023a21">init</a> ()</td></tr>
-<tr class="memitem:a532c9b20d164337da2e806da7983e17e" id="r_a532c9b20d164337da2e806da7983e17e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a532c9b20d164337da2e806da7983e17e">tick</a> ()</td></tr>
-<tr class="memitem:aabb4caa51e9eba4e089dec33a70812fc" id="r_aabb4caa51e9eba4e089dec33a70812fc"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aabb4caa51e9eba4e089dec33a70812fc">update</a> ()</td></tr>
+<tr class="memitem:a9fa52c132d8ebdd98fbc496f071e32cf" id="r_a9fa52c132d8ebdd98fbc496f071e32cf"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a9fa52c132d8ebdd98fbc496f071e32cf">tick</a> (double fixedDeltaTime)</td></tr>
+<tr class="memitem:a7f3058ad205602e142cc52e9eeec6f2f" id="r_a7f3058ad205602e142cc52e9eeec6f2f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a7f3058ad205602e142cc52e9eeec6f2f">update</a> (double deltaTime)</td></tr>
 <tr class="memitem:a68990948daf2e22f9a89c1a71adb3eda" id="r_a68990948daf2e22f9a89c1a71adb3eda"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a68990948daf2e22f9a89c1a71adb3eda">shutdown</a> ()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -304,7 +304,7 @@ Here is the caller graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="Application_8cpp_source.html#l00033">33</a> of file <a class="el" href="Application_8cpp_source.html">Application.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="EventBus_8hpp_source.html#l00035">Engine::EventBus::addListener()</a>, <a class="el" href="StepTimer_8cpp_source.html#l00016">Engine::StepTimer::advance()</a>, <a class="el" href="Logger_8hpp_source.html#l00041">Engine::Logger::error()</a>, <a class="el" href="StepTimer_8hpp_source.html#l00033">Engine::StepTimer::getAlpha()</a>, <a class="el" href="CVarRegistry_8hpp_source.html#l00026">Engine::CVarRegistry::getCVarByName()</a>, <a class="el" href="CVarRegistry_8hpp_source.html#l00035">Engine::CVarRegistry::getInstance()</a>, <a class="el" href="EventBus_8hpp_source.html#l00052">Engine::EventBus::getInstance()</a>, <a class="el" href="Logger_8hpp_source.html#l00008">Engine::Logger::Info</a>, <a class="el" href="Application_8hpp_source.html#l00041">init()</a>, <a class="el" href="CVarRegistry_8cpp_source.html#l00010">Engine::CVarRegistry::init()</a>, <a class="el" href="Logger_8cpp_source.html#l00058">Engine::Logger::init()</a>, <a class="el" href="FramePacer_8hpp_source.html#l00023">Engine::FramePacer::setMaxFps()</a>, <a class="el" href="StepTimer_8cpp_source.html#l00024">Engine::StepTimer::shouldTick()</a>, <a class="el" href="Application_8hpp_source.html#l00047">shutdown()</a>, <a class="el" href="Logger_8cpp_source.html#l00073">Engine::Logger::shutdown()</a>, <a class="el" href="Application_8hpp_source.html#l00043">tick()</a>, <a class="el" href="Logger_8hpp_source.html#l00008">Engine::Logger::Trace</a>, <a class="el" href="Application_8hpp_source.html#l00045">update()</a>, and <a class="el" href="FramePacer_8cpp_source.html#l00014">Engine::FramePacer::wait()</a>.</p>
+<p class="reference">References <a class="el" href="EventBus_8hpp_source.html#l00035">Engine::EventBus::addListener()</a>, <a class="el" href="StepTimer_8cpp_source.html#l00016">Engine::StepTimer::advance()</a>, <a class="el" href="Logger_8hpp_source.html#l00041">Engine::Logger::error()</a>, <a class="el" href="StepTimer_8hpp_source.html#l00033">Engine::StepTimer::getAlpha()</a>, <a class="el" href="CVarRegistry_8hpp_source.html#l00026">Engine::CVarRegistry::getCVarByName()</a>, <a class="el" href="StepTimer_8hpp_source.html#l00031">Engine::StepTimer::getDeltaTime()</a>, <a class="el" href="StepTimer_8hpp_source.html#l00029">Engine::StepTimer::getFixedDeltaTime()</a>, <a class="el" href="CVarRegistry_8hpp_source.html#l00035">Engine::CVarRegistry::getInstance()</a>, <a class="el" href="EventBus_8hpp_source.html#l00052">Engine::EventBus::getInstance()</a>, <a class="el" href="Logger_8hpp_source.html#l00008">Engine::Logger::Info</a>, <a class="el" href="Application_8hpp_source.html#l00041">init()</a>, <a class="el" href="CVarRegistry_8cpp_source.html#l00010">Engine::CVarRegistry::init()</a>, <a class="el" href="Logger_8cpp_source.html#l00058">Engine::Logger::init()</a>, <a class="el" href="FramePacer_8hpp_source.html#l00023">Engine::FramePacer::setMaxFps()</a>, <a class="el" href="StepTimer_8cpp_source.html#l00024">Engine::StepTimer::shouldTick()</a>, <a class="el" href="Application_8hpp_source.html#l00047">shutdown()</a>, <a class="el" href="Logger_8cpp_source.html#l00073">Engine::Logger::shutdown()</a>, <a class="el" href="Application_8hpp_source.html#l00043">tick()</a>, <a class="el" href="Logger_8hpp_source.html#l00008">Engine::Logger::Trace</a>, <a class="el" href="Application_8hpp_source.html#l00045">update()</a>, and <a class="el" href="FramePacer_8cpp_source.html#l00014">Engine::FramePacer::wait()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -347,8 +347,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a532c9b20d164337da2e806da7983e17e" name="a532c9b20d164337da2e806da7983e17e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a532c9b20d164337da2e806da7983e17e">&#9670;&#160;</a></span>tick()</h2>
+<a id="a9fa52c132d8ebdd98fbc496f071e32cf" name="a9fa52c132d8ebdd98fbc496f071e32cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fa52c132d8ebdd98fbc496f071e32cf">&#9670;&#160;</a></span>tick()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -359,7 +359,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">virtual void Engine::Application::tick </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>fixedDeltaTime</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -376,13 +376,13 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Application_a532c9b20d164337da2e806da7983e17e_icgraph.svg" width="352" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Application_a9fa52c132d8ebdd98fbc496f071e32cf_icgraph.svg" width="352" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="aabb4caa51e9eba4e089dec33a70812fc" name="aabb4caa51e9eba4e089dec33a70812fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aabb4caa51e9eba4e089dec33a70812fc">&#9670;&#160;</a></span>update()</h2>
+<a id="a7f3058ad205602e142cc52e9eeec6f2f" name="a7f3058ad205602e142cc52e9eeec6f2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f3058ad205602e142cc52e9eeec6f2f">&#9670;&#160;</a></span>update()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -393,7 +393,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">virtual void Engine::Application::update </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>deltaTime</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -410,7 +410,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Application_aabb4caa51e9eba4e089dec33a70812fc_icgraph.svg" width="352" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classEngine_1_1Application_a7f3058ad205602e142cc52e9eeec6f2f_icgraph.svg" width="352" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>

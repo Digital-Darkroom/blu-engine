@@ -13,9 +13,9 @@ public:
 private:
     bool init() override;
 
-    void tick() override;
+    void tick(double fixedDeltaTime) override;
 
-    void update() override;
+    void update(double deltaTime) override;
 
     void shutdown() override;
 };

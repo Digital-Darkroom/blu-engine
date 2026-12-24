@@ -46,4 +46,4 @@
 
 ## Misc
 
-- [ ] Add a way to compile time compile shaders for Android, and runtime on other platforms
+- [x] Add a way to compile time compile shaders for Android, and runtime on other platforms

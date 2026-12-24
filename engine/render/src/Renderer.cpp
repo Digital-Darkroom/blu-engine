@@ -121,7 +121,7 @@ namespace Engine {
         for (uint32_t i = 0; i < FRAMES_IN_FLIGHT; i++) {
             auto commandList = std::make_unique<CommandList>();
 
-            if (!commandList->createCommandList(*device, {.queueType = CommandList::QueueType::GRAPHICS}))
+            if (!commandList->createCommandList(*device, {}))
                 return false;
 
             commandLists.push_back(std::move(commandList));

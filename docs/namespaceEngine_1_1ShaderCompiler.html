@@ -109,7 +109,7 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ae70e5981cd7fca4fb5dba2ca1ac932b5" id="r_ae70e5981cd7fca4fb5dba2ca1ac932b5"><td class="memItemLeft"><a class="el" href="structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html">ShaderCompileResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae70e5981cd7fca4fb5dba2ca1ac932b5">compileShader</a> (const <a class="el" href="structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html">ShaderCompileDesc</a> &amp;desc)</td></tr>
-<tr class="memdesc:ae70e5981cd7fca4fb5dba2ca1ac932b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compiles Slang shader into one of the following: SPIR-V, DXIL, MSL, or GLSL.  <br /></td></tr>
+<tr class="memdesc:ae70e5981cd7fca4fb5dba2ca1ac932b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compiles Slang shader into one of the following: SPIR-V, DXIL, or MSL.  <br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="a4c2e1e835a3f15822814cabd6620cc0a" name="a4c2e1e835a3f15822814cabd6620cc0a"></a>
@@ -158,7 +158,8 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Compiles Slang shader into one of the following: SPIR-V, DXIL, MSL, or GLSL. </p>
+<p>Compiles Slang shader into one of the following: SPIR-V, DXIL, or MSL. </p>
+<dl class="section note"><dt>Note</dt><dd>on iOS, Android, or Web it returns the bytes passed to it assuming they're pre compiled, as Slang isn't supported on those targets</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">desc</td><td><a class="el" href="classEngine_1_1Shader.html">Shader</a> compiler desc </td></tr>
@@ -167,7 +168,7 @@ Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Result, success bool, byte code, and status </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="ShaderCompiler_8cpp_source.html#l00012">12</a> of file <a class="el" href="ShaderCompiler_8cpp_source.html">ShaderCompiler.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="ShaderCompiler_8cpp_source.html#l00026">26</a> of file <a class="el" href="ShaderCompiler_8cpp_source.html">ShaderCompiler.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="ShaderCompiler_8hpp_source.html#l00018">Engine::ShaderCompiler::ShaderCompileResult::byteCode</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00008">DXIL</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00013">Engine::ShaderCompiler::ShaderCompileDesc::entryPoint</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00012">Engine::ShaderCompiler::ShaderCompileDesc::moduleName</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00008">MSL</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00019">Engine::ShaderCompiler::ShaderCompileResult::reason</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00011">Engine::ShaderCompiler::ShaderCompileDesc::source</a>, <a class="el" href="ShaderCompiler_8hpp_source.html#l00008">SPIRV</a>, and <a class="el" href="ShaderCompiler_8hpp_source.html#l00017">Engine::ShaderCompiler::ShaderCompileResult::success</a>.</p>
 

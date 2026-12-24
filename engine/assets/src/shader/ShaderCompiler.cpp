@@ -1,10 +1,24 @@
 #include <shader/ShaderCompiler.hpp>
+
+#ifdef __APPLE__
+#include <TargetConditionals.h>
+#endif
+
+#if defined(__EMSCRIPTEN__) || defined(__ANDROID__) || (defined(__APPLE__) && TARGET_OS_IOS)
+#define ENGINE_PRECOMPILED_SHADERS 1
+#include <span>
+#else
+#define ENGINE_PRECOMPILED_SHADERS 0
 #include <slang-com-ptr.h>
 #include <slang.h>
+#endif
 
 namespace Engine::ShaderCompiler {
     /**
-     * @brief Compiles Slang shader into one of the following: SPIR-V, DXIL, MSL, or GLSL
+     * @brief Compiles Slang shader into one of the following: SPIR-V, DXIL, or MSL
+     *
+     * @note on iOS, Android, or Web it returns the bytes passed to it assuming they're pre compiled, as Slang isn't
+     * supported on those targets
      *
      * @param desc Shader compiler desc
      * @return Result, success bool, byte code, and status
@@ -12,13 +26,22 @@ namespace Engine::ShaderCompiler {
     ShaderCompileResult compileShader(const ShaderCompileDesc& desc) {
         ShaderCompileResult result;
 
+#if ENGINE_PRECOMPILED_SHADERS
+#pragma message("Shader compiler assumes passed sources are pre compiled")
+
+        auto bytes = std::as_bytes(std::span{desc.source});
+
+        result.byteCode.assign(bytes.begin(), bytes.end());
+        result.success = true;
+
+        return result;
+#else
         Slang::ComPtr<slang::IGlobalSession> globalSession;
 
         if (SLANG_FAILED(slang::createGlobalSession(globalSession.writeRef()))) {
             result.reason = "Failed to create Slang session";
             return result;
         }
-
 
         ShaderTarget target;
 
@@ -35,13 +58,10 @@ namespace Engine::ShaderCompiler {
 
         targetDesc.format = target == ShaderTarget::SPIRV  ? SLANG_SPIRV
                             : target == ShaderTarget::DXIL ? SLANG_DXIL
-                            : target == ShaderTarget::MSL  ? SLANG_METAL
-                                                           : SLANG_WGSL;
-        targetDesc.profile = globalSession->findProfile(target == ShaderTarget::SPIRV  ? "spirv_1_6"
-                                                        : target == ShaderTarget::DXIL ? "sm_6_10"
-                                                        : target == ShaderTarget::MSL
-                                                                ? "metallib_4_0"
-                                                                : "wgsl_460"); // FIXME find latest version of wgsl
+                                                           : SLANG_METAL;
+        targetDesc.profile = globalSession->findProfile(target == ShaderTarget::SPIRV  ? "spirv_latest"
+                                                        : target == ShaderTarget::DXIL ? "sm_latest"
+                                                                                       : "metallib_latest");
 
         slang::SessionDesc sessionDesc{};
 
@@ -110,5 +130,6 @@ namespace Engine::ShaderCompiler {
         result.success = true;
 
         return result;
+#endif
     }
 } // namespace Engine::ShaderCompiler

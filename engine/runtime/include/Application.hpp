@@ -40,9 +40,9 @@ namespace Engine {
     protected:
         virtual bool init() { return true; }
 
-        virtual void tick() {}
+        virtual void tick(double fixedDeltaTime) {}
 
-        virtual void update() {}
+        virtual void update(double deltaTime) {}
 
         virtual void shutdown() {}
     };

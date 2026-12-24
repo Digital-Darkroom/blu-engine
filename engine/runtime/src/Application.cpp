@@ -87,10 +87,10 @@ namespace Engine {
             timer.advance();
 
             while (timer.shouldTick()) {
-                tick();
+                tick(timer.getFixedDeltaTime());
             }
 
-            update();
+            update(timer.getDeltaTime());
 
             impl->renderer.syncScene(timer.getAlpha());
             impl->renderer.renderFrame(impl->window);

@@ -1,5 +1,5 @@
 <map id="Engine::ShaderCompiler::compileShader" name="Engine::ShaderCompiler::compileShader">
-<area shape="rect" id="Node000001" title="Compiles Slang shader into one of the following: SPIR&#45;V, DXIL, MSL, or GLSL." alt="" coords="444,5,606,48"/>
+<area shape="rect" id="Node000001" title="Compiles Slang shader into one of the following: SPIR&#45;V, DXIL, or MSL." alt="" coords="444,5,606,48"/>
 <area shape="rect" id="Node000002" href="$classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5" title="Create Vulkan shader module." alt="" coords="201,13,396,40"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="426,27,397,29,397,24,431,27"/>
 <area shape="rect" id="Node000003" href="$classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" title=" " alt="" coords="5,13,153,40"/>

@@ -2,8 +2,8 @@
 
 bool ExampleApplication::init() { return true; }
 
-void ExampleApplication::tick() {}
+void ExampleApplication::tick(double fixedDeltaTime) {}
 
-void ExampleApplication::update() {}
+void ExampleApplication::update(double deltaTime) {}
 
 void ExampleApplication::shutdown() {}

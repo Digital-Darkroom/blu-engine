@@ -1,16 +1,11 @@
 var classEngine_1_1CommandList =
 [
     [ "RenderingInfo", "structEngine_1_1CommandList_1_1RenderingInfo.html", "structEngine_1_1CommandList_1_1RenderingInfo" ],
-    [ "CommandListInfo", "structEngine_1_1CommandList_1_1CommandListInfo.html", "structEngine_1_1CommandList_1_1CommandListInfo" ],
+    [ "CommandListInfo", "structEngine_1_1CommandList_1_1CommandListInfo.html", null ],
     [ "Impl", "structEngine_1_1CommandList_1_1Impl.html", "structEngine_1_1CommandList_1_1Impl" ],
     [ "IndexType", "classEngine_1_1CommandList.html#a4def0e24d9976dfdbca320fb97b2afa9", [
       [ "UINT32", "classEngine_1_1CommandList.html#a4def0e24d9976dfdbca320fb97b2afa9a17266551181f69a1b4a3ad5c9e270afc", null ],
       [ "UINT16", "classEngine_1_1CommandList.html#a4def0e24d9976dfdbca320fb97b2afa9a48d8f1a723d44ff4a87db1bb6c551c62", null ]
-    ] ],
-    [ "QueueType", "classEngine_1_1CommandList.html#a9e217b8b2606dd916d6cfaea3ffcc7f5", [
-      [ "GRAPHICS", "classEngine_1_1CommandList.html#a9e217b8b2606dd916d6cfaea3ffcc7f5a6f49448c79d7d58c6e60cf7129b84d1c", null ],
-      [ "COMPUTE", "classEngine_1_1CommandList.html#a9e217b8b2606dd916d6cfaea3ffcc7f5aac404d7ce6ca5862e9b8a2641fbafd90", null ],
-      [ "COPY", "classEngine_1_1CommandList.html#a9e217b8b2606dd916d6cfaea3ffcc7f5ae8606d021da140a92c7eba8d9b8af84f", null ]
     ] ],
     [ "CommandList", "classEngine_1_1CommandList.html#aadcc25031680051ce152c950432935e2", null ],
     [ "~CommandList", "classEngine_1_1CommandList.html#ae36fc1288fc3154c5a0ac2d34e42da7e", null ],

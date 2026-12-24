@@ -71,10 +71,9 @@ var NAVTREEINDEX =
 [
 "Application_8cpp.html",
 "classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243",
-"classEngine_1_1Pipeline.html#a07505098d3621d6416fda26a9d54c0d4",
-"dir_880a8cf66853da985411b1e24dcbc31a.html",
-"structEngine_1_1Device_1_1SubmitInfo.html#a51c92bea51557f44d63f7ceff85397e8",
-"structEngine_1_1Window_1_1Config.html#aefd7fdd8d5172f12423bd88ad7613a24"
+"classEngine_1_1Pipeline.html#a267c656400efce5044a76890dfdc3fed",
+"dir_a44144ad7ac92a9d83514ca693dca004.html",
+"structEngine_1_1Fence_1_1FenceInfo.html#a3f15d1c788d999d3b2d970239cd8d313"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -16,12 +16,12 @@ namespace Engine {
         friend class Device;
 
     public:
-        // NOTE no-op for now as queue can only clear screen
-        enum class QueueType {
+        // NOTE not needed cus i decide to scrap
+        /*enum class QueueType {
             GRAPHICS,
             COMPUTE,
             COPY,
-        };
+        };*/
 
         struct RenderingInfo {
             Swapchain& swapchain;
@@ -30,7 +30,7 @@ namespace Engine {
         };
 
         struct CommandListInfo {
-            QueueType queueType = QueueType::GRAPHICS;
+            // QueueType queueType = QueueType::GRAPHICS;
         };
 
         enum class IndexType { UINT32, UINT16 };
