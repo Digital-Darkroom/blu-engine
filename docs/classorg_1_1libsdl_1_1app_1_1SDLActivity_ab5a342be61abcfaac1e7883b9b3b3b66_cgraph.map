@@ -1,0 +1,11 @@
+<map id="org.libsdl.app.SDLActivity.onCreate" name="org.libsdl.app.SDLActivity.onCreate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,72,195,115"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a98d3e40cb883856681b35ba7f3ce4138" title=" " alt="" coords="248,5,448,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,69,253,51,249,54,183,74"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a65a7d1b40c48e3cc03afdee4252086eb" title=" " alt="" coords="243,72,453,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="195,91,230,93,224,94,196,96"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ae81e27814f00d38861760d21567953ca" title=" " alt="" coords="243,139,453,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="182,113,254,134,248,135,182,118"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a84084225d755b1f6e2f2564bb580c6aa" title="This method is called by SDL before loading the native shared libraries." alt="" coords="501,5,694,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="448,24,488,26,483,27,448,29"/>
+</map>

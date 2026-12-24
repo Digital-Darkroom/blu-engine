@@ -1,6 +1,9 @@
 var searchData=
 [
-  ['tick_0',['tick',['../classEngine_1_1Application.html#a9fa52c132d8ebdd98fbc496f071e32cf',1,'Engine::Application']]],
-  ['tovkformat_1',['toVkFormat',['../namespaceEngine.html#a7ed7f462c4a4899334b2aacfa1b72fb1',1,'Engine']]],
-  ['trace_2',['trace',['../namespaceEngine_1_1Logger.html#afcbed2599cc62cb64999b3d68cb87950',1,'Engine::Logger']]]
+  ['pausenativethread_0',['pauseNativeThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#abfbcb1b1d68c4239b39a6796fa3ae436',1,'org::libsdl::app::SDLActivity']]],
+  ['pipeline_1',['Pipeline',['../classEngine_1_1Pipeline.html#a267c656400efce5044a76890dfdc3fed',1,'Engine::Pipeline::Pipeline()'],['../classEngine_1_1Pipeline.html#af8d1d6d9fda42387c57b6c5d9f640b87',1,'Engine::Pipeline::Pipeline(const Pipeline &amp;)=delete'],['../classEngine_1_1Pipeline.html#a853485dee3f9d1b562a0a8afb02f5429',1,'Engine::Pipeline::Pipeline(Pipeline &amp;&amp;)=delete']]],
+  ['pipelinelayout_2',['PipelineLayout',['../classEngine_1_1PipelineLayout.html#a0fd255bc8bd3ad267634bca79d0231d1',1,'Engine::PipelineLayout::PipelineLayout()'],['../classEngine_1_1PipelineLayout.html#a3224e1f5ab754984824b3fa4730ab4ef',1,'Engine::PipelineLayout::PipelineLayout(const PipelineLayout &amp;)=delete'],['../classEngine_1_1PipelineLayout.html#a0a3856734abe21533ff96850bb7e303f',1,'Engine::PipelineLayout::PipelineLayout(PipelineLayout &amp;&amp;)=delete']]],
+  ['pollevents_3',['pollEvents',['../classEngine_1_1Platform.html#acafd678c139a44920f5c131acd343f84',1,'Engine::Platform']]],
+  ['present_4',['present',['../classEngine_1_1Device.html#a0805f926bf305509bafc5510d53c0dd3',1,'Engine::Device']]],
+  ['pressbackbutton_5',['pressBackButton',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a2f2a944bd2b1031366590ba0d9ef140a',1,'org::libsdl::app::SDLActivity']]]
 ];

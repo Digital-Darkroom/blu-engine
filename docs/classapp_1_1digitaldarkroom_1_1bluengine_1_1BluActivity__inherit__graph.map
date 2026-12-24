@@ -1,0 +1,9 @@
+<map id="app.digitaldarkroom.bluengine.BluActivity" name="app.digitaldarkroom.bluengine.BluActivity">
+<area shape="rect" id="Node000001" title=" " alt="" coords="13,171,210,213"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html" title="SDL Activity." alt="" coords="25,96,198,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,136,114,171,109,169,110,140"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,13,71,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="60,49,103,95,98,97,59,54"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="95,5,277,48"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="158,58,125,97,121,94,155,62"/>
+</map>

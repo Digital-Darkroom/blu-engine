@@ -1,0 +1,11 @@
+<map id="org.libsdl.app.SDLActivity.getLibraries" name="org.libsdl.app.SDLActivity.getLibraries">
+<area shape="rect" id="Node000001" title="This method is called by SDL before loading the native shared libraries." alt="" coords="504,39,697,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a06c17881b3a3bbc487c32521ad02d78b" title="This method returns the name of the shared object with the application entry point It can be overridd..." alt="" coords="260,5,453,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="486,45,453,43,453,37,491,45"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a98d3e40cb883856681b35ba7f3ce4138" title=" " alt="" coords="257,72,456,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="491,75,457,82,456,77,486,76"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a96ce1d968e7024e51a08c31dc7c53ffb" title="The application entry point, called on a dedicated thread (SDLThread)." alt="" coords="5,13,209,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="242,27,210,29,209,24,247,26"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab5a342be61abcfaac1e7883b9b3b3b66" title=" " alt="" coords="12,72,202,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="238,94,202,96,202,91,244,93"/>
+</map>

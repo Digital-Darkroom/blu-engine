@@ -1,4 +1,11 @@
-add_executable(example src/main.cpp src/application/ExampleApplication.cpp)
+set(SOURCES src/main.cpp src/application/ExampleApplication.cpp)
+
+if(ANDROID)
+    add_library(example SHARED ${SOURCES})
+    set_target_properties(example PROPERTIES OUTPUT_NAME "main")
+else()
+    add_executable(example ${SOURCES})
+endif()
 
 target_include_directories(example PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 
@@ -12,6 +19,8 @@ target_link_libraries(example PRIVATE engine::core engine::runtime)
 set(RESOURCES "${CMAKE_CURRENT_SOURCE_DIR}/resources")
 
 if(EMSCRIPTEN OR ANDROID OR IOS)
+    find_program(SLANGC_EXECUTABLE slangc REQUIRED NO_CMAKE_FIND_ROOT_PATH)
+
     if(ANDROID)
         set(SLANG_FLAGS -target spirv -profile spirv_1_6 -fvk-use-entrypoint-name)
     elseif(IOS)
@@ -61,6 +70,15 @@ if(EMSCRIPTEN OR ANDROID OR IOS)
     if(EMSCRIPTEN)
         target_link_options(example PRIVATE
             "SHELL:--preload-file ${STAGING}@resources"
+        )
+    elseif(ANDROID)
+        set(ANDROID_ASSETS_DIR "${CMAKE_SOURCE_DIR}/android/app/src/main/assets/resources")
+        
+        add_custom_command(TARGET example POST_BUILD
+            COMMAND ${CMAKE_COMMAND} -E make_directory "${ANDROID_ASSETS_DIR}"
+            COMMAND ${CMAKE_COMMAND} -E copy_directory_if_different
+                "${STAGING}"
+                "${ANDROID_ASSETS_DIR}"
         )
     else()
         add_custom_command(TARGET example POST_BUILD

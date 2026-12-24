@@ -1,0 +1,43 @@
+<map id="app.digitaldarkroom.bluengine.BluActivity" name="app.digitaldarkroom.bluengine.BluActivity">
+<area shape="rect" id="Node000001" title=" " alt="" coords="861,256,1058,299"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html" title="SDL Activity." alt="" coords="639,264,812,291"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="826,275,863,277,858,278,827,280"/>
+<area shape="poly" id="edge5_Node000002_Node000002" title=" " alt="" coords="705,246,712,240,725,237,739,240,747,246,749,255,745,265,741,262,744,255,742,249,736,244,726,243,714,245,708,251"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="326,52,391,79"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,62,454,65,508,73,565,89,617,115,655,150,686,191,708,231,722,264,717,263,703,234,681,194,652,153,614,120,563,94,507,78,453,70,408,67"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="268,103,450,145"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="465,116,542,124,580,134,617,150,652,175,681,206,719,264,714,263,677,209,648,179,614,154,579,139,541,130,466,121"/>
+<area shape="rect" id="Node000005" href="$enumorg_1_1libsdl_1_1app_1_1SDLActivity_1_1NativeState.html" title=" " alt="" coords="271,169,446,212"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="461,197,538,209,616,227,661,243,701,263,695,264,659,248,615,232,537,214,462,202"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html" title="SDLSurface." alt="" coords="272,236,445,263"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="461,254,641,270,636,272,461,260"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="60,5,156,32"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="170,21,194,29,213,42,223,58,229,80,238,134,247,187,253,208,262,222,278,235,273,236,258,226,248,210,241,188,233,134,224,81,218,60,209,46,191,34,172,26"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="26,56,190,83"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="202,86,212,93,226,109,234,126,238,159,242,192,249,207,262,222,280,235,274,236,258,226,244,210,237,193,233,160,229,127,222,112,209,97,203,91"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="12,107,204,149"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="203,154,212,159,229,175,237,192,246,207,262,222,285,235,280,236,258,226,242,211,233,194,224,179,209,163,205,160"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="38,275,178,301"/>
+<area shape="poly" id="edge10_Node000006_Node000010" title=" " alt="" coords="192,273,274,261,269,264,194,277"/>
+<area shape="rect" id="Node000014" href="$classorg_1_1libsdl_1_1app_1_1SDLDummyEdit.html" title=" " alt="" coords="260,291,457,317"/>
+<area shape="poly" id="edge16_Node000014_Node000010" title=" " alt="" coords="192,291,262,296,257,299,194,296"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="30,173,186,200"/>
+<area shape="poly" id="edge11_Node000006_Node000011" title=" " alt="" coords="179,202,211,209,305,234,300,237,210,215,181,207"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="37,224,179,251"/>
+<area shape="poly" id="edge12_Node000006_Node000012" title=" " alt="" coords="194,239,274,244,270,247,196,244"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="22,325,194,368"/>
+<area shape="poly" id="edge13_Node000006_Node000013" title=" " alt="" coords="197,317,209,311,234,294,259,276,302,262,298,265,261,281,237,298,212,316,200,321"/>
+<area shape="poly" id="edge14_Node000002_Node000014" title=" " alt="" coords="472,306,543,305,615,300,677,291,672,292,616,305,543,311,473,311"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="83,392,133,419"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="147,398,179,391,209,378,224,366,233,353,243,340,259,327,288,317,283,319,261,332,247,344,238,356,228,370,212,382,181,396,150,403"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="267,341,450,384"/>
+<area shape="poly" id="edge17_Node000002_Node000016" title=" " alt="" coords="465,360,539,353,614,336,664,314,703,292,708,290,666,319,616,341,540,358,466,365"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="10,443,206,485"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="197,434,209,428,234,411,259,394,288,383,283,386,261,398,237,416,212,433,200,439"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="272,408,445,451"/>
+<area shape="poly" id="edge19_Node000002_Node000018" title=" " alt="" coords="460,426,538,415,577,404,614,388,646,366,674,339,713,293,718,290,678,343,650,371,617,393,579,409,539,420,461,432"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="5,509,211,536"/>
+<area shape="poly" id="edge20_Node000018_Node000019" title=" " alt="" coords="190,502,210,495,234,480,259,460,281,452,286,450,261,465,238,485,212,500,191,507"/>
+<area shape="rect" id="Node000020" href="$classorg_1_1libsdl_1_1app_1_1HIDDeviceManager.html" title=" " alt="" coords="275,475,442,517"/>
+<area shape="poly" id="edge21_Node000002_Node000020" title=" " alt="" coords="457,497,497,493,538,486,577,473,614,454,635,436,654,416,685,369,706,324,718,293,722,289,711,326,689,372,658,419,639,440,617,458,579,478,539,491,498,499,458,502"/>
+</map>

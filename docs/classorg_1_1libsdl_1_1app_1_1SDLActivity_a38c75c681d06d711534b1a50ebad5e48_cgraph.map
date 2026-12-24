@@ -1,0 +1,9 @@
+<map id="org.libsdl.app.SDLActivity.getManifestEnvironmentVariables" name="org.libsdl.app.SDLActivity.getManifestEnvironmentVariables">
+<area shape="rect" id="Node000001" title="This method is called by SDL using JNI." alt="" coords="5,39,203,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a25eba80c3d96608ef89570f483bc593a" title="This method is called by SDL using JNI." alt="" coords="259,5,452,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,44,246,41,241,42,204,50"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#af66fb04a742f8fb5773661cbd99c862d" title=" " alt="" coords="251,72,461,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="203,70,238,77,232,78,203,76"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDL.html#afc2884927e6a3c789964af6bf2fe7acc" title=" " alt="" coords="509,13,705,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,24,496,26,491,27,453,29"/>
+</map>

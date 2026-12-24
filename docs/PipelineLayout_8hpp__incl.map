@@ -1,15 +1,18 @@
 <map id="rhi/include/pipeline/PipelineLayout.hpp" name="rhi/include/pipeline/PipelineLayout.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,141,48"/>
-<area shape="rect" id="Node000002" href="$DescriptorSetLayout_8hpp.html" title=" " alt="" coords="52,96,214,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,46,113,83,108,84,87,51"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="31,261,99,288"/>
-<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="59,51,51,72,42,97,38,137,41,177,58,246,52,247,36,178,33,137,37,95,46,70,61,46"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="103,187,163,213"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,137,136,172,130,170,132,142"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="120,137,93,188,73,248,68,245,88,186,116,141"/>
-<area shape="rect" id="Node000005" href="$Shader_8hpp.html" title=" " alt="" coords="188,187,318,213"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="164,137,224,177,219,178,163,142"/>
-<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="222,216,113,258,111,253,218,212"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="212,261,294,288"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="255,212,255,247,251,244,251,216"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="259,5,394,48"/>
+<area shape="rect" id="Node000002" href="$DescriptorSetLayout_8hpp.html" title=" " alt="" coords="127,96,289,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,50,250,88,246,84,301,47"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="224,261,293,288"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="339,46,356,81,369,124,373,170,370,193,361,215,338,241,308,259,306,254,334,237,356,212,365,192,368,170,364,125,351,83,337,51"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="296,187,346,213"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="328,47,325,172,320,170,324,50"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="160,187,221,213"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="205,137,199,173,194,170,202,141"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="217,136,236,186,254,247,249,246,231,188,214,141"/>
+<area shape="rect" id="Node000005" href="$Shader_8hpp.html" title=" " alt="" coords="5,187,136,213"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="171,141,107,181,104,176,174,137"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="238,137,294,177,288,178,236,142"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="104,211,213,254,209,257,103,216"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="30,261,111,288"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="72,212,73,246,68,245,69,216"/>
 </map>

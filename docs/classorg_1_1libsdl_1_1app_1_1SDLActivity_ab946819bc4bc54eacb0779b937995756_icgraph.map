@@ -1,0 +1,5 @@
+<map id="org.libsdl.app.SDLActivity.getArguments" name="org.libsdl.app.SDLActivity.getArguments">
+<area shape="rect" id="Node000001" title="This method is called by SDL before starting the native application thread." alt="" coords="257,5,450,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a96ce1d968e7024e51a08c31dc7c53ffb" title="The application entry point, called on a dedicated thread (SDLThread)." alt="" coords="5,13,209,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,27,209,29,209,24,244,27"/>
+</map>

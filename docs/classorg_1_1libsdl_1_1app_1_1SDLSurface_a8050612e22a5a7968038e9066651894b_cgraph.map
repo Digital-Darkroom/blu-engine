@@ -1,0 +1,19 @@
+<map id="org.libsdl.app.SDLSurface.onKey" name="org.libsdl.app.SDLSurface.onKey">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,213,220,240"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a6b1474c63e5273836fc3f35dc9e35795" title=" " alt="" coords="268,205,481,248"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,224,254,226,250,228,221,229"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#afec85e769d96e5cbdc9c4505a4550dfc" title=" " alt="" coords="529,5,730,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="388,203,444,132,483,92,527,58,539,54,534,57,531,62,487,96,448,136,392,207"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a9b5973d331a08a4e42e474d3aab6ceee" title=" " alt="" coords="537,72,722,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="403,203,459,164,528,124,544,120,539,122,530,129,462,168,406,207"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab83e93d9fded1bdc03d77a44e3413c98" title=" " alt="" coords="537,139,722,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="458,202,533,185,528,187,460,207"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a46032dc8bebe83b53930e8f5534b89f4" title=" " alt="" coords="535,205,724,248"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="481,224,522,226,517,227,482,229"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a4cb09266dd5712b99c3b67822ed009ee" title=" " alt="" coords="535,272,724,315"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="459,246,533,267,528,268,459,251"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#afc78cc9f57f7dbde9d8d17a908afa1be" title=" " alt="" coords="538,339,722,381"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="405,246,462,285,530,324,544,333,539,332,528,329,459,290,404,251"/>
+<area shape="rect" id="Node000009" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#a1f4158482f41016cf564700550884354" title=" " alt="" coords="538,405,722,448"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="391,246,448,317,487,357,531,391,539,398,534,397,527,396,483,361,444,321,389,251"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="org.libsdl.app.SDLActivity.requestPermission" name="org.libsdl.app.SDLActivity.requestPermission">
+<area shape="rect" id="Node000001" title="This method is called by SDL using JNI." alt="" coords="5,39,224,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a25eba80c3d96608ef89570f483bc593a" title="This method is called by SDL using JNI." alt="" coords="280,5,474,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,43,267,40,262,42,225,49"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a5c902fbd67442f1c0977136781cb9651" title=" " alt="" coords="272,72,482,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="224,71,259,78,253,78,224,77"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDL.html#afc2884927e6a3c789964af6bf2fe7acc" title=" " alt="" coords="530,13,726,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="474,24,517,26,512,27,474,29"/>
+</map>

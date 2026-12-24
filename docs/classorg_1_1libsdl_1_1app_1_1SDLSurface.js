@@ -1,0 +1,27 @@
+var classorg_1_1libsdl_1_1app_1_1SDLSurface =
+[
+    [ "SDLSurface", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ac5ead21ed64a55a93b5b3fa2bc0dc4b2", null ],
+    [ "enableSensor", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a890b4571a5152b09fb72d22f97af774a", null ],
+    [ "getNativeSurface", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a489e851ef5c77dbc1d547abdd7ad4786", null ],
+    [ "handlePause", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#aa1268bd0c4654f6b41f6f76f37e04b6c", null ],
+    [ "handleResume", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a04433b10ed9c98750448a2c2c4e03876", null ],
+    [ "onAccuracyChanged", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ad6cea5b4905ce176f47c85572de1a1dc", null ],
+    [ "onApplyWindowInsets", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a185c298c279b6d736419e824585a9fce", null ],
+    [ "onCapturedPointerEvent", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a8de38348338243acf92a42b692cdd3e8", null ],
+    [ "onKey", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a8050612e22a5a7968038e9066651894b", null ],
+    [ "onResolvePointerIcon", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a225da7981ee2e0031fec8b1e46c9c4c4", null ],
+    [ "onScale", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ad70fdc60db51c0c637fc6ed60267acec", null ],
+    [ "onScaleBegin", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ae305688b380d10b52f8ee7afec4f392d", null ],
+    [ "onScaleEnd", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a0ec2cfd749c80e916f3c593babfb4262", null ],
+    [ "onSensorChanged", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a977f127d44f29215039c7f7848a6a05b", null ],
+    [ "onTouch", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a92501c4243f28f17a76cb562f5fbc388", null ],
+    [ "surfaceChanged", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a5cd254db888e4ebb9d0cd6024151c356", null ],
+    [ "surfaceCreated", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a11d624a407aebe00ef64d0f9eba48a0c", null ],
+    [ "surfaceDestroyed", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ae342247f58426b8320e57832ec754f84", null ],
+    [ "mDisplay", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ada29e4c1572841a849846568bb830c1c", null ],
+    [ "mHeight", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a5163175f09f43d001174c6281718ea03", null ],
+    [ "mIsSurfaceReady", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#aaed0b6d49afd1d6ea2a7afbb5be94f39", null ],
+    [ "mKeyboardVisible", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#acdb3612f6451baf274fa3c7807bf6ac1", null ],
+    [ "mSensorManager", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#aec0292ac0f70b83968b29138293bc97b", null ],
+    [ "mWidth", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html#acb57d168c4a1adc2052da4a4d1c877a0", null ]
+];

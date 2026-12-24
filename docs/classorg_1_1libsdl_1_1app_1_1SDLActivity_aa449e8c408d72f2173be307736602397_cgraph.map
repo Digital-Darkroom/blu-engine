@@ -1,0 +1,11 @@
+<map id="org.libsdl.app.SDLActivity.onPause" name="org.libsdl.app.SDLActivity.onPause">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,39,195,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#abfbcb1b1d68c4239b39a6796fa3ae436" title=" " alt="" coords="243,39,453,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,57,230,60,224,60,195,63"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a39ba67c986e5d62f766c52edce6e9db2" title=" " alt="" coords="501,39,714,81"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="453,57,488,60,483,60,454,63"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a69c19f525647053fce55752a6ddd1920" title=" " alt="" coords="762,5,973,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="714,44,744,42,749,42,715,49"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab69c07b40bfd15e6fd644502cbef1f0a" title=" " alt="" coords="762,72,973,115"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="715,71,749,78,744,78,715,76"/>
+</map>

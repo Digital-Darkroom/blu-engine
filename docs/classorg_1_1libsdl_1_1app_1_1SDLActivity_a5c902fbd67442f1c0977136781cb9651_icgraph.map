@@ -1,0 +1,7 @@
+<map id="org.libsdl.app.SDLActivity.nativePermissionResult" name="org.libsdl.app.SDLActivity.nativePermissionResult">
+<area shape="rect" id="Node000001" title=" " alt="" coords="272,39,482,81"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#af1120dfd71e9e8c0bde81630dbe35e99" title=" " alt="" coords="20,5,209,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,45,210,41,210,36,259,44"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a075d6b4b8a202d4deadadc16091e3451" title="This method is called by SDL using JNI." alt="" coords="5,72,224,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,76,224,82,224,77,259,75"/>
+</map>

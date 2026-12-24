@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['metalinstance_2ehpp_0',['MetalInstance.hpp',['../MetalInstance_8hpp.html',1,'']]],
-  ['mousebuttonevent_2ehpp_1',['MouseButtonEvent.hpp',['../MouseButtonEvent_8hpp.html',1,'']]],
-  ['mousemoveevent_2ehpp_2',['MouseMoveEvent.hpp',['../MouseMoveEvent_8hpp.html',1,'']]]
+  ['logger_2ecpp_0',['Logger.cpp',['../Logger_8cpp.html',1,'']]],
+  ['logger_2ehpp_1',['Logger.hpp',['../Logger_8hpp.html',1,'']]]
 ];

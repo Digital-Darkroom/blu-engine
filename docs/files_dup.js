@@ -1,15 +1,16 @@
 var files_dup =
 [
-    [ "assets", "dir_34e9a5f624ac092a9ae2401c28d616d7.html", "dir_34e9a5f624ac092a9ae2401c28d616d7" ],
-    [ "audio", "dir_a5f32cf82ad289a7dac212f63f40f55b.html", null ],
-    [ "core", "dir_4270bfced15e0e73154b13468c7c9ad9.html", "dir_4270bfced15e0e73154b13468c7c9ad9" ],
-    [ "net", "dir_427baa8a9a5be237f298d4545d0d1ce2.html", null ],
-    [ "physics", "dir_59dc24c326e2a72d1164f014b22de83d.html", null ],
-    [ "platform", "dir_c5a52a81292cf9a5167198f4f346d6d9.html", "dir_c5a52a81292cf9a5167198f4f346d6d9" ],
-    [ "render", "dir_c30bb48f042946ebe97e62b65a0197ba.html", "dir_c30bb48f042946ebe97e62b65a0197ba" ],
-    [ "rhi", "dir_39a8b1ab2133a41230223953e4bb392c.html", "dir_39a8b1ab2133a41230223953e4bb392c" ],
-    [ "runtime", "dir_cb031e414f281a658b23dddb30bb9d2c.html", "dir_cb031e414f281a658b23dddb30bb9d2c" ],
-    [ "scripting", "dir_bf5fadeeecfd0fc56ace4f9ad469d58b.html", null ],
-    [ "ui", "dir_1788f8309b1a812dcb800a185471cf6c.html", null ],
-    [ "vr", "dir_575dc3d148c9b6ffb2d102e7e8cdeb73.html", null ]
+    [ "assets", "dir_0cfde3bc2f7f354d829b8a3c2c206afb.html", "dir_0cfde3bc2f7f354d829b8a3c2c206afb" ],
+    [ "audio", "dir_d68446314163d2f04f4d97fd6b76a265.html", null ],
+    [ "core", "dir_a0e47c104ecd6c0b6dccb5f33d071508.html", "dir_a0e47c104ecd6c0b6dccb5f33d071508" ],
+    [ "examples", "dir_d28a4824dc47e487b107a5db32ef43c4.html", "dir_d28a4824dc47e487b107a5db32ef43c4" ],
+    [ "net", "dir_f27df2247da4edfdbea3a6fbfa8ab51a.html", null ],
+    [ "physics", "dir_694894280f6c34f9c1776cda3786812c.html", null ],
+    [ "platform", "dir_3862078e0a5429b6ce9a8a5d655cc609.html", "dir_3862078e0a5429b6ce9a8a5d655cc609" ],
+    [ "render", "dir_6eaa9a4b68db9d3a4b16103d94f334fb.html", "dir_6eaa9a4b68db9d3a4b16103d94f334fb" ],
+    [ "rhi", "dir_46bae50ec1f8241f22f1d852f0961d6b.html", "dir_46bae50ec1f8241f22f1d852f0961d6b" ],
+    [ "runtime", "dir_ccefa4bb736f38ca0efc8c5e8641d48d.html", "dir_ccefa4bb736f38ca0efc8c5e8641d48d" ],
+    [ "scripting", "dir_7bb643f3f35d74e10b1c4d92a3e9375a.html", null ],
+    [ "ui", "dir_ae5170f952997566e512365547790ab2.html", null ],
+    [ "vr", "dir_c0a81c8e21711719a759c19a2c90605f.html", null ]
 ];

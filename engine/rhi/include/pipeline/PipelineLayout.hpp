@@ -2,6 +2,7 @@
 
 #include <descriptor/DescriptorSetLayout.hpp>
 #include <memory>
+#include <span>
 
 namespace Engine {
     class Device;

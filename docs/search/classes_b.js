@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['renderer_0',['Renderer',['../classEngine_1_1Renderer.html',1,'Engine']]],
-  ['renderinginfo_1',['RenderingInfo',['../structEngine_1_1CommandList_1_1RenderingInfo.html',1,'Engine::CommandList']]]
+  ['nativestate_0',['NativeState',['../enumorg_1_1libsdl_1_1app_1_1SDLActivity_1_1NativeState.html',1,'org::libsdl::app::SDLActivity']]]
 ];

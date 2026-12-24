@@ -1,7 +1,9 @@
 var searchData=
 [
-  ['pipeline_0',['Pipeline',['../classEngine_1_1Pipeline.html#a267c656400efce5044a76890dfdc3fed',1,'Engine::Pipeline::Pipeline()'],['../classEngine_1_1Pipeline.html#af8d1d6d9fda42387c57b6c5d9f640b87',1,'Engine::Pipeline::Pipeline(const Pipeline &amp;)=delete'],['../classEngine_1_1Pipeline.html#a853485dee3f9d1b562a0a8afb02f5429',1,'Engine::Pipeline::Pipeline(Pipeline &amp;&amp;)=delete']]],
-  ['pipelinelayout_1',['PipelineLayout',['../classEngine_1_1PipelineLayout.html#a0fd255bc8bd3ad267634bca79d0231d1',1,'Engine::PipelineLayout::PipelineLayout()'],['../classEngine_1_1PipelineLayout.html#a3224e1f5ab754984824b3fa4730ab4ef',1,'Engine::PipelineLayout::PipelineLayout(const PipelineLayout &amp;)=delete'],['../classEngine_1_1PipelineLayout.html#a0a3856734abe21533ff96850bb7e303f',1,'Engine::PipelineLayout::PipelineLayout(PipelineLayout &amp;&amp;)=delete']]],
-  ['pollevents_2',['pollEvents',['../classEngine_1_1Platform.html#acafd678c139a44920f5c131acd343f84',1,'Engine::Platform']]],
-  ['present_3',['present',['../classEngine_1_1Device.html#a0805f926bf305509bafc5510d53c0dd3',1,'Engine::Device']]]
+  ['main_0',['main',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a96ce1d968e7024e51a08c31dc7c53ffb',1,'org.libsdl.app.SDLActivity.main()'],['../main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97',1,'main():&#160;main.cpp']]],
+  ['manualbackbutton_1',['manualBackButton',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a2cabaa1f248bcf5b9cb9b13dee2016d1',1,'org::libsdl::app::SDLActivity']]],
+  ['map_2',['map',['../classEngine_1_1Buffer.html#a3aa3a1ffd785cd6506866cdae107a41c',1,'Engine::Buffer']]],
+  ['messageboxcreateandshow_3',['messageboxCreateAndShow',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aeb47e037dcaf5c99c051afb4c330104d',1,'org::libsdl::app::SDLActivity']]],
+  ['messageboxshowmessagebox_4',['messageboxShowMessageBox',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aec3a813d8e69eb05cf32a6e4320f15c2',1,'org::libsdl::app::SDLActivity']]],
+  ['minimizewindow_5',['minimizeWindow',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa5318743779e9e037ec1e7a8c169501e',1,'org::libsdl::app::SDLActivity']]]
 ];

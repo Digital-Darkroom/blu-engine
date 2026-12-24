@@ -1,0 +1,17 @@
+<map id="org.libsdl.app.SDLActivity.handleKeyEvent" name="org.libsdl.app.SDLActivity.handleKeyEvent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,205,219,248"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#afec85e769d96e5cbdc9c4505a4550dfc" title=" " alt="" coords="267,5,468,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,204,181,132,221,92,265,58,276,54,272,57,268,62,224,96,185,136,130,207"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a9b5973d331a08a4e42e474d3aab6ceee" title=" " alt="" coords="275,72,460,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,203,197,164,265,124,282,119,277,123,268,129,200,168,144,207"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab83e93d9fded1bdc03d77a44e3413c98" title=" " alt="" coords="275,139,460,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="195,202,270,184,266,187,198,207"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a46032dc8bebe83b53930e8f5534b89f4" title=" " alt="" coords="273,205,462,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="218,224,260,226,255,228,220,229"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a4cb09266dd5712b99c3b67822ed009ee" title=" " alt="" coords="273,272,462,315"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="196,246,271,267,266,269,197,251"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#afc78cc9f57f7dbde9d8d17a908afa1be" title=" " alt="" coords="275,339,460,381"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="142,246,200,285,268,324,282,332,277,333,265,329,197,290,142,251"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html#a1f4158482f41016cf564700550884354" title=" " alt="" coords="275,405,460,448"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="129,246,185,317,224,357,268,391,277,398,272,398,265,396,221,361,181,321,127,251"/>
+</map>

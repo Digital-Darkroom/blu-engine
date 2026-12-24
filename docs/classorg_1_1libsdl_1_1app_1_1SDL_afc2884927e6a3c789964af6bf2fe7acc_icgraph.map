@@ -1,0 +1,39 @@
+<map id="org.libsdl.app.SDL.getContext" name="org.libsdl.app.SDL.getContext">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1057,413,1253,440"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a25eba80c3d96608ef89570f483bc593a" title="This method is called by SDL using JNI." alt="" coords="815,405,1009,448"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1039,427,1010,429,1009,424,1044,426"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ae295b810b4dc19436f9ec71e6cd61c82" title=" " alt="" coords="547,5,740,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="905,389,893,320,868,231,850,185,827,140,799,98,766,62,741,46,740,40,769,58,804,95,832,137,855,183,873,230,898,319,910,391"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a394ee33a0c581602db8ab36cf7bbb64c" title=" " alt="" coords="547,72,740,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="901,389,885,332,859,262,820,190,795,157,766,129,741,113,740,108,769,125,799,154,824,187,864,259,890,331,906,391"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a06c17881b3a3bbc487c32521ad02d78b" title="This method returns the name of the shared object with the application entry point It can be overridd..." alt="" coords="547,139,740,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="896,390,877,347,849,293,812,240,790,216,766,196,741,181,740,176,769,191,794,213,816,237,854,291,882,344,901,392"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a38c75c681d06d711534b1a50ebad5e48" title="This method is called by SDL using JNI." alt="" coords="545,205,742,248"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="887,392,838,326,804,292,766,262,743,250,743,245,769,258,808,288,842,323,893,393"/>
+<area shape="rect" id="Node000009" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a81db74de1b3659d0630d734107329818" title=" " alt="" coords="547,272,740,315"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="871,395,823,362,766,329,739,318,738,313,768,324,826,357,876,395"/>
+<area shape="rect" id="Node000010" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity_1_1SDLCommandHandler.html#a1c08d027d0b6c7c795778c02cbe16580" title=" " alt="" coords="520,339,767,381"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="806,402,733,385,732,379,811,401"/>
+<area shape="rect" id="Node000011" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aedcffa46780c10f3143285ebd3b37dd9" title="This method is called by SDL using JNI." alt="" coords="551,405,736,448"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="797,427,737,429,736,424,802,426"/>
+<area shape="rect" id="Node000012" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a8d503beac51d71b056d2de2984c266da" title="This method is called by SDL using JNI." alt="" coords="551,472,736,515"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="806,453,733,474,732,469,811,451"/>
+<area shape="rect" id="Node000013" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a94f32bed7aa57dec17cd763545d4fdbb" title="This method is called by SDL using JNI." alt="" coords="551,539,736,581"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="876,457,826,496,768,529,737,541,735,536,766,524,823,491,871,459"/>
+<area shape="rect" id="Node000016" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a075d6b4b8a202d4deadadc16091e3451" title="This method is called by SDL using JNI." alt="" coords="534,605,753,648"/>
+<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="892,460,842,530,808,566,769,596,746,607,744,602,766,591,804,562,838,527,888,463"/>
+<area shape="rect" id="Node000017" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a80f7b6600c7cc888dd88bf4c2f89e78e" title=" " alt="" coords="542,672,745,715"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="900,461,882,509,854,563,816,616,794,641,769,662,747,675,744,670,766,658,790,637,812,613,849,560,877,507,896,464"/>
+<area shape="rect" id="Node000018" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a5d05e1effaaa69c560ca5ae5071b9170" title="This method is called by SDL using JNI." alt="" coords="547,739,740,781"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="905,462,890,523,864,594,824,667,799,700,769,729,742,745,740,740,766,725,795,696,820,664,859,592,885,521,902,466"/>
+<area shape="rect" id="Node000019" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a5cd254db888e4ebb9d0cd6024151c356" title=" " alt="" coords="534,805,754,848"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="909,462,898,534,873,624,855,670,832,716,804,758,769,795,752,807,750,802,766,791,799,755,827,713,850,668,868,622,893,533,905,466"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a69b516f3e214a98f7fd8a4c4aed138d5" title="This method is called by SDL using JNI." alt="" coords="267,72,452,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="529,95,454,96,451,91,534,92"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a96ce1d968e7024e51a08c31dc7c53ffb" title="The application entry point, called on a dedicated thread (SDLThread)." alt="" coords="258,147,461,173"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="529,161,463,162,460,158,534,159"/>
+<area shape="rect" id="Node000014" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a1a252fe70972d777c724dcca98458cad" title="This method is called by SDL using JNI." alt="" coords="247,539,472,581"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="533,561,473,563,472,557,538,559"/>
+<area shape="rect" id="Node000015" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa67f1c339fa1749660a121dc55a508b5" title="This method is called by SDL using JNI." alt="" coords="5,539,199,581"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="229,561,200,562,198,558,233,559"/>
+</map>

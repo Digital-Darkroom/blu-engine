@@ -25,17 +25,17 @@
 var NAVTREE =
 [
   [ "Blu Engine", "index.html", [
-    [ "Summary", "index.html#autotoc_md13", null ],
-    [ "Contributing", "index.html#autotoc_md14", null ],
-    [ "Progress", "index.html#autotoc_md15", null ],
-    [ "Documentation", "index.html#autotoc_md16", null ],
-    [ "Modules", "index.html#autotoc_md17", [
-      [ "Planned", "index.html#autotoc_md18", null ]
+    [ "Summary", "index.html#autotoc_md16", null ],
+    [ "Contributing", "index.html#autotoc_md17", null ],
+    [ "Progress", "index.html#autotoc_md18", null ],
+    [ "Documentation", "index.html#autotoc_md19", null ],
+    [ "Modules", "index.html#autotoc_md20", [
+      [ "Planned", "index.html#autotoc_md21", null ]
     ] ],
-    [ "How to build", "index.html#autotoc_md19", [
-      [ "CMake Presets", "index.html#autotoc_md20", null ]
+    [ "How to build", "index.html#autotoc_md22", [
+      [ "CMake Presets", "index.html#autotoc_md23", null ]
     ] ],
-    [ "License", "index.html#autotoc_md21", null ],
+    [ "License", "index.html#autotoc_md24", null ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -51,7 +51,7 @@ var NAVTREE =
       [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", "functions_dup" ],
-        [ "Functions", "functions_func.html", null ],
+        [ "Functions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ],
         [ "Enumerations", "functions_enum.html", null ],
         [ "Related Symbols", "functions_rela.html", null ]
@@ -61,6 +61,7 @@ var NAVTREE =
       [ "File List", "files.html", "files_dup" ],
       [ "File Members", "globals.html", [
         [ "All", "globals.html", null ],
+        [ "Functions", "globals_func.html", null ],
         [ "Macros", "globals_defs.html", null ]
       ] ]
     ] ]
@@ -70,10 +71,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "Application_8cpp.html",
-"classEngine_1_1CVarRegistry.html#a0bc3089e0bc436ba3b01b4ad2f821243",
-"classEngine_1_1Pipeline.html#a267c656400efce5044a76890dfdc3fed",
-"dir_a44144ad7ac92a9d83514ca693dca004.html",
-"structEngine_1_1Fence_1_1FenceInfo.html#a3f15d1c788d999d3b2d970239cd8d313"
+"classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaab50339a10e1de285ac99d4c3990b8693",
+"classEngine_1_1Instance.html#a0f947f9527af191e65480fb4be481219",
+"classorg_1_1libsdl_1_1app_1_1HIDDeviceManager.html#a0e3d294a1b0519d2fc3ac034198de42d",
+"classorg_1_1libsdl_1_1app_1_1SDLActivity.html#acc4f861961788275f557b73efe73314f",
+"functions_func.html",
+"structEngine_1_1Device_1_1Impl.html#a88692869943a82f5ed87bcdeef789232",
+"structEngine_1_1Window_1_1Config.html#a1434b44d24b940e0aec6e224fd5a1d41"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

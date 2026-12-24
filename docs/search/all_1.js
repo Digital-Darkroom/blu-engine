@@ -15,12 +15,14 @@ var searchData=
   ['blendmode_12',['BlendMode',['../classEngine_1_1Pipeline.html#a77422bf01b41d8fbd3fd7653271eb88c',1,'Engine::Pipeline']]],
   ['blendmode_13',['blendMode',['../structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html#a0a92882a85af52afb2d424bc7e09d50e',1,'Engine::Pipeline::GraphicsPipelineInfo']]],
   ['blu_20engine_14',['Blu Engine',['../index.html',1,'']]],
-  ['buffer_15',['Buffer',['../classEngine_1_1Buffer.html',1,'Engine::Buffer'],['../classEngine_1_1Buffer.html#a9bc8d2e8407a40d57e1a5eb2ee844b4a',1,'Engine::Buffer::Buffer()'],['../classEngine_1_1Buffer.html#ae8420671d5f5bb5b7298c2cfb3f0fb92',1,'Engine::Buffer::Buffer(const Buffer &amp;)=delete'],['../classEngine_1_1Buffer.html#a617469178ce9d9dd6a2a9a0fc849df33',1,'Engine::Buffer::Buffer(Buffer &amp;&amp;)=delete']]],
-  ['buffer_16',['buffer',['../structEngine_1_1Buffer_1_1Impl.html#ac66895a56ac08c86ce1736fe58f169d5',1,'Engine::Buffer::Impl']]],
-  ['buffer_2ehpp_17',['Buffer.hpp',['../Buffer_8hpp.html',1,'']]],
-  ['bufferinfo_18',['BufferInfo',['../structEngine_1_1Buffer_1_1BufferInfo.html',1,'Engine::Buffer']]],
-  ['bufferusage_19',['BufferUsage',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda',1,'Engine::Buffer']]],
-  ['build_20',['How to build',['../index.html#autotoc_md19',1,'']]],
-  ['button_21',['button',['../structEngine_1_1MouseButtonEvent.html#a73c2539fd7b581cfa7fa552875edc280',1,'Engine::MouseButtonEvent']]],
-  ['bytecode_22',['byteCode',['../structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html#aef3fa0a788920c20a23980edee70d59a',1,'Engine::ShaderCompiler::ShaderCompileResult']]]
+  ['bluactivity_15',['BluActivity',['../classapp_1_1digitaldarkroom_1_1bluengine_1_1BluActivity.html',1,'app::digitaldarkroom::bluengine']]],
+  ['bluactivity_2ejava_16',['BluActivity.java',['../BluActivity_8java.html',1,'']]],
+  ['buffer_17',['Buffer',['../classEngine_1_1Buffer.html',1,'Engine::Buffer'],['../classEngine_1_1Buffer.html#a9bc8d2e8407a40d57e1a5eb2ee844b4a',1,'Engine::Buffer::Buffer()'],['../classEngine_1_1Buffer.html#ae8420671d5f5bb5b7298c2cfb3f0fb92',1,'Engine::Buffer::Buffer(const Buffer &amp;)=delete'],['../classEngine_1_1Buffer.html#a617469178ce9d9dd6a2a9a0fc849df33',1,'Engine::Buffer::Buffer(Buffer &amp;&amp;)=delete']]],
+  ['buffer_18',['buffer',['../structEngine_1_1Buffer_1_1Impl.html#ac66895a56ac08c86ce1736fe58f169d5',1,'Engine::Buffer::Impl']]],
+  ['buffer_2ehpp_19',['Buffer.hpp',['../Buffer_8hpp.html',1,'']]],
+  ['bufferinfo_20',['BufferInfo',['../structEngine_1_1Buffer_1_1BufferInfo.html',1,'Engine::Buffer']]],
+  ['bufferusage_21',['BufferUsage',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecda',1,'Engine::Buffer']]],
+  ['build_22',['build',['../dir_9f5efba667133a56410a0549bb4132fd.html#autotoc_md13',1,'How to build'],['../index.html#autotoc_md22',1,'How to build']]],
+  ['button_23',['button',['../structEngine_1_1MouseButtonEvent.html#a73c2539fd7b581cfa7fa552875edc280',1,'Engine::MouseButtonEvent']]],
+  ['bytecode_24',['byteCode',['../structEngine_1_1ShaderCompiler_1_1ShaderCompileResult.html#aef3fa0a788920c20a23980edee70d59a',1,'Engine::ShaderCompiler::ShaderCompileResult']]]
 ];

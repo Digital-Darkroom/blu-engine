@@ -1,14 +1,21 @@
 var searchData=
 [
-  ['clearcolor_0',['clearColor',['../structEngine_1_1CommandList_1_1RenderingInfo.html#a57e749a01b73cbd6a23bc5622b9a2eb8',1,'Engine::CommandList::RenderingInfo']]],
-  ['color_1',['color',['../structEngine_1_1Vertex.html#ad84060878428c763a93f85277ab4f809',1,'Engine::Vertex']]],
-  ['colorformats_2',['colorFormats',['../structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html#ae8d083611e2e53de64e8e22618278a1c',1,'Engine::Pipeline::GraphicsPipelineInfo']]],
-  ['commandbuffer_3',['commandBuffer',['../structEngine_1_1CommandList_1_1Impl.html#a726ad19a643f552474c4c5ce5d5b3d88',1,'Engine::CommandList::Impl']]],
-  ['commandlist_4',['commandList',['../structEngine_1_1Device_1_1SubmitInfo.html#a66ffccbaa2b55d07e96af68b12221d85',1,'Engine::Device::SubmitInfo']]],
-  ['commandpool_5',['commandPool',['../structEngine_1_1CommandList_1_1Impl.html#a28ea10e176dec15a9e78084d7b8ab210',1,'Engine::CommandList::Impl']]],
-  ['context_6',['context',['../structEngine_1_1Instance_1_1Impl.html#a04b5e7021aed59b66749427034437a0c',1,'Engine::Instance::Impl']]],
-  ['count_7',['count',['../structEngine_1_1DescriptorSetLayout_1_1DescriptorBinding.html#a687c1a2a3fb89d9d1bd89b382beb4473',1,'Engine::DescriptorSetLayout::DescriptorBinding']]],
-  ['cullmode_8',['cullMode',['../structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html#a6451b27eb19045c4a6ce041a3bb87dfe',1,'Engine::Pipeline::GraphicsPipelineInfo']]],
-  ['currentimageindex_9',['currentImageIndex',['../structEngine_1_1CommandList_1_1Impl.html#a214c59ae8280bf5707e250a14881d9d0',1,'Engine::CommandList::Impl::currentImageIndex'],['../structEngine_1_1Swapchain_1_1Impl.html#ae55ac3c6bf90229ff21f940ba61b5987',1,'Engine::Swapchain::Impl::currentImageIndex']]],
-  ['currentswapchain_10',['currentSwapChain',['../structEngine_1_1CommandList_1_1Impl.html#a44ec5bd8d86cc6aafbc838b5cb6fa0eb',1,'Engine::CommandList::Impl']]]
+  ['chr_5fread_0',['CHR_READ',['../enumorg_1_1libsdl_1_1app_1_1HIDDeviceBLESteamController_1_1GattOperation_1_1Operation.html#ab03b45d7828ce4e2e38c61e280a37fc9',1,'org::libsdl::app::HIDDeviceBLESteamController::GattOperation::Operation']]],
+  ['chr_5fwrite_1',['CHR_WRITE',['../enumorg_1_1libsdl_1_1app_1_1HIDDeviceBLESteamController_1_1GattOperation_1_1Operation.html#ab45ab65fdb6d9f51e886f21f26d5ec0b',1,'org::libsdl::app::HIDDeviceBLESteamController::GattOperation::Operation']]],
+  ['clearcolor_2',['clearColor',['../structEngine_1_1CommandList_1_1RenderingInfo.html#a57e749a01b73cbd6a23bc5622b9a2eb8',1,'Engine::CommandList::RenderingInfo']]],
+  ['color_3',['color',['../structEngine_1_1Vertex.html#ad84060878428c763a93f85277ab4f809',1,'Engine::Vertex']]],
+  ['colorformats_4',['colorFormats',['../structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html#ae8d083611e2e53de64e8e22618278a1c',1,'Engine::Pipeline::GraphicsPipelineInfo']]],
+  ['command_5fchange_5ftitle_5',['COMMAND_CHANGE_TITLE',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ac978c19db2aebaf55f90215224ae8696',1,'org::libsdl::app::SDLActivity']]],
+  ['command_5fchange_5fwindow_5fstyle_6',['COMMAND_CHANGE_WINDOW_STYLE',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ad198030d9bd126c3423c9ddc264268f0',1,'org::libsdl::app::SDLActivity']]],
+  ['command_5fset_5fkeep_5fscreen_5fon_7',['COMMAND_SET_KEEP_SCREEN_ON',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab9df311b6529ff995adbf8c7555dd920',1,'org::libsdl::app::SDLActivity']]],
+  ['command_5ftextedit_5fhide_8',['COMMAND_TEXTEDIT_HIDE',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#af58407c90581f7d38ade9c95d1aa43fd',1,'org::libsdl::app::SDLActivity']]],
+  ['command_5fuser_9',['COMMAND_USER',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#abf8e3b7f6cc771f0df836d96c8c46785',1,'org::libsdl::app::SDLActivity']]],
+  ['commandbuffer_10',['commandBuffer',['../structEngine_1_1CommandList_1_1Impl.html#a726ad19a643f552474c4c5ce5d5b3d88',1,'Engine::CommandList::Impl']]],
+  ['commandlist_11',['commandList',['../structEngine_1_1Device_1_1SubmitInfo.html#a66ffccbaa2b55d07e96af68b12221d85',1,'Engine::Device::SubmitInfo']]],
+  ['commandpool_12',['commandPool',['../structEngine_1_1CommandList_1_1Impl.html#a28ea10e176dec15a9e78084d7b8ab210',1,'Engine::CommandList::Impl']]],
+  ['context_13',['context',['../structEngine_1_1Instance_1_1Impl.html#a04b5e7021aed59b66749427034437a0c',1,'Engine::Instance::Impl']]],
+  ['count_14',['count',['../structEngine_1_1DescriptorSetLayout_1_1DescriptorBinding.html#a687c1a2a3fb89d9d1bd89b382beb4473',1,'Engine::DescriptorSetLayout::DescriptorBinding']]],
+  ['cullmode_15',['cullMode',['../structEngine_1_1Pipeline_1_1GraphicsPipelineInfo.html#a6451b27eb19045c4a6ce041a3bb87dfe',1,'Engine::Pipeline::GraphicsPipelineInfo']]],
+  ['currentimageindex_16',['currentImageIndex',['../structEngine_1_1CommandList_1_1Impl.html#a214c59ae8280bf5707e250a14881d9d0',1,'Engine::CommandList::Impl::currentImageIndex'],['../structEngine_1_1Swapchain_1_1Impl.html#ae55ac3c6bf90229ff21f940ba61b5987',1,'Engine::Swapchain::Impl::currentImageIndex']]],
+  ['currentswapchain_17',['currentSwapChain',['../structEngine_1_1CommandList_1_1Impl.html#a44ec5bd8d86cc6aafbc838b5cb6fa0eb',1,'Engine::CommandList::Impl']]]
 ];

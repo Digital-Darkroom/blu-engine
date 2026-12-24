@@ -1,0 +1,7 @@
+<map id="org.libsdl.app.SDLControllerManager" name="org.libsdl.app.SDLControllerManager">
+<area shape="rect" id="Node000001" title=" " alt="" coords="99,120,284,163"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,57,150,94,173,120,167,119,146,98,117,62"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="207,5,373,48"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="282,61,263,98,234,122,231,117,259,94,278,64"/>
+</map>

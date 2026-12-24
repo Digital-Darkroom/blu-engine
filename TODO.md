@@ -44,6 +44,10 @@
 | Image samplers | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Depth buffer | [ ] | [ ] | [ ] | [ ] | [ ] |
 
+## Examples
+
+- [x] Add example Android APK build
+
 ## Misc
 
 - [x] Add a way to compile time compile shaders for Android, and runtime on other platforms

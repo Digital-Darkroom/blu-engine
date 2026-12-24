@@ -3,6 +3,8 @@
 #include <cstdint>
 #include <memory>
 #include <shader/Shader.hpp>
+#include <span>
+
 namespace Engine {
     class DescriptorSetLayout {
     public:

@@ -1,0 +1,16 @@
+<map id="org.libsdl.app.SDLActivity.getMotionListener" name="org.libsdl.app.SDLActivity.getMotionListener">
+<area shape="rect" id="Node000001" title=" " alt="" coords="520,172,713,215"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ac5ead21ed64a55a93b5b3fa2bc0dc4b2" title=" " alt="" coords="271,5,448,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="585,160,535,111,504,85,471,62,448,51,448,46,473,58,507,80,539,107,591,161"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a8de38348338243acf92a42b692cdd3e8" title=" " alt="" coords="264,72,455,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="557,165,471,129,439,118,439,113,473,124,562,165"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a92501c4243f28f17a76cb562f5fbc388" title=" " alt="" coords="264,139,455,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="502,179,456,175,455,170,507,178"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#accd04c61d39d252491b88378d16adf5a" title=" " alt="" coords="265,205,454,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="502,209,455,217,454,212,507,207"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa67f1c339fa1749660a121dc55a508b5" title="This method is called by SDL using JNI." alt="" coords="5,293,199,336"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="565,221,520,245,473,263,402,281,330,294,200,311,199,305,330,289,401,275,471,257,518,240,560,223"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a1a252fe70972d777c724dcca98458cad" title="This method is called by SDL using JNI." alt="" coords="247,323,472,365"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="583,224,533,268,473,306,433,325,431,319,471,302,529,263,578,226"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="228,330,199,328,199,323,234,329"/>
+</map>

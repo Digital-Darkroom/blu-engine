@@ -1,5 +1,12 @@
 var annotated_dup =
 [
+    [ "app", null, [
+      [ "digitaldarkroom", null, [
+        [ "bluengine", "namespaceapp_1_1digitaldarkroom_1_1bluengine.html", [
+          [ "BluActivity", "classapp_1_1digitaldarkroom_1_1bluengine_1_1BluActivity.html", "classapp_1_1digitaldarkroom_1_1bluengine_1_1BluActivity" ]
+        ] ]
+      ] ]
+    ] ],
     [ "Engine", "namespaceEngine.html", [
       [ "ShaderCompiler", "namespaceEngine_1_1ShaderCompiler.html", [
         [ "ShaderCompileDesc", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc.html", "structEngine_1_1ShaderCompiler_1_1ShaderCompileDesc" ],
@@ -40,5 +47,19 @@ var annotated_dup =
       [ "PipelineLayout", "classEngine_1_1PipelineLayout.html", "classEngine_1_1PipelineLayout" ],
       [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
       [ "Application", "classEngine_1_1Application.html", "classEngine_1_1Application" ]
-    ] ]
+    ] ],
+    [ "org", null, [
+      [ "libsdl", null, [
+        [ "app", "namespaceorg_1_1libsdl_1_1app.html", [
+          [ "HIDDevice", "interfaceorg_1_1libsdl_1_1app_1_1HIDDevice.html", "interfaceorg_1_1libsdl_1_1app_1_1HIDDevice" ],
+          [ "HIDDeviceManager", "classorg_1_1libsdl_1_1app_1_1HIDDeviceManager.html", "classorg_1_1libsdl_1_1app_1_1HIDDeviceManager" ],
+          [ "SDL", "classorg_1_1libsdl_1_1app_1_1SDL.html", "classorg_1_1libsdl_1_1app_1_1SDL" ],
+          [ "SDLActivity", "classorg_1_1libsdl_1_1app_1_1SDLActivity.html", "classorg_1_1libsdl_1_1app_1_1SDLActivity" ],
+          [ "SDLControllerManager", "classorg_1_1libsdl_1_1app_1_1SDLControllerManager.html", "classorg_1_1libsdl_1_1app_1_1SDLControllerManager" ],
+          [ "SDLDummyEdit", "classorg_1_1libsdl_1_1app_1_1SDLDummyEdit.html", "classorg_1_1libsdl_1_1app_1_1SDLDummyEdit" ],
+          [ "SDLSurface", "classorg_1_1libsdl_1_1app_1_1SDLSurface.html", "classorg_1_1libsdl_1_1app_1_1SDLSurface" ]
+        ] ]
+      ] ]
+    ] ],
+    [ "ExampleApplication", "classExampleApplication.html", "classExampleApplication" ]
 ];

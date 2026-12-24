@@ -1,0 +1,9 @@
+<map id="org.libsdl.app.SDLActivity.onDestroy" name="org.libsdl.app.SDLActivity.onDestroy">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,195,99"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a6800d9d3e8245eeaaf8dc8489638bd2b" title=" " alt="" coords="243,5,477,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,53,242,41,282,35,277,37,243,47,194,58"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ac3e45451bc6716c669785677225d8e16" title=" " alt="" coords="255,56,465,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,75,242,77,237,78,196,80"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1HIDDeviceManager.html#af9efdbe6354eced224f521c0116f93df" title=" " alt="" coords="276,123,444,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="186,97,264,118,258,119,186,102"/>
+</map>

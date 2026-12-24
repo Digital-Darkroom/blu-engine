@@ -1,0 +1,5 @@
+<map id="org.libsdl.app.SDLActivity.loadLibraries" name="org.libsdl.app.SDLActivity.loadLibraries">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,205,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a84084225d755b1f6e2f2564bb580c6aa" title="This method is called by SDL before loading the native shared libraries." alt="" coords="253,5,446,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,24,240,26,234,27,205,29"/>
+</map>

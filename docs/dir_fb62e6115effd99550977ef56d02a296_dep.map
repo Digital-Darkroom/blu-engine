@@ -1,0 +1,20 @@
+<map id="platform/src" name="platform/src">
+<area shape="rect" id="node1" href="dir_00352dfd85f3593a1f459a59fb19f16e.html" title="include" alt="" coords="101,139,163,165"/>
+<area shape="poly" id="edge1" href="dir_000069_000033.html" alt="" coords="198,89,158,130,155,125,193,92"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000069_000033.html" title="3" alt="" coords="161,124,168,140"/>
+<area shape="rect" id="node5" href="dir_a0e47c104ecd6c0b6dccb5f33d071508.html" title="core" alt="" coords="260,139,306,165"/>
+<area shape="poly" id="edge2" href="dir_000069_000014.html" alt="" coords="221,88,261,128,256,127,219,93"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000069_000014.html" title="9" alt="" coords="259,111,266,127"/>
+<area shape="rect" id="node3" href="dir_e91dc5fcd8961f609c8f864088cfb7ad.html" title="io" alt="" coords="37,64,75,91"/>
+<area shape="poly" id="edge3" href="dir_000043_000033.html" alt="" coords="70,89,111,127,106,129,68,94"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000043_000033.html" title="1" alt="" coords="108,112,115,128"/>
+<area shape="poly" id="edge4" href="dir_000043_000014.html" alt="" coords="71,88,89,99,131,114,166,120,202,124,247,135,242,136,201,129,166,125,130,119,87,104,71,94"/>
+<area shape="rect" id="edge4-headlabel" href="dir_000043_000014.html" title="1" alt="" coords="241,119,248,135"/>
+<area shape="rect" id="node4" href="dir_67668f712f14354ca5e43daf82669609.html" title="window" alt="" coords="99,64,165,91"/>
+<area shape="poly" id="edge5" href="dir_000082_000033.html" alt="" coords="134,89,134,124,130,122,130,93"/>
+<area shape="rect" id="edge5-headlabel" href="dir_000082_000033.html" title="1" alt="" coords="137,112,144,128"/>
+<area shape="poly" id="edge6" href="dir_000082_000014.html" alt="" coords="156,89,177,99,248,133,243,134,175,104,156,94"/>
+<area shape="rect" id="edge6-headlabel" href="dir_000082_000014.html" title="1" alt="" coords="243,117,250,133"/>
+<area shape="rect" id="clust2" href="dir_fb62e6115effd99550977ef56d02a296.html" alt="" coords="27,53,239,101"/>
+<area shape="rect" id="clust1" href="dir_3862078e0a5429b6ce9a8a5d655cc609.html" title="platform" alt="" coords="16,16,249,176"/>
+</map>

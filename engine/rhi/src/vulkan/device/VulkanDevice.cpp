@@ -27,6 +27,8 @@
         Engine::Logger::trace("VMA: " format, ##__VA_ARGS__);                                                          \
     } while (0)
 #endif
+#define VMA_STATIC_VULKAN_FUNCTIONS 0
+#define VMA_DYNAMIC_VULKAN_FUNCTIONS 1
 #include <vk_mem_alloc.h>
 
 namespace Engine {
@@ -62,7 +64,7 @@ namespace Engine {
                                                  vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
                                                  vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>();
             bool supportsRequiredFeatures =
-                    features.template get<vk::PhysicalDeviceFeatures2>().features.fillModeNonSolid &&
+                    // features.template get<vk::PhysicalDeviceFeatures2>().features.fillModeNonSolid &&
                     features.template get<vk::PhysicalDeviceVulkan11Features>().shaderDrawParameters &&
                     features.template get<vk::PhysicalDeviceVulkan12Features>().timelineSemaphore &&
                     features.template get<vk::PhysicalDeviceVulkan13Features>().synchronization2 &&
@@ -167,7 +169,7 @@ namespace Engine {
                                vk::PhysicalDeviceVulkan12Features, vk::PhysicalDeviceVulkan13Features,
                                vk::PhysicalDeviceExtendedDynamicStateFeaturesEXT,
                                vk::PhysicalDeviceSwapchainMaintenance1FeaturesKHR>
-                    featureChain = {{.features = {.fillModeNonSolid = true}},
+                    featureChain = {{.features = {.fillModeNonSolid = false}},
                                     {.shaderDrawParameters = true},
                                     {.timelineSemaphore = true},
                                     {.synchronization2 = true, .dynamicRendering = true},
@@ -201,8 +203,13 @@ namespace Engine {
 
             deviceImpl->descriptorPool = vk::raii::DescriptorPool(deviceImpl->device, poolInfo);
 
+            // Resolve vulkan functions at runtime for android
+            VmaVulkanFunctions vulkanFunctions{.vkGetInstanceProcAddr = &vkGetInstanceProcAddr,
+                                               .vkGetDeviceProcAddr = &vkGetDeviceProcAddr};
+
             VmaAllocatorCreateInfo createInfo{.physicalDevice = *deviceImpl->physicalDevice,
                                               .device = *deviceImpl->device,
+                                              .pVulkanFunctions = &vulkanFunctions,
                                               .instance = *instanceImpl->instance,
                                               .vulkanApiVersion = vk::ApiVersion14};
 

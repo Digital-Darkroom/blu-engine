@@ -2,7 +2,11 @@
 #include <memory>
 #include <spdlog/common.h>
 #include <spdlog/logger.h>
+#ifdef __ANDROID__
+#include <spdlog/sinks/android_sink.h>
+#else
 #include <spdlog/sinks/stdout_color_sinks.h>
+#endif
 #include <spdlog/spdlog.h>
 
 namespace Engine::Logger {
@@ -37,7 +41,11 @@ namespace Engine::Logger {
          */
         std::shared_ptr<spdlog::logger>& logger() {
             static std::shared_ptr<spdlog::logger> instance = [] {
+#ifdef __ANDROID__
+                auto sink = std::make_shared<spdlog::sinks::android_sink_mt>("BluEngine");
+#else
                 auto sink = std::make_shared<spdlog::sinks::stderr_color_sink_mt>();
+#endif
                 auto log = std::make_shared<spdlog::logger>("engine", sink);
 
                 log->set_pattern("[%H:%M:%S.%e] [%^%l%$] %v");

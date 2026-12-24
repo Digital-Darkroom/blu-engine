@@ -1,0 +1,23 @@
+<map id="org.libsdl.app.SDLActivity.nativeResume" name="org.libsdl.app.SDLActivity.nativeResume">
+<area shape="rect" id="Node000001" title=" " alt="" coords="799,139,1010,181"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a39ba67c986e5d62f766c52edce6e9db2" title=" " alt="" coords="538,139,751,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="781,160,752,163,751,157,786,160"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#accd04c61d39d252491b88378d16adf5a" title=" " alt="" coords="285,5,474,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="601,129,549,96,489,62,462,51,462,46,491,58,552,91,606,130"/>
+<area shape="rect" id="Node000004" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#abfbcb1b1d68c4239b39a6796fa3ae436" title=" " alt="" coords="275,72,485,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="540,135,467,118,467,113,545,134"/>
+<area shape="rect" id="Node000007" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a092495984b11f7c2be808e6e64666ab1" title=" " alt="" coords="271,139,489,181"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="520,160,490,163,489,157,525,160"/>
+<area shape="rect" id="Node000010" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a5cd254db888e4ebb9d0cd6024151c356" title=" " alt="" coords="270,205,490,248"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="545,185,468,207,467,202,540,186"/>
+<area shape="rect" id="Node000011" href="$classorg_1_1libsdl_1_1app_1_1SDLSurface.html#ae342247f58426b8320e57832ec754f84" title=" " alt="" coords="270,272,490,315"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="606,190,552,229,491,262,462,274,461,269,489,258,549,224,601,191"/>
+<area shape="rect" id="Node000005" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa449e8c408d72f2173be307736602397" title=" " alt="" coords="19,16,208,59"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="258,69,209,60,208,55,263,67"/>
+<area shape="rect" id="Node000006" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a8f90ccebc95a53a9e6cfc14e0fac3d6b" title=" " alt="" coords="5,83,222,109"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="257,96,223,97,221,92,262,93"/>
+<area shape="rect" id="Node000008" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a421f6ae5b68b93dc290688668e396de2" title=" " alt="" coords="19,135,208,177"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="253,159,209,160,208,155,258,157"/>
+<area shape="rect" id="Node000009" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a0c6c849370e51b8a48a914595545bbc5" title=" " alt="" coords="19,201,208,244"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="269,187,208,203,206,198,274,184"/>
+</map>

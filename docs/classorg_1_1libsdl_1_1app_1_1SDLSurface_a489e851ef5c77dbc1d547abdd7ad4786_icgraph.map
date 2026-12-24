@@ -1,0 +1,5 @@
+<map id="org.libsdl.app.SDLSurface.getNativeSurface" name="org.libsdl.app.SDLSurface.getNativeSurface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="247,5,442,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aaba6911b1bc71380e0160a9f8ae72e24" title="This method is called by SDL using JNI." alt="" coords="5,5,199,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,27,199,29,199,24,234,26"/>
+</map>

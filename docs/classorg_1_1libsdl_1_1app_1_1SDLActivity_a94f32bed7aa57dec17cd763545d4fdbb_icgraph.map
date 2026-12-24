@@ -1,0 +1,7 @@
+<map id="org.libsdl.app.SDLActivity.isDeXMode" name="org.libsdl.app.SDLActivity.isDeXMode">
+<area shape="rect" id="Node000001" title="This method is called by SDL using JNI." alt="" coords="520,5,705,48"/>
+<area shape="rect" id="Node000002" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a1a252fe70972d777c724dcca98458cad" title="This method is called by SDL using JNI." alt="" coords="247,5,472,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="502,27,473,29,473,24,507,27"/>
+<area shape="rect" id="Node000003" href="$classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa67f1c339fa1749660a121dc55a508b5" title="This method is called by SDL using JNI." alt="" coords="5,5,199,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="228,27,199,29,199,24,234,26"/>
+</map>

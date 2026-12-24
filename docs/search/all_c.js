@@ -1,7 +1,28 @@
 var searchData=
 [
   ['name_0',['name',['../structEngine_1_1CVarValueChangeEvent.html#ac158e2ff1658b69d1e6b7757d412c588',1,'Engine::CVarValueChangeEvent']]],
-  ['net_1',['Net',['../dir_427baa8a9a5be237f298d4545d0d1ce2.html#autotoc_md3',1,'']]],
-  ['none_2',['NONE',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaab50339a10e1de285ac99d4c3990b8693',1,'Engine::Buffer::NONE'],['../classEngine_1_1Pipeline.html#a07505098d3621d6416fda26a9d54c0d4ab50339a10e1de285ac99d4c3990b8693',1,'Engine::Pipeline::NONE']]],
-  ['normal_3',['NORMAL',['../namespaceEngine.html#ab1968562cc9d7abe27cb6f69cc11ab21a1e23852820b9154316c7c06e2b7ba051',1,'Engine']]]
+  ['nativeaddtouch_1',['nativeAddTouch',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a58e99cbb022538860aecc0063d5c7d26',1,'org::libsdl::app::SDLActivity']]],
+  ['nativeallowrecreateactivity_2',['nativeAllowRecreateActivity',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a65a7d1b40c48e3cc03afdee4252086eb',1,'org::libsdl::app::SDLActivity']]],
+  ['nativechecksdlthreadcounter_3',['nativeCheckSDLThreadCounter',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#af5d8d3a1bdd1b7b1b456122d9bcdbcbd',1,'org::libsdl::app::SDLActivity']]],
+  ['nativecleanupmainthread_4',['nativeCleanupMainThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#afe9f997ac19ab3f6eaaae909a58cc20d',1,'org::libsdl::app::SDLActivity']]],
+  ['nativefocuschanged_5',['nativeFocusChanged',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a5ebc2945503659bf892cf929dcef0d8a',1,'org::libsdl::app::SDLActivity']]],
+  ['nativegethint_6',['nativeGetHint',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a2c4f4251713a2739aa3a39b16f80b873',1,'org::libsdl::app::SDLActivity']]],
+  ['nativegethintboolean_7',['nativeGetHintBoolean',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a100cee5324ebe801139c98e7be4c19ef',1,'org::libsdl::app::SDLActivity']]],
+  ['nativegetversion_8',['nativeGetVersion',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ae81e27814f00d38861760d21567953ca',1,'org::libsdl::app::SDLActivity']]],
+  ['nativeinitmainthread_9',['nativeInitMainThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab4777e1dfc8d7257ee3d9b6cc65e29fa',1,'org::libsdl::app::SDLActivity']]],
+  ['nativelowmemory_10',['nativeLowMemory',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ac29763bae41990b9d90c921b39f2f96a',1,'org::libsdl::app::SDLActivity']]],
+  ['nativepause_11',['nativePause',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a69c19f525647053fce55752a6ddd1920',1,'org::libsdl::app::SDLActivity']]],
+  ['nativepermissionresult_12',['nativePermissionResult',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a5c902fbd67442f1c0977136781cb9651',1,'org::libsdl::app::SDLActivity']]],
+  ['nativequit_13',['nativeQuit',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a6800d9d3e8245eeaaf8dc8489638bd2b',1,'org::libsdl::app::SDLActivity']]],
+  ['nativeresume_14',['nativeResume',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab69c07b40bfd15e6fd644502cbef1f0a',1,'org::libsdl::app::SDLActivity']]],
+  ['nativerunmain_15',['nativeRunMain',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ab0cc4ead9eb059b325f19743da666c20',1,'org::libsdl::app::SDLActivity']]],
+  ['nativesendquit_16',['nativeSendQuit',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ac3e45451bc6716c669785677225d8e16',1,'org::libsdl::app::SDLActivity']]],
+  ['nativesetenv_17',['nativeSetenv',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#af66fb04a742f8fb5773661cbd99c862d',1,'org::libsdl::app::SDLActivity']]],
+  ['nativesetnaturalorientation_18',['nativeSetNaturalOrientation',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#abb05eec949c7a5ffee30c5368d8a8eab',1,'org::libsdl::app::SDLActivity']]],
+  ['nativesetscreenresolution_19',['nativeSetScreenResolution',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a98f44d2b0993f63df24d1e95461955f9',1,'org::libsdl::app::SDLActivity']]],
+  ['nativesetupjni_20',['nativeSetupJNI',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a540e0a0a5c062f25a5b7be3fe3d6cb90',1,'org::libsdl::app::SDLActivity']]],
+  ['nativestate_21',['NativeState',['../enumorg_1_1libsdl_1_1app_1_1SDLActivity_1_1NativeState.html',1,'org::libsdl::app::SDLActivity']]],
+  ['net_22',['Net',['../dir_f27df2247da4edfdbea3a6fbfa8ab51a.html#autotoc_md3',1,'']]],
+  ['none_23',['NONE',['../classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaab50339a10e1de285ac99d4c3990b8693',1,'Engine::Buffer::NONE'],['../classEngine_1_1Pipeline.html#a07505098d3621d6416fda26a9d54c0d4ab50339a10e1de285ac99d4c3990b8693',1,'Engine::Pipeline::NONE']]],
+  ['normal_24',['NORMAL',['../namespaceEngine.html#ab1968562cc9d7abe27cb6f69cc11ab21a1e23852820b9154316c7c06e2b7ba051',1,'Engine']]]
 ];

@@ -326,6 +326,30 @@
         {
             "name": "macos-arm64-metal-release",
             "configurePreset": "macos-arm64-metal-release"
+        },
+        {
+            "name": "android-arm64-vulkan-debug",
+            "configurePreset": "android-arm64-vulkan-debug"
+        },
+        {
+            "name": "android-arm64-vulkan-release",
+            "configurePreset": "android-arm64-vulkan-release"
+        },
+        {
+            "name": "ios-arm64-metal-debug",
+            "configurePreset": "ios-arm64-metal-debug"
+        },
+        {
+            "name": "ios-arm64-metal-release",
+            "configurePreset": "ios-arm64-metal-release"
+        },
+        {
+            "name": "wasm-emscripten-wgpu-debug",
+            "configurePreset": "wasm-emscripten-wgpu-debug"
+        },
+        {
+            "name": "wasm-emscripten-wgpu-release",
+            "configurePreset": "wasm-emscripten-wgpu-release"
         }
     ],
     "testPresets": []
