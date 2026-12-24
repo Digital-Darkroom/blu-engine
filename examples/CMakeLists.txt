@@ -72,7 +72,7 @@ if(EMSCRIPTEN OR ANDROID OR IOS)
             "SHELL:--preload-file ${STAGING}@resources"
         )
     elseif(ANDROID)
-        set(ANDROID_ASSETS_DIR "${CMAKE_SOURCE_DIR}/android/app/src/main/assets/resources")
+        set(ANDROID_ASSETS_DIR "${CMAKE_SOURCE_DIR}/examples/android/app/src/main/assets/resources")
         
         add_custom_command(TARGET example POST_BUILD
             COMMAND ${CMAKE_COMMAND} -E make_directory "${ANDROID_ASSETS_DIR}"
