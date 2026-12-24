@@ -22,7 +22,7 @@ file(CREATE_LINK
     SYMBOLIC)
 
 set(ENGINE_RHI "vulkan" CACHE STRING "graphics backend")
-set_property(CACHE ENGINE_RHI PROPERTY STRINGS dx12 vulkan metal)
+set_property(CACHE ENGINE_RHI PROPERTY STRINGS dx12 vulkan metal wgpu)
 option(ENGINE_SHARED_MODULES "Build modules as shared libraries" OFF)
 option(ENGINE_BUILD_EXAMPLES "Build example program(s)" OFF)
 

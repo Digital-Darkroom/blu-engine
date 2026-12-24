@@ -18,7 +18,6 @@
             "name": "sdl3",
             "features": [
                 "wayland",
-                "x11",
                 "alsa",
                 "dbus"
             ],
@@ -76,9 +75,7 @@
                 {
                     "name": "vulkan-loader",
                     "features": [
-                        "wayland",
-                        "xcb",
-                        "xlib"
+                        "wayland"
                     ],
                     "platform": "linux"
                 }

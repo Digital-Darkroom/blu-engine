@@ -42,7 +42,7 @@ namespace Engine::Logger {
         std::shared_ptr<spdlog::logger>& logger() {
             static std::shared_ptr<spdlog::logger> instance = [] {
 #ifdef __ANDROID__
-                auto sink = std::make_shared<spdlog::sinks::android_sink_mt>("BluEngine");
+                auto sink = std::make_shared<spdlog::sinks::android_sink_mt>();
 #else
                 auto sink = std::make_shared<spdlog::sinks::stderr_color_sink_mt>();
 #endif

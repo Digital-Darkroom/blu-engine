@@ -61,6 +61,17 @@ elseif(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
 elseif(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
 endif()
 
+if(EMSCRIPTEN)
+    list(APPEND COMPILE_OPTIONS
+        --use-port=emdawnwebgpu
+    )
+
+    list(APPEND LINK_OPTIONS
+        --use-port=emdawnwebgpu
+        -sASYNCIFY=1
+    )
+endif()
+
 target_compile_options(engine_build_options INTERFACE
     "$<BUILD_INTERFACE:${COMPILE_OPTIONS}>"
 )
