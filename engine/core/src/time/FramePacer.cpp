@@ -1,19 +1,23 @@
 #include <SDL3/SDL_timer.h>
-#include <chrono>
 #include <time/FramePacer.hpp>
+
+#include <chrono>
 
 namespace Engine {
     /**
      * @brief Resets frame pacer
      */
-    void FramePacer::reset() { nextFrameTarget = clock::now(); }
+    void FramePacer::reset() {
+        nextFrameTarget = clock::now();
+    }
 
     /**
      * @brief Sleeps until next frame time
      */
     void FramePacer::wait() {
-        if (targetFrameTime.count() == 0)
+        if (targetFrameTime.count() == 0) {
             return;
+        }
 
         nextFrameTarget += targetFrameTime;
 

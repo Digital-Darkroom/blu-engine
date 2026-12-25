@@ -1,20 +1,35 @@
 #pragma once
 
-#include <cstdint>
 #include <format/TextureFormat.hpp>
-#include <memory>
 #include <pipeline/PipelineLayout.hpp>
 #include <shader/Shader.hpp>
+
+#include <cstdint>
+#include <memory>
 #include <span>
 
 namespace Engine {
     class Pipeline {
-    public:
-        enum class VertexFormat { FLOAT, FLOAT2, FLOAT3, FLOAT4, UINT4 };
+      public:
+        enum class VertexFormat {
+            FLOAT,
+            FLOAT2,
+            FLOAT3,
+            FLOAT4,
+            UINT4,
+        };
 
-        enum class CullMode { NONE, FRONT, BACK };
+        enum class CullMode {
+            NONE,
+            FRONT,
+            BACK,
+        };
 
-        enum class BlendMode { DISABLED, BLEND, ADD };
+        enum class BlendMode {
+            DISABLED,
+            BLEND,
+            ADD,
+        };
 
         struct VertexBinding {
             uint32_t binding = 0;
@@ -42,12 +57,12 @@ namespace Engine {
             bool depthWrite = true;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Pipeline();
 
         ~Pipeline();
@@ -59,8 +74,12 @@ namespace Engine {
 
         bool createGraphicsPipeline(const GraphicsPipelineInfo& info);
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

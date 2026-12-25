@@ -1,9 +1,10 @@
 #pragma once
 
 #include <display/Swapchain.hpp>
-#include <vector>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
+
+#include <vector>
 
 namespace Engine {
     struct Swapchain::Impl {

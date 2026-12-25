@@ -1,3 +1,8 @@
+#include "events/impl/platform/KeyPressEvent.hpp"
+#include "events/impl/platform/KeyReleaseEvent.hpp"
+#include "events/impl/platform/MouseButtonEvent.hpp"
+#include "events/impl/platform/MouseMoveEvent.hpp"
+
 #include <Platform.hpp>
 #include <SDL3/SDL_error.h>
 #include <SDL3/SDL_events.h>
@@ -7,10 +12,6 @@
 #include <events/EventBus.hpp>
 #include <events/impl/Events.hpp>
 #include <log/Logger.hpp>
-#include "events/impl/platform/KeyPressEvent.hpp"
-#include "events/impl/platform/KeyReleaseEvent.hpp"
-#include "events/impl/platform/MouseButtonEvent.hpp"
-#include "events/impl/platform/MouseMoveEvent.hpp"
 
 namespace Engine {
     /**
@@ -111,8 +112,9 @@ namespace Engine {
         SDL_Window** openWindows = SDL_GetWindows(&openWindowCount);
         SDL_free(openWindows);
 
-        if (openWindowCount > 0)
+        if (openWindowCount > 0) {
             Logger::debug("Window(s) still open on platform shutdown");
+        }
 
         SDL_Quit();
     }

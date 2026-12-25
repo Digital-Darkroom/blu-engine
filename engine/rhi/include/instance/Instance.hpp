@@ -1,7 +1,8 @@
 #pragma once
 
-#include <cstdint>
 #include <display/Swapchain.hpp>
+
+#include <cstdint>
 #include <memory>
 
 namespace Engine {
@@ -10,7 +11,7 @@ namespace Engine {
         friend class Device;
         friend class Swapchain;
 
-    public:
+      public:
         struct InstanceInfo {
             Window& window;
             const char* applicationName = "Blu Engine";
@@ -24,12 +25,12 @@ namespace Engine {
 #endif
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Instance();
 
         ~Instance();
@@ -41,8 +42,12 @@ namespace Engine {
 
         bool createInstance(const InstanceInfo& instanceInfo);
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

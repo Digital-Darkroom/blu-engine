@@ -1,9 +1,12 @@
 #include "dx12/display/Dx12Swapchain.hpp"
+
+#include "dx12/device/Dx12Device.hpp"
+#include "dx12/instance/Dx12Instance.hpp"
+
 #include <SDL3/SDL_properties.h>
 #include <SDL3/SDL_video.h>
 #include <Window.hpp>
 #include <combaseapi.h>
-#include <cstddef>
 #include <device/Device.hpp>
 #include <display/Swapchain.hpp>
 #include <dxgi.h>
@@ -13,15 +16,14 @@
 #include <dxgiformat.h>
 #include <instance/Instance.hpp>
 #include <log/Logger.hpp>
-#include <memory>
 #include <minwindef.h>
-#include <tuple>
 #include <windef.h>
 #include <winerror.h>
 #include <winnt.h>
-#include "dx12/device/Dx12Device.hpp"
-#include "dx12/instance/Dx12Instance.hpp"
 
+#include <cstddef>
+#include <memory>
+#include <tuple>
 
 namespace Engine {
     namespace {
@@ -81,8 +83,9 @@ namespace Engine {
 
         Microsoft::WRL::ComPtr<IDXGISwapChain1> swapchain1;
 
-        HRESULT hresult = instanceImpl->factory->CreateSwapChainForHwnd(deviceImpl->graphicsQueue.Get(), hwnd, &desc,
-                                                                        nullptr, nullptr, &swapchain1);
+        HRESULT hresult =
+            instanceImpl->factory
+                ->CreateSwapChainForHwnd(deviceImpl->graphicsQueue.Get(), hwnd, &desc, nullptr, nullptr, &swapchain1);
 
         if (FAILED(hresult)) {
             Logger::error("Failed to create swapchain");

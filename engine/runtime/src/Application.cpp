@@ -82,9 +82,7 @@ namespace Engine {
             return 1;
         }
 
-        auto maxFps = CVarRegistry::getInstance()
-                          .getCVarByName<uint32_t>("max_fps")
-                          ->getValue();
+        auto maxFps = CVarRegistry::getInstance().getCVarByName<uint32_t>("max_fps")->getValue();
 
         running = true;
         StepTimer timer(config.tickRate);

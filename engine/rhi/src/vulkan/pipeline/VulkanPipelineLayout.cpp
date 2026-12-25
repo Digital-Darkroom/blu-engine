@@ -1,12 +1,15 @@
 #include "vulkan/pipeline/VulkanPipelineLayout.hpp"
-#include <memory>
-#include <pipeline/PipelineLayout.hpp>
-#include <vector>
-#include <vulkan/vulkan.hpp>
-#include <vulkan/vulkan_raii.hpp>
+
 #include "vulkan/descriptor/VulkanDescriptorSetLayout.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
 #include "vulkan/vulkan.hpp"
+
+#include <pipeline/PipelineLayout.hpp>
+#include <vulkan/vulkan.hpp>
+#include <vulkan/vulkan_raii.hpp>
+
+#include <memory>
+#include <vector>
 
 namespace Engine {
     PipelineLayout::PipelineLayout() = default;
@@ -26,12 +29,14 @@ namespace Engine {
 
         layouts.reserve(info.setLayouts.size());
 
-        for (auto& layout: info.setLayouts) {
+        for (auto& layout : info.setLayouts) {
             layouts.push_back(layout->getImpl()->descriptorSetLayout);
         }
 
-        vk::PipelineLayoutCreateInfo createInfo{.setLayoutCount = static_cast<uint32_t>(layouts.size()),
-                                                .pSetLayouts = layouts.data()};
+        vk::PipelineLayoutCreateInfo createInfo{
+            .setLayoutCount = static_cast<uint32_t>(layouts.size()),
+            .pSetLayouts = layouts.data()
+        };
 
         newImpl->layout = vk::raii::PipelineLayout(device.getImpl()->device, createInfo);
 

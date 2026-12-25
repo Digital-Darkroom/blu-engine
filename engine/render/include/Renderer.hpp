@@ -1,11 +1,12 @@
 #pragma once
 
-#include <array>
-#include <cstdint>
 #include <events/EventListener.hpp>
 #include <events/impl/platform/WindowResizeEvent.hpp>
-#include <memory>
 #include <types/GpuStructs.hpp>
+
+#include <array>
+#include <cstdint>
+#include <memory>
 #include <vector>
 
 namespace Engine {
@@ -22,7 +23,7 @@ namespace Engine {
     class DescriptorSetLayout;
 
     class Renderer : private EventListener<WindowResizeEvent> {
-    public:
+      public:
         struct Config {
             const char* applicationName = "Blu Engine";
             uint32_t applicationVersionMajor = 1;
@@ -30,7 +31,7 @@ namespace Engine {
             uint32_t applicationVersionPatch = 0;
         };
 
-    private:
+      private:
         static constexpr const uint32_t FRAMES_IN_FLIGHT = 3;
 
         std::unique_ptr<Instance> instance;
@@ -50,7 +51,7 @@ namespace Engine {
         uint32_t frameIndex = 0;
         bool frameBufferResized = false;
 
-    public:
+      public:
         Renderer();
         ~Renderer();
 

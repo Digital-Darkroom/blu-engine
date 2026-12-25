@@ -1,11 +1,12 @@
 #include <log/Logger.hpp>
-#include <memory>
 #include <spdlog/common.h>
 #include <spdlog/logger.h>
+
+#include <memory>
 #ifdef __ANDROID__
-#include <spdlog/sinks/android_sink.h>
+#    include <spdlog/sinks/android_sink.h>
 #else
-#include <spdlog/sinks/stdout_color_sinks.h>
+#    include <spdlog/sinks/stdout_color_sinks.h>
 #endif
 #include <spdlog/spdlog.h>
 
@@ -63,7 +64,9 @@ namespace Engine::Logger {
      *
      * @param config Logger config
      */
-    void init(const Config& config) { logger()->set_level(toSpdlog(config.minLevel)); }
+    void init(const Config& config) {
+        logger()->set_level(toSpdlog(config.minLevel));
+    }
 
     /**
      * @brief Logs text
@@ -78,5 +81,7 @@ namespace Engine::Logger {
     /**
      * @brief Flushes text output
      */
-    void shutdown() { logger()->flush(); }
+    void shutdown() {
+        logger()->flush();
+    }
 } // namespace Engine::Logger

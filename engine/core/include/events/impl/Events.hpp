@@ -6,7 +6,6 @@
  * @note Has a lot of includes only include if you need many events
  */
 
-
 // PLATFORM
 #include <events/impl/platform/KeyPressEvent.hpp>
 #include <events/impl/platform/KeyReleaseEvent.hpp>

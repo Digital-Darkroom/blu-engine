@@ -1,13 +1,18 @@
 #pragma once
 
-#include <cstdint>
 #include <device/Device.hpp>
 #include <format/TextureFormat.hpp>
+
+#include <cstdint>
 #include <memory>
 namespace Engine {
     class Image {
-    public:
-        enum class ImageType { TEX_1D, TEX_2D, TEX_3D };
+      public:
+        enum class ImageType {
+            TEX_1D,
+            TEX_2D,
+            TEX_3D,
+        };
 
         enum class ImageUsage : uint32_t {
             NONE = 0,
@@ -16,10 +21,14 @@ namespace Engine {
             SAMPLED = 1 << 2,
             STORAGE = 1 << 3,
             COLOR_ATTACHMENT = 1 << 4,
-            DEPTH_STENCIL_ATTACHMENT = 1 << 5
+            DEPTH_STENCIL_ATTACHMENT = 1 << 5,
         };
 
-        enum class ImageFlags : uint32_t { NONE = 0, CUBE_COMPAT = 1 << 0, MUTABLE = 1 << 1 };
+        enum class ImageFlags : uint32_t {
+            NONE = 0,
+            CUBE_COMPAT = 1 << 0,
+            MUTABLE = 1 << 1,
+        };
 
         struct ImageInfo {
             uint32_t width = 1;
@@ -34,12 +43,12 @@ namespace Engine {
             ImageFlags flags = ImageFlags::NONE;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Image();
 
         ~Image();
@@ -51,9 +60,13 @@ namespace Engine {
 
         bool createImage(Device& device, const ImageInfo& info);
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 
     inline constexpr Image::ImageUsage operator|(Image::ImageUsage a, Image::ImageUsage b) {

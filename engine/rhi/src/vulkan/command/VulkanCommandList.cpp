@@ -1,14 +1,5 @@
 #include "vulkan/command/VulkanCommandList.hpp"
-#include <command/CommandList.hpp>
-#include <cstdint>
-#include <device/Device.hpp>
-#include <display/Swapchain.hpp>
-#include <log/Logger.hpp>
-#include <memory/Buffer.hpp>
-#include <memory>
-#include <vulkan/vulkan.hpp>
-#include <vulkan/vulkan_core.h>
-#include <vulkan/vulkan_raii.hpp>
+
 #include "vulkan/VulkanUtils.hpp"
 #include "vulkan/descriptor/VulkanDescriptorSet.hpp"
 #include "vulkan/device/VulkanDevice.hpp"
@@ -18,25 +9,46 @@
 #include "vulkan/pipeline/VulkanPipelineLayout.hpp"
 #include "vulkan/vulkan.hpp"
 
+#include <command/CommandList.hpp>
+#include <device/Device.hpp>
+#include <display/Swapchain.hpp>
+#include <log/Logger.hpp>
+#include <memory/Buffer.hpp>
+#include <vulkan/vulkan.hpp>
+#include <vulkan/vulkan_core.h>
+#include <vulkan/vulkan_raii.hpp>
+
+#include <cstdint>
+#include <memory>
+
 namespace Engine {
     namespace {
-        void transitionImageLayout(vk::CommandBuffer commandBuffer, vk::Image image, vk::ImageLayout oldLayout,
-                                   vk::ImageLayout newLayout, vk::AccessFlags srcAccess, vk::AccessFlags dstAccess,
-                                   vk::PipelineStageFlags srcStage, vk::PipelineStageFlags dstStage) {
-            vk::ImageMemoryBarrier barrier{.srcAccessMask = srcAccess,
-                                           .dstAccessMask = dstAccess,
-                                           .oldLayout = oldLayout,
-                                           .newLayout = newLayout,
-                                           .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
-                                           .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
-                                           .image = image,
-                                           .subresourceRange = {
-                                                   .aspectMask = vk::ImageAspectFlagBits::eColor,
-                                                   .baseMipLevel = 0,
-                                                   .levelCount = 1,
-                                                   .baseArrayLayer = 0,
-                                                   .layerCount = 1,
-                                           }};
+        void transitionImageLayout(
+            vk::CommandBuffer commandBuffer,
+            vk::Image image,
+            vk::ImageLayout oldLayout,
+            vk::ImageLayout newLayout,
+            vk::AccessFlags srcAccess,
+            vk::AccessFlags dstAccess,
+            vk::PipelineStageFlags srcStage,
+            vk::PipelineStageFlags dstStage
+        ) {
+            vk::ImageMemoryBarrier barrier{
+                .srcAccessMask = srcAccess,
+                .dstAccessMask = dstAccess,
+                .oldLayout = oldLayout,
+                .newLayout = newLayout,
+                .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+                .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+                .image = image,
+                .subresourceRange = {
+                    .aspectMask = vk::ImageAspectFlagBits::eColor,
+                    .baseMipLevel = 0,
+                    .levelCount = 1,
+                    .baseArrayLayer = 0,
+                    .layerCount = 1,
+                }
+            };
 
             commandBuffer.pipelineBarrier(srcStage, dstStage, {}, {}, {}, barrier);
         }
@@ -57,15 +69,17 @@ namespace Engine {
 
         auto newImpl = std::make_unique<Impl>();
 
-        vk::CommandPoolCreateInfo poolCreateInfo{.flags = vk::CommandPoolCreateFlagBits::eResetCommandBuffer,
-                                                 .queueFamilyIndex = deviceImpl->queueIndex};
+        vk::CommandPoolCreateInfo poolCreateInfo{
+            .flags = vk::CommandPoolCreateFlagBits::eResetCommandBuffer,
+            .queueFamilyIndex = deviceImpl->queueIndex
+        };
 
         VK_TRY(newImpl->commandPool = vk::raii::CommandPool(deviceImpl->device, poolCreateInfo));
 
         vk::CommandBufferAllocateInfo allocInfo{
-                .commandPool = *newImpl->commandPool,
-                .level = vk::CommandBufferLevel::ePrimary,
-                .commandBufferCount = 1,
+            .commandPool = *newImpl->commandPool,
+            .level = vk::CommandBufferLevel::ePrimary,
+            .commandBufferCount = 1,
         };
 
         auto buffers = deviceImpl->device.allocateCommandBuffers(allocInfo);
@@ -87,7 +101,9 @@ namespace Engine {
     /**
      * @brief Ends command buffer
      */
-    void CommandList::end() { impl->commandBuffer.end(); }
+    void CommandList::end() {
+        impl->commandBuffer.end();
+    }
 
     /**
      * @brief Starts rendering
@@ -103,10 +119,16 @@ namespace Engine {
         const vk::Image image = swapchainImpl->swapchainImages[renderingInfo.imageIndex];
         const vk::ImageView imageView = *swapchainImpl->swapchainImageViews[renderingInfo.imageIndex];
 
-        transitionImageLayout(impl->commandBuffer, image, vk::ImageLayout::eUndefined,
-                              vk::ImageLayout::eColorAttachmentOptimal, {}, vk::AccessFlagBits::eColorAttachmentWrite,
-                              vk::PipelineStageFlagBits::eColorAttachmentOutput,
-                              vk::PipelineStageFlagBits::eColorAttachmentOutput);
+        transitionImageLayout(
+            impl->commandBuffer,
+            image,
+            vk::ImageLayout::eUndefined,
+            vk::ImageLayout::eColorAttachmentOptimal,
+            {},
+            vk::AccessFlagBits::eColorAttachmentWrite,
+            vk::PipelineStageFlagBits::eColorAttachmentOutput,
+            vk::PipelineStageFlagBits::eColorAttachmentOutput
+        );
 
         vk::ClearValue clearValue{};
 
@@ -115,16 +137,20 @@ namespace Engine {
         clearValue.color.float32[2] = renderingInfo.clearColor.b;
         clearValue.color.float32[3] = renderingInfo.clearColor.a;
 
-        vk::RenderingAttachmentInfo colorAttachment{.imageView = imageView,
-                                                    .imageLayout = vk::ImageLayout::eColorAttachmentOptimal,
-                                                    .loadOp = vk::AttachmentLoadOp::eClear,
-                                                    .storeOp = vk::AttachmentStoreOp::eStore,
-                                                    .clearValue = clearValue};
+        vk::RenderingAttachmentInfo colorAttachment{
+            .imageView = imageView,
+            .imageLayout = vk::ImageLayout::eColorAttachmentOptimal,
+            .loadOp = vk::AttachmentLoadOp::eClear,
+            .storeOp = vk::AttachmentStoreOp::eStore,
+            .clearValue = clearValue
+        };
 
-        vk::RenderingInfo renderingInfo1{.renderArea = {.offset = {0, 0}, .extent = swapchainImpl->swapchainExtent},
-                                         .layerCount = 1,
-                                         .colorAttachmentCount = 1,
-                                         .pColorAttachments = &colorAttachment};
+        vk::RenderingInfo renderingInfo1{
+            .renderArea = {.offset = {0, 0}, .extent = swapchainImpl->swapchainExtent},
+            .layerCount = 1,
+            .colorAttachmentCount = 1,
+            .pColorAttachments = &colorAttachment
+        };
 
         impl->commandBuffer.beginRendering(renderingInfo1);
     }
@@ -134,10 +160,16 @@ namespace Engine {
 
         const vk::Image image = impl->currentSwapChain->getImpl()->swapchainImages[impl->currentImageIndex];
 
-        transitionImageLayout(impl->commandBuffer, image, vk::ImageLayout::eColorAttachmentOptimal,
-                              vk::ImageLayout::ePresentSrcKHR, vk::AccessFlagBits::eColorAttachmentWrite, {},
-                              vk::PipelineStageFlagBits::eColorAttachmentOutput,
-                              vk::PipelineStageFlagBits::eBottomOfPipe);
+        transitionImageLayout(
+            impl->commandBuffer,
+            image,
+            vk::ImageLayout::eColorAttachmentOptimal,
+            vk::ImageLayout::ePresentSrcKHR,
+            vk::AccessFlagBits::eColorAttachmentWrite,
+            {},
+            vk::PipelineStageFlagBits::eColorAttachmentOutput,
+            vk::PipelineStageFlagBits::eBottomOfPipe
+        );
 
         impl->currentSwapChain = nullptr;
     }
@@ -147,13 +179,18 @@ namespace Engine {
     }
 
     void CommandList::bindDescriptorSet(const PipelineLayout& layout, uint32_t setIndex, const DescriptorSet& set) {
-        impl->commandBuffer.bindDescriptorSets(vk::PipelineBindPoint::eGraphics, layout.getImpl()->layout, setIndex,
-                                               *set.getImpl()->descriptorSet, nullptr);
+        impl->commandBuffer.bindDescriptorSets(
+            vk::PipelineBindPoint::eGraphics,
+            layout.getImpl()->layout,
+            setIndex,
+            *set.getImpl()->descriptorSet,
+            nullptr
+        );
     }
 
     void CommandList::setViewport(float x, float y, float width, float height, float minDepth, float maxDepth) {
-        vk::Viewport viewport{
-                .x = x, .y = y, .width = width, .height = height, .minDepth = minDepth, .maxDepth = maxDepth};
+        vk::Viewport
+            viewport{.x = x, .y = y, .width = width, .height = height, .minDepth = minDepth, .maxDepth = maxDepth};
 
         impl->commandBuffer.setViewport(0, viewport);
     }
@@ -191,8 +228,8 @@ namespace Engine {
         impl->commandBuffer.draw(vertexCount, instanceCount, firstVertex, firstInstace);
     }
 
-    void CommandList::drawIndexed(uint32_t indexCount, uint32_t instanceCount, uint32_t firstIndex,
-                                  uint32_t firstInstance) {
+    void
+    CommandList::drawIndexed(uint32_t indexCount, uint32_t instanceCount, uint32_t firstIndex, uint32_t firstInstance) {
         impl->commandBuffer.drawIndexed(indexCount, instanceCount, firstIndex, 0, firstInstance);
     }
 } // namespace Engine

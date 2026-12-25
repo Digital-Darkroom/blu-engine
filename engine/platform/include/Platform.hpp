@@ -2,8 +2,10 @@
 
 namespace Engine {
     class Platform {
-    public:
-        ~Platform() { cleanUp(); }
+      public:
+        ~Platform() {
+            cleanUp();
+        }
 
         bool init();
 

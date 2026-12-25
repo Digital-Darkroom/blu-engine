@@ -1,7 +1,8 @@
 #pragma once
 
-#include <cstdint>
 #include <format/TextureFormat.hpp>
+
+#include <cstdint>
 #include <memory>
 #include <optional>
 
@@ -15,19 +16,19 @@ namespace Engine {
         friend class CommandList;
         friend class Device;
 
-    public:
+      public:
         struct SwapchainInfo {
             Device& device;
             Instance& instance;
             Window& window;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Swapchain();
 
         ~Swapchain();
@@ -51,8 +52,12 @@ namespace Engine {
 
         std::tuple<uint32_t, uint32_t> getExtent();
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

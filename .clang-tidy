@@ -15,7 +15,12 @@ Checks: >
   -modernize-use-trailing-return-type,
   performance-*,
   readability-braces-around-statements,
-  readability-isolate-declaration
+  readability-isolate-declaration,
+  misc-const-correctness,
+  readability-make-member-function-const,
+  misc-throw-by-value-catch-by-reference,
+  cert-err58-cpp,
+  cert-err60-cpp
 WarningsAsErrors: '*'
 HeaderFilterRegex: '^(include|src)/.*'
 FormatStyle: file

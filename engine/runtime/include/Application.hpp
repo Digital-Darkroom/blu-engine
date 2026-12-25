@@ -1,14 +1,15 @@
 #pragma once
 
-#include <cstdint>
 #include <events/EventListener.hpp>
 #include <events/impl/platform/WindowCloseEvent.hpp>
+
+#include <cstdint>
 #include <memory>
 #include <string>
 
 namespace Engine {
     class Application : public EventListener<WindowCloseEvent> {
-    public:
+      public:
         struct Config {
             std::string title;
             uint32_t versionMajor;
@@ -17,16 +18,16 @@ namespace Engine {
             uint32_t tickRate;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    private:
+      private:
         Config config;
         bool running = false;
 
-    public:
+      public:
         explicit Application(Config config);
 
         virtual ~Application();
@@ -35,15 +36,22 @@ namespace Engine {
 
         int run();
 
-        void requestQuit() { running = false; }
+        void requestQuit() {
+            running = false;
+        }
 
-    protected:
-        virtual bool init() { return true; }
+      protected:
+        virtual bool init() {
+            return true;
+        }
 
-        virtual void tick(double fixedDeltaTime) {}
+        virtual void tick(double fixedDeltaTime) {
+        }
 
-        virtual void update(double deltaTime) {}
+        virtual void update(double deltaTime) {
+        }
 
-        virtual void shutdown() {}
+        virtual void shutdown() {
+        }
     };
 } // namespace Engine

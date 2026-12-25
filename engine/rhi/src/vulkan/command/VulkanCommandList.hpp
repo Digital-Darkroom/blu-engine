@@ -1,8 +1,9 @@
 #pragma once
 
+#include "display/Swapchain.hpp"
+
 #include <command/CommandList.hpp>
 #include <vulkan/vulkan_raii.hpp>
-#include "display/Swapchain.hpp"
 
 namespace Engine {
     struct CommandList::Impl {

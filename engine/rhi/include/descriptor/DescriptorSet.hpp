@@ -1,23 +1,24 @@
 #pragma once
 
-#include <cstdint>
 #include <descriptor/DescriptorSetLayout.hpp>
 #include <device/Device.hpp>
 #include <memory/Buffer.hpp>
+
+#include <cstdint>
 #include <memory>
 namespace Engine {
     class DescriptorSet {
-    public:
+      public:
         struct DescriptorSetInfo {
             const DescriptorSetLayout& layout;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         DescriptorSet();
 
         ~DescriptorSet();
@@ -29,11 +30,19 @@ namespace Engine {
 
         bool createDescriptorSet(Device& device, const DescriptorSetInfo& info);
 
-        void writeBuffer(uint32_t binding, const Buffer& buffer, uint64_t size,
-                         DescriptorSetLayout::DescriptorType descriptorType);
+        void writeBuffer(
+            uint32_t binding,
+            const Buffer& buffer,
+            uint64_t size,
+            DescriptorSetLayout::DescriptorType descriptorType
+        );
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

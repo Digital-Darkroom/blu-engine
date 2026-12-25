@@ -1,14 +1,20 @@
 #pragma once
 
+#include <shader/Shader.hpp>
+
 #include <cstdint>
 #include <memory>
-#include <shader/Shader.hpp>
 #include <span>
 
 namespace Engine {
     class DescriptorSetLayout {
-    public:
-        enum class DescriptorType { UNIFORM_BUFFER, STORAGE_BUFFER, SAMPLED_IMAGE, SAMPLER };
+      public:
+        enum class DescriptorType {
+            UNIFORM_BUFFER,
+            STORAGE_BUFFER,
+            SAMPLED_IMAGE,
+            SAMPLER,
+        };
 
         struct DescriptorBinding {
             uint32_t binding = 0;
@@ -21,12 +27,12 @@ namespace Engine {
             std::span<const DescriptorBinding> bindings;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         DescriptorSetLayout();
 
         ~DescriptorSetLayout();
@@ -38,8 +44,12 @@ namespace Engine {
 
         bool createDescriptorSetLayout(Device& device, const DescriptorSetLayoutInfo& info);
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

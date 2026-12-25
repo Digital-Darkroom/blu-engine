@@ -1,14 +1,17 @@
 #include "vulkan/shader/VulkanShader.hpp"
+
+#include "vulkan/device/VulkanDevice.hpp"
+
 #include <device/Device.hpp>
-#include <filesystem>
 #include <io/FileIO.hpp>
 #include <log/Logger.hpp>
-#include <memory>
 #include <shader/Shader.hpp>
 #include <shader/ShaderCompiler.hpp>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_raii.hpp>
-#include "vulkan/device/VulkanDevice.hpp"
+
+#include <filesystem>
+#include <memory>
 
 namespace Engine {
     Shader::Shader() = default;
@@ -27,21 +30,26 @@ namespace Engine {
         newImpl->stage = info.stage;
         newImpl->entryPoint = info.entryPoint;
 
-        const ShaderCompiler::ShaderCompileDesc desc{.source = IO::readFile(info.shaderFilePath),
-                                                     .moduleName = info.moduleName,
-                                                     .entryPoint = info.entryPoint};
+        const ShaderCompiler::ShaderCompileDesc desc{
+            .source = IO::readFile(info.shaderFilePath),
+            .moduleName = info.moduleName,
+            .entryPoint = info.entryPoint
+        };
 
         const auto result = ShaderCompiler::compileShader(desc);
 
         if (!result.success) {
-            Logger::error("Compilation failed for shader: {}, for reason: {}",
-                          std::filesystem::absolute(info.shaderFilePath).string(), result.reason);
+            Logger::error(
+                "Compilation failed for shader: {}, for reason: {}",
+                std::filesystem::absolute(info.shaderFilePath).string(),
+                result.reason
+            );
             return false;
         }
 
         const vk::ShaderModuleCreateInfo createInfo{
-                .codeSize = result.byteCode.size(),
-                .pCode = reinterpret_cast<const uint32_t*>(result.byteCode.data()),
+            .codeSize = result.byteCode.size(),
+            .pCode = reinterpret_cast<const uint32_t*>(result.byteCode.data()),
         };
 
         newImpl->module = vk::raii::ShaderModule(info.device.getImpl()->device, createInfo);

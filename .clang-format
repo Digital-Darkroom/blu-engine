@@ -18,6 +18,7 @@ BreakBeforeTemplateCloser: true
 BreakBinaryOperations: RespectPrecedence
 BreakStringLiterals: false
 BreakTemplateDeclarations: Yes
+ColumnLimit: 120
 EnumTrailingComma: Insert
 IncludeBlocks: Regroup
 IncludeCategories:

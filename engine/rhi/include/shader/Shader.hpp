@@ -7,7 +7,7 @@ namespace Engine {
     class Device;
 
     class Shader {
-    public:
+      public:
         enum class ShaderStage {
             // RASTERIZATION
             VERTEX,
@@ -36,12 +36,12 @@ namespace Engine {
             std::string entryPoint;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Shader();
 
         ~Shader();
@@ -53,8 +53,12 @@ namespace Engine {
 
         bool createShader(const ShaderInfo& shaderInfo);
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

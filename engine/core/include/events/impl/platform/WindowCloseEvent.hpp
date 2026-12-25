@@ -1,7 +1,8 @@
 #pragma once
 
-#include <cstdint>
 #include <events/Event.hpp>
+
+#include <cstdint>
 
 namespace Engine {
     struct WindowCloseEvent : Event {

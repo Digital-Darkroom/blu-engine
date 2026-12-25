@@ -8,18 +8,18 @@ namespace Engine {
     class Fence {
         friend class Device;
 
-    public:
+      public:
         struct FenceInfo {
             Device& device;
             uint64_t initialValue;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Fence();
 
         ~Fence();
@@ -35,8 +35,12 @@ namespace Engine {
 
         uint64_t getCompletedValue();
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

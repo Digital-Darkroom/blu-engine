@@ -3,6 +3,7 @@
 #include <display/Fence.hpp>
 #include <display/Swapchain.hpp>
 #include <instance/Instance.hpp>
+
 #include <memory>
 
 namespace Engine {
@@ -14,7 +15,7 @@ namespace Engine {
         friend class Semaphore;
         friend class Fence;
 
-    public:
+      public:
         struct SubmitInfo {
             CommandList& commandList;
             Swapchain& presentTarget;
@@ -22,12 +23,12 @@ namespace Engine {
             uint64_t fenceValue;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Device();
 
         ~Device();
@@ -47,8 +48,12 @@ namespace Engine {
 
         void waitIdle();
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 } // namespace Engine

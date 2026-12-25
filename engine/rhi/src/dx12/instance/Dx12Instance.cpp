@@ -1,4 +1,5 @@
 #include "dx12/instance/Dx12Instance.hpp"
+
 #include <combaseapi.h>
 #include <d3d12.h>
 #include <dxgi1_3.h>
@@ -7,7 +8,6 @@
 #include <minwindef.h>
 #include <winerror.h>
 #include <winnt.h>
-
 
 namespace Engine {
     Instance::Instance() = default;
@@ -32,8 +32,9 @@ namespace Engine {
             if (SUCCEEDED(D3D12GetDebugInterface(IID_PPV_ARGS(&newImpl->debugController)))) {
                 newImpl->debugController->EnableDebugLayer();
                 dxgiFactoryFlags |= DXGI_CREATE_FACTORY_DEBUG;
-            } else
+            } else {
                 Logger::warn("Validation requested, but debug layer is not available");
+            }
         }
 
         HRESULT hresult = CreateDXGIFactory2(dxgiFactoryFlags, IID_PPV_ARGS(&newImpl->factory));

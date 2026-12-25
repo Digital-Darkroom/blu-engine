@@ -5,7 +5,12 @@
 #include <vector>
 
 namespace Engine::ShaderCompiler {
-    enum class ShaderTarget { WGSL, DXIL, SPIRV, MSL };
+    enum class ShaderTarget {
+        WGSL,
+        DXIL,
+        SPIRV,
+        MSL,
+    };
 
     struct ShaderCompileDesc {
         std::string source;

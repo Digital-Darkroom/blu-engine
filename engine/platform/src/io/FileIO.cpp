@@ -1,8 +1,9 @@
 #include <SDL3/SDL_error.h>
 #include <SDL3/SDL_iostream.h>
-#include <filesystem>
 #include <io/FileIO.hpp>
 #include <log/Logger.hpp>
+
+#include <filesystem>
 
 namespace Engine::IO {
     std::string readFile(const std::filesystem::path& path) {

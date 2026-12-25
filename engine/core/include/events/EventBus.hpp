@@ -1,15 +1,16 @@
 #pragma once
 
-#include <algorithm>
 #include <events/Event.hpp>
 #include <events/EventListener.hpp>
+
+#include <algorithm>
 #include <typeindex>
 #include <unordered_map>
 #include <vector>
 
 namespace Engine {
     class EventBus {
-    private:
+      private:
         struct ListenerEntry {
             void* listener;
             ListenerPriority priority;
@@ -18,20 +19,21 @@ namespace Engine {
         static EventBus instance;
         std::unordered_map<std::type_index, std::vector<ListenerEntry>> listeners;
 
-    public:
-        template<SubclassOfEvent T>
+      public:
+        template <SubclassOfEvent T>
         void dispatch(const T& event) {
             auto itr = listeners.find(typeid(T));
 
-            if (itr == listeners.end())
+            if (itr == listeners.end()) {
                 return;
+            }
 
-            for (const auto& entry: itr->second) {
+            for (const auto& entry : itr->second) {
                 static_cast<EventListener<T>*>(entry.listener)->onEvent(event);
             }
         }
 
-        template<SubclassOfEvent T>
+        template <SubclassOfEvent T>
         void addListener(EventListener<T>* listener, ListenerPriority priority = ListenerPriority::NORMAL) {
             auto& list = listeners[typeid(T)];
 
@@ -40,15 +42,19 @@ namespace Engine {
             list.insert(pos, ListenerEntry{listener, priority});
         }
 
-        template<SubclassOfEvent T>
+        template <SubclassOfEvent T>
         void removeListener(EventListener<T>* listener) {
             auto itr = listeners.find(typeid(T));
 
-            if (itr != listeners.end())
-                std::erase_if(itr->second,
-                              [listener](const ListenerEntry& entry) { return entry.listener == listener; });
+            if (itr != listeners.end()) {
+                std::erase_if(itr->second, [listener](const ListenerEntry& entry) {
+                    return entry.listener == listener;
+                });
+            }
         }
 
-        static EventBus& getInstance() { return instance; }
+        static EventBus& getInstance() {
+            return instance;
+        }
     };
 } // namespace Engine

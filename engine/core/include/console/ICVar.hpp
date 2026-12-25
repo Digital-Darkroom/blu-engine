@@ -4,14 +4,18 @@
 
 namespace Engine {
     class ICVar {
-    private:
+      private:
         std::string name;
 
-    public:
-        explicit ICVar(std::string name) : name(std::move(name)) {}
+      public:
+        explicit ICVar(std::string name)
+            : name(std::move(name)) {
+        }
 
         virtual ~ICVar() = default;
 
-        const std::string& getName() const { return name; }
+        const std::string& getName() const {
+            return name;
+        }
     };
 } // namespace Engine

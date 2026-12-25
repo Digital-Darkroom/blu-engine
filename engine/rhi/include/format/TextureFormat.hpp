@@ -10,4 +10,4 @@ namespace Engine {
         R16G16B16A16_SFLOAT,
         D32_SFLOAT,
     };
-}
+} // namespace Engine

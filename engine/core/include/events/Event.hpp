@@ -2,7 +2,7 @@
 
 namespace Engine {
     class Event {
-    public:
+      public:
         virtual ~Event() = default;
     };
 } // namespace Engine

@@ -31,11 +31,16 @@ namespace Engine {
         stream = nullptr;
     }
 
-    void AudioSink::pause() { SDL_PauseAudioStreamDevice(stream); }
+    void AudioSink::pause() {
+        SDL_PauseAudioStreamDevice(stream);
+    }
 
-    void AudioSink::resume() { SDL_ResumeAudioStreamDevice(stream); }
+    void AudioSink::resume() {
+        SDL_ResumeAudioStreamDevice(stream);
+    }
 
-    void AudioSink::setDevice(uint32_t deviceId) {}
+    void AudioSink::setDevice(uint32_t deviceId) {
+    }
 
     /**
      * @brief Push PCM samples

@@ -3,8 +3,9 @@
 #include <d3d12.h>
 #include <display/Swapchain.hpp>
 #include <dxgi1_5.h>
-#include <vector>
 #include <wrl/client.h>
+
+#include <vector>
 
 namespace Engine {
     struct Swapchain::Impl {

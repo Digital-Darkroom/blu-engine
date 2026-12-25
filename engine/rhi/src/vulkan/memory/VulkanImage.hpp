@@ -1,9 +1,10 @@
 #pragma once
 
+#include "vulkan/device/VulkanDevice.hpp"
+
 #include <memory/Image.hpp>
 #include <vulkan/vulkan.hpp>
 #include <vulkan/vulkan_core.h>
-#include "vulkan/device/VulkanDevice.hpp"
 
 namespace Engine {
     struct Image::Impl {

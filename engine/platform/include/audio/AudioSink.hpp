@@ -1,22 +1,25 @@
 #pragma once
 
 #include <SDL3/SDL_audio.h>
+
 #include <cstdint>
 #include <span>
 
 namespace Engine {
     class AudioSink {
-    public:
+      public:
         struct Config {
-            int sampleRate = 48000;
+            int sampleRate = 48'000;
             int channels = 2;
         };
 
-    private:
+      private:
         SDL_AudioStream* stream = nullptr;
 
-    public:
-        ~AudioSink() { cleanUp(); }
+      public:
+        ~AudioSink() {
+            cleanUp();
+        }
 
         bool init(const Config& config);
 

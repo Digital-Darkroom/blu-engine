@@ -1,7 +1,7 @@
 #pragma once
 
 #ifndef __OBJC__
-#error "THIS FILE IS OBJ-C++"
+#    error "THIS FILE IS OBJ-C++"
 #endif
 
 #include <instance/Instance.hpp>

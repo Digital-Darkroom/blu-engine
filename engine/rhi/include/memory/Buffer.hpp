@@ -1,12 +1,13 @@
 #pragma once
 
-#include <cstdint>
 #include <device/Device.hpp>
+
+#include <cstdint>
 #include <memory>
 
 namespace Engine {
     class Buffer {
-    public:
+      public:
         enum class BufferUsage : uint32_t {
             NONE = 0,
             VERTEX = 1 << 0,
@@ -14,10 +15,14 @@ namespace Engine {
             UNIFORM = 1 << 2,
             STORAGE = 1 << 3,
             TRANSFER_SRC = 1 << 4,
-            TRANSFER_DST = 1 << 5
+            TRANSFER_DST = 1 << 5,
         };
 
-        enum class MemoryUsage { GPU_ONLY, CPU_TO_GPU, GPU_TO_CPU };
+        enum class MemoryUsage {
+            GPU_ONLY,
+            CPU_TO_GPU,
+            GPU_TO_CPU,
+        };
 
         struct BufferInfo {
             uint64_t size = 0;
@@ -25,12 +30,12 @@ namespace Engine {
             MemoryUsage memoryUsage = MemoryUsage::GPU_ONLY;
         };
 
-    private:
+      private:
         struct Impl;
 
         std::unique_ptr<Impl> impl;
 
-    public:
+      public:
         Buffer();
 
         ~Buffer();
@@ -50,9 +55,13 @@ namespace Engine {
 
         uint64_t getSize() const;
 
-        Impl* getImpl() { return impl.get(); }
+        Impl* getImpl() {
+            return impl.get();
+        }
 
-        const Impl* getImpl() const { return impl.get(); }
+        const Impl* getImpl() const {
+            return impl.get();
+        }
     };
 
     inline constexpr Buffer::BufferUsage operator|(Buffer::BufferUsage a, Buffer::BufferUsage b) {
