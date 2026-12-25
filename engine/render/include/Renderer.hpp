@@ -21,7 +21,7 @@ namespace Engine {
     class DescriptorSet;
     class DescriptorSetLayout;
 
-    class Renderer : public EventListener<WindowResizeEvent> {
+    class Renderer : private EventListener<WindowResizeEvent> {
     public:
         struct Config {
             const char* applicationName = "Blu Engine";

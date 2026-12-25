@@ -1,13 +1,13 @@
 <map id="rhi/src/dx12/device" name="rhi/src/dx12/device">
 <area shape="rect" id="node1" href="dir_e6704bc697ab2cbe8aac897da6574beb.html" title="instance" alt="" coords="26,128,96,155"/>
 <area shape="rect" id="node2" href="dir_d9dfd2ede07f9c8fdb46f42df890a43d.html" title="device" alt="" coords="37,53,96,80"/>
-<area shape="poly" id="edge2" href="dir_000018_000039.html" alt="" coords="67,78,66,113,61,112,64,83"/>
-<area shape="rect" id="edge2-headlabel" href="dir_000018_000039.html" title="1" alt="" coords="69,102,76,118"/>
+<area shape="poly" id="edge2" href="dir_000020_000041.html" alt="" coords="67,78,66,113,61,112,64,83"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000020_000041.html" title="1" alt="" coords="69,102,76,118"/>
 <area shape="rect" id="node3" href="dir_a0e47c104ecd6c0b6dccb5f33d071508.html" title="core" alt="" coords="121,128,167,155"/>
-<area shape="poly" id="edge1" href="dir_000018_000014.html" alt="" coords="81,78,122,117,117,118,79,83"/>
-<area shape="rect" id="edge1-headlabel" href="dir_000018_000014.html" title="1" alt="" coords="120,101,127,117"/>
+<area shape="poly" id="edge1" href="dir_000020_000016.html" alt="" coords="81,78,122,117,117,118,79,83"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000020_000016.html" title="1" alt="" coords="120,101,127,117"/>
 <area shape="rect" id="node4" href="dir_e955159efa51404940230c5b1189e523.html" title="include" alt="" coords="192,128,254,155"/>
-<area shape="poly" id="edge3" href="dir_000018_000035.html" alt="" coords="94,78,184,120,179,122,93,83"/>
-<area shape="rect" id="edge3-headlabel" href="dir_000018_000035.html" title="3" alt="" coords="179,104,186,120"/>
+<area shape="poly" id="edge3" href="dir_000020_000037.html" alt="" coords="94,78,184,120,179,122,93,83"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000020_000037.html" title="3" alt="" coords="179,104,186,120"/>
 <area shape="rect" id="clust1" href="dir_99fe81f1c01812ad629d3c4a6ed30af3.html" title="dx12" alt="" coords="16,16,107,165"/>
 </map>

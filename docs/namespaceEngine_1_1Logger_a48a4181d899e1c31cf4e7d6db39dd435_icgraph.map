@@ -1,45 +1,47 @@
 <map id="Engine::Logger::write" name="Engine::Logger::write">
-<area shape="rect" id="Node000001" title="Logs text." alt="" coords="890,313,1034,340"/>
-<area shape="rect" id="Node000002" href="$namespaceEngine_1_1Logger.html#a2b179f198ec38c7c55e6e283b8e8ea93" title=" " alt="" coords="687,187,842,213"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="935,302,893,265,840,228,816,217,816,211,843,223,897,261,940,303"/>
-<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#ab8f90c3b13ca1d25360bf40b5f1575de" title=" " alt="" coords="689,237,840,264"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="914,307,841,278,809,267,809,262,843,274,919,307"/>
-<area shape="rect" id="Node000006" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="693,288,836,315"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="872,316,836,313,836,308,877,315"/>
-<area shape="rect" id="Node000019" href="$namespaceEngine_1_1Logger.html#ab838d66431419eb8a19b242b1798b225" title=" " alt="" coords="696,339,833,365"/>
-<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="871,338,834,346,833,341,877,337"/>
-<area shape="rect" id="Node000020" href="$namespaceEngine_1_1Logger.html#afcbed2599cc62cb64999b3d68cb87950" title=" " alt="" coords="692,389,837,416"/>
-<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="919,346,843,380,810,391,809,386,841,375,914,347"/>
-<area shape="rect" id="Node000021" href="$namespaceEngine_1_1Logger.html#aa48a5c93770aafaf8190c1140682371e" title=" " alt="" coords="692,477,837,504"/>
-<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="936,349,843,430,784,479,782,474,840,426,931,351"/>
+<area shape="rect" id="Node000001" title="Logs text." alt="" coords="890,343,1034,369"/>
+<area shape="rect" id="Node000002" href="$namespaceEngine_1_1Logger.html#a2b179f198ec38c7c55e6e283b8e8ea93" title=" " alt="" coords="687,216,842,243"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="935,331,893,294,840,257,816,246,816,241,843,252,897,290,940,332"/>
+<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#ab8f90c3b13ca1d25360bf40b5f1575de" title=" " alt="" coords="689,267,840,293"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="914,336,841,308,809,297,809,291,843,303,919,336"/>
+<area shape="rect" id="Node000006" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="693,317,836,344"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="872,345,836,342,836,337,877,345"/>
+<area shape="rect" id="Node000020" href="$namespaceEngine_1_1Logger.html#ab838d66431419eb8a19b242b1798b225" title=" " alt="" coords="696,368,833,395"/>
+<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="871,368,834,375,833,370,877,367"/>
+<area shape="rect" id="Node000021" href="$namespaceEngine_1_1Logger.html#afcbed2599cc62cb64999b3d68cb87950" title=" " alt="" coords="692,419,837,445"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="919,375,843,409,810,421,809,416,841,404,914,377"/>
+<area shape="rect" id="Node000022" href="$namespaceEngine_1_1Logger.html#aa48a5c93770aafaf8190c1140682371e" title=" " alt="" coords="692,503,837,529"/>
+<area shape="poly" id="edge22_Node000001_Node000022" title=" " alt="" coords="936,379,843,459,785,505,783,500,840,455,931,381"/>
 <area shape="rect" id="Node000004" href="$classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069" title="Cleans up SDL." alt="" coords="454,17,629,44"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="688,228,685,227,670,205,662,184,661,141,660,99,653,79,637,59,622,47,622,42,641,55,657,77,665,98,667,141,668,183,674,203,689,224,693,229"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="687,257,685,256,668,231,660,205,659,180,661,155,663,131,662,107,655,83,637,59,622,47,622,42,641,55,659,80,667,106,669,131,667,156,665,180,666,204,673,229,689,253,692,258"/>
 <area shape="rect" id="Node000005" href="$classEngine_1_1Platform.html#a5cecd72466249a121767374bbec0b158" title=" " alt="" coords="235,5,362,48"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="437,30,363,30,361,25,441,28"/>
 <area shape="rect" id="Node000007" href="$classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043" title="Creates DirectX adapter and selects device." alt="" coords="444,171,639,197"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="692,281,686,278,669,261,661,243,653,227,638,211,617,201,617,195,641,207,658,224,666,241,674,258,689,274,697,281"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="689,309,685,307,667,283,661,258,655,234,648,222,638,211,621,201,621,195,641,207,653,219,660,232,666,256,672,280,689,303,695,309"/>
 <area shape="rect" id="Node000008" href="$classEngine_1_1Pipeline.html#a5add6e6f94b284d13cc280d80ea0d3e1" title=" " alt="" coords="462,221,621,264"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="694,284,622,266,622,261,699,283"/>
-<area shape="rect" id="Node000009" href="$classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87" title="Creates DX12 instance." alt="" coords="460,507,623,549"/>
-<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="693,322,689,328,674,349,667,369,666,411,664,453,657,475,641,497,625,509,623,505,637,493,652,472,659,452,661,410,662,368,670,346,685,325,688,325"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="702,312,686,308,638,285,597,267,597,262,640,280,688,303,707,312"/>
+<area shape="rect" id="Node000009" href="$classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87" title="Creates DX12 instance." alt="" coords="460,557,623,600"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="692,352,689,358,673,381,666,404,664,427,666,450,667,474,666,498,658,523,641,547,625,561,623,556,637,544,653,520,661,497,662,474,661,451,659,427,661,403,668,379,685,354,688,355"/>
 <area shape="rect" id="Node000010" href="$classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5" title="Create Vulkan shader module." alt="" coords="201,208,396,235"/>
-<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="676,302,566,297,504,290,443,279,381,259,329,238,329,233,383,254,445,273,505,284,566,292,681,300"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="676,321,566,306,443,279,383,259,332,238,331,233,384,254,445,273,567,300,681,320"/>
 <area shape="rect" id="Node000012" href="$classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307" title="Creates DX12 swapchain." alt="" coords="471,339,612,381"/>
-<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="694,320,613,344,612,339,699,318"/>
-<area shape="rect" id="Node000014" href="$classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919" title="Initializes SDL." alt="" coords="470,405,613,432"/>
-<area shape="poly" id="edge13_Node000006_Node000014" title=" " alt="" coords="697,321,689,329,674,345,666,362,658,379,641,395,615,409,613,404,638,391,653,376,661,359,669,342,686,325,692,323"/>
-<area shape="rect" id="Node000015" href="$classEngine_1_1Window.html#a835b2d5c255624ede4c56fd9dd25231d" title="Creates SDL Window." alt="" coords="471,456,612,483"/>
-<area shape="poly" id="edge14_Node000006_Node000015" title=" " alt="" coords="693,322,689,329,677,343,671,357,666,386,661,416,654,431,641,446,614,462,612,457,638,442,650,428,656,415,661,385,666,355,673,340,685,325,689,325"/>
-<area shape="rect" id="Node000016" href="$namespaceEngine_1_1IO.html#ad9ace3ccea7396cb27f3ef1720e3fde2" title=" " alt="" coords="473,120,610,147"/>
-<area shape="poly" id="edge15_Node000006_Node000016" title=" " alt="" coords="688,279,685,278,673,263,666,247,661,217,656,188,650,174,638,161,611,145,611,140,641,157,654,171,661,186,666,216,671,246,677,260,689,274,694,280"/>
-<area shape="rect" id="Node000017" href="$classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b" title=" " alt="" coords="462,69,621,96"/>
-<area shape="poly" id="edge17_Node000006_Node000017" title=" " alt="" coords="688,278,685,278,670,256,662,234,661,191,660,150,653,130,637,110,622,98,622,93,641,106,657,127,665,149,667,191,668,233,675,254,689,274,693,279"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="676,343,614,353,612,348,681,341"/>
+<area shape="rect" id="Node000014" href="$classEngine_1_1AudioSink.html#a0a2cedc57f3de567b4c95e298c2fb796" title="Creates SDL audio stream." alt="" coords="465,405,618,432"/>
+<area shape="poly" id="edge13_Node000006_Node000014" title=" " alt="" coords="702,349,689,358,665,377,641,396,611,407,609,402,638,391,662,373,686,354,697,351"/>
+<area shape="rect" id="Node000015" href="$classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919" title="Initializes SDL." alt="" coords="470,456,613,483"/>
+<area shape="poly" id="edge14_Node000006_Node000015" title=" " alt="" coords="695,351,689,358,673,379,666,401,659,424,641,446,615,461,613,456,638,442,654,421,661,400,668,377,685,354,690,353"/>
+<area shape="rect" id="Node000016" href="$classEngine_1_1Window.html#a5710ebd88d1cfa29a3b0f47101068fd4" title="Creates SDL Window." alt="" coords="471,507,612,533"/>
+<area shape="poly" id="edge15_Node000006_Node000016" title=" " alt="" coords="693,351,689,358,676,375,670,391,667,426,663,461,656,479,641,497,613,513,612,508,638,493,651,476,658,460,661,426,664,390,672,372,685,354,689,354"/>
+<area shape="rect" id="Node000017" href="$namespaceEngine_1_1IO.html#ad9ace3ccea7396cb27f3ef1720e3fde2" title=" " alt="" coords="473,120,610,147"/>
+<area shape="poly" id="edge16_Node000006_Node000017" title=" " alt="" coords="688,308,685,307,671,288,664,269,661,232,658,195,651,178,638,161,611,145,611,139,641,157,656,175,664,194,667,231,669,268,676,286,689,304,694,309"/>
+<area shape="rect" id="Node000018" href="$classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b" title=" " alt="" coords="462,69,621,96"/>
+<area shape="poly" id="edge18_Node000006_Node000018" title=" " alt="" coords="687,307,685,307,668,282,660,256,659,231,661,206,664,181,662,157,655,133,637,110,622,98,622,93,641,106,659,131,668,156,669,181,667,206,665,231,666,255,673,279,689,304,692,308"/>
 <area shape="rect" id="Node000011" href="$classEngine_1_1Renderer.html#ae81a1d74761dc66f30ef207b17f9e091" title=" " alt="" coords="5,208,153,235"/>
 <area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="183,223,154,224,152,219,187,220"/>
 <area shape="rect" id="Node000013" href="$classEngine_1_1Swapchain.html#aab643ab37e6ab89ec0ecf6063513ceac" title=" " alt="" coords="228,339,369,381"/>
 <area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="453,361,370,363,369,357,458,359"/>
-<area shape="poly" id="edge16_Node000016_Node000010" title=" " alt="" coords="464,153,445,161,382,186,329,210,326,205,380,181,443,156,469,150"/>
-<area shape="rect" id="Node000018" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="274,72,323,99"/>
-<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="444,85,325,88,323,83,449,82"/>
-<area shape="poly" id="edge22_Node000021_Node000009" title=" " alt="" coords="679,505,624,517,623,512,674,506"/>
+<area shape="poly" id="edge17_Node000017_Node000010" title=" " alt="" coords="464,153,445,161,382,186,329,210,326,205,380,181,443,156,469,150"/>
+<area shape="rect" id="Node000019" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="274,72,323,99"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="444,85,325,88,323,83,449,82"/>
+<area shape="poly" id="edge23_Node000022_Node000009" title=" " alt="" coords="702,534,621,559,620,554,697,534"/>
 </map>

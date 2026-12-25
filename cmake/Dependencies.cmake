@@ -2,11 +2,11 @@ find_package(SDL3 CONFIG REQUIRED)
 find_package(spdlog CONFIG REQUIRED)
 find_package(mimalloc CONFIG REQUIRED)
 find_package(glm CONFIG REQUIRED)
-find_package(TBB CONFIG REQUIRED)
+find_package(magic_enum CONFIG REQUIRED)
+
 if(NOT EMSCRIPTEN AND NOT ANDROID AND NOT IOS)
     find_package(slang CONFIG REQUIRED)
 endif()
-find_package(magic_enum CONFIG REQUIRED)
 
 if(ENGINE_RHI STREQUAL "vulkan")
     find_package(Vulkan REQUIRED)

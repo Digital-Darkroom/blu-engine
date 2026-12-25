@@ -1,6 +1,7 @@
 #pragma once
 
 #include <cstdint>
+#include <events/EventListener.hpp>
 #include <string>
 
 struct SDL_Window;
@@ -16,19 +17,28 @@ namespace Engine {
             bool highDpi = true;
         };
 
+        enum class FullscreenMode { WINDOWED, WINDOWED_FULLSCREEN, FULLSCREEN };
+
     private:
-        Config config;
         SDL_Window* window = nullptr;
         uint32_t windowId = 0;
 
     public:
-        explicit Window(const Config& config) : config(config) {}
+        Window() {}
 
         ~Window() { cleanUp(); }
 
-        bool init();
+        bool init(const Config& config);
 
         void cleanUp();
+
+        void setTitle(const std::string& title);
+
+        void setDimensions(uint32_t width, uint32_t height);
+
+        void setFullscreen(FullscreenMode mode);
+
+        void setDisplay(uint32_t displayIndex);
 
         SDL_Window* getWindow() { return window; }
 

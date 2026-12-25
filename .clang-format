@@ -1,56 +1,68 @@
-Language: Cpp
+---
 BasedOnStyle: LLVM
-AccessModifierOffset: -4
-AlignConsecutiveAssignments: false
-AlignConsecutiveDeclarations: false
-AlignOperands: true
-AlignTrailingComments: false
-AlwaysBreakTemplateDeclarations: Yes
-BraceWrapping: 
-  AfterCaseLabel: false
-  AfterClass: false
-  AfterControlStatement: false
-  AfterEnum: false
-  AfterFunction: false
-  AfterNamespace: false
-  AfterStruct: false
-  AfterUnion: false
-  AfterExternBlock: false
-  BeforeCatch: false
-  BeforeElse: false
-  BeforeLambdaBody: false
-  BeforeWhile: false
-  SplitEmptyFunction: true
-  SplitEmptyRecord: true
-  SplitEmptyNamespace: true
-BreakBeforeBraces: Custom
-BreakConstructorInitializers: AfterColon
-BreakConstructorInitializersBeforeComma: false
-ColumnLimit: 120
-ConstructorInitializerAllOnOneLineOrOnePerLine: false
-ContinuationIndentWidth: 8
-IncludeCategories: 
-  - Regex: '^<.*'
+AlignAfterOpenBracket: BlockIndent
+AlignEscapedNewlines: LeftWithLastLine
+AlignOperands: DontAlign
+AllowAllArgumentsOnNextLine: false
+AllowAllParametersOfDeclarationOnNextLine: false
+AllowBreakBeforeNoexceptSpecifier: OnlyWithParen
+AllowShortCaseExpressionOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortLambdasOnASingleLine: None
+BinPackArguments: false
+BinPackParameters: OnePerLine
+BreakAfterAttributes: Always
+BreakBeforeBinaryOperators: NonAssignment
+BreakBeforeTemplateCloser: true
+BreakBinaryOperations: RespectPrecedence
+BreakStringLiterals: false
+BreakTemplateDeclarations: Yes
+EnumTrailingComma: Insert
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: ^".*"
     Priority: 1
-  - Regex: '^".*'
+    SortPriority: 0
+    CaseSensitive: false
+  - Regex: ^<.*\.(h|hpp)>
     Priority: 2
-  - Regex: '.*'
+    SortPriority: 0
+    CaseSensitive: false
+  - Regex: ^<[^.]+>
     Priority: 3
-IncludeIsMainRegex: '([-_](test|unittest))?$'
+    SortPriority: 0
+    CaseSensitive: false
 IndentCaseLabels: true
+IndentExternBlock: Indent
+IndentGotoLabels: false
+IndentPPDirectives: AfterHash
 IndentWidth: 4
+InsertBraces: true
 InsertNewlineAtEOF: true
-MacroBlockBegin: ''
-MacroBlockEnd: ''
-MaxEmptyLinesToKeep: 2
+IntegerLiteralSeparator:
+  Binary: 4
+  BinaryMinDigits: 4
+  Decimal: 3
+  DecimalMinDigits: 4
+  Hex: 4
+  HexMinDigits: 5
+JavaScriptQuotes: Double
+KeepEmptyLines:
+  AtStartOfBlock: false
+  AtStartOfFile: false
 NamespaceIndentation: All
+PackConstructorInitializers: Never
 PointerAlignment: Left
+QualifierAlignment: Custom
+RemoveSemicolon: true
 SpaceAfterCStyleCast: true
-SpaceAfterTemplateKeyword: false
-SpaceBeforeRangeBasedForLoopColon: false
-SpaceInEmptyParentheses: false
-SpacesInAngles: false
-SpacesInConditionalStatement: false
-SpacesInCStyleCastParentheses: false
-SpacesInParentheses: false
-TabWidth: 4
+QualifierOrder:
+  - friend
+  - static
+  - inline
+  - constexpr
+  - const
+  - volatile
+  - type
+  - restrict

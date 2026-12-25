@@ -2,16 +2,20 @@
 
 `[ ] for not complete, [x] for complete, and [-] for in progress` 
 
+## Project
+
+- [x] Compile and link flags
+- [x] Compile and link flags for GCC 
+- [ ] Compile and link flags for Clang
+- [ ] Compile and link flags for MSVC
+
 ## Core subsystem
 
 - [x] Logger
 - [x] Event system
 - [ ] Entity component system
 - [x] Console variables
-- [x] Compile and link flags
-- [x] Compile and link flags for GCC 
-- [ ] Compile and link flags for Clang
-- [ ] Compile and link flags for MSVC
+- [ ] A way to propely couple console variables and engine
 
 ## Render subsystem
 
@@ -39,8 +43,8 @@
 | Descriptors | [x] | [ ] | [ ] | [ ] | [ ] |
 | Uniforms | [x] | [ ] | [ ] | [ ] | [ ] |
 | Push constants | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Images | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Image views | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Images | [x] | [-] | [ ] | [ ] | [ ] |
+| Image views | [-] | [ ] | [ ] | [ ] | [ ] |
 | Image samplers | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Depth buffer | [ ] | [ ] | [ ] | [ ] | [ ] |
 

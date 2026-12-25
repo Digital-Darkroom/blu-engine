@@ -20,6 +20,7 @@ var namespaceEngine =
     [ "WindowResizeEvent", "structEngine_1_1WindowResizeEvent.html", "structEngine_1_1WindowResizeEvent" ],
     [ "FramePacer", "classEngine_1_1FramePacer.html", "classEngine_1_1FramePacer" ],
     [ "StepTimer", "classEngine_1_1StepTimer.html", "classEngine_1_1StepTimer" ],
+    [ "AudioSink", "classEngine_1_1AudioSink.html", "classEngine_1_1AudioSink" ],
     [ "Platform", "classEngine_1_1Platform.html", "classEngine_1_1Platform" ],
     [ "Window", "classEngine_1_1Window.html", "classEngine_1_1Window" ],
     [ "Renderer", "classEngine_1_1Renderer.html", "classEngine_1_1Renderer" ],
@@ -33,6 +34,7 @@ var namespaceEngine =
     [ "Swapchain", "classEngine_1_1Swapchain.html", "classEngine_1_1Swapchain" ],
     [ "Instance", "classEngine_1_1Instance.html", "classEngine_1_1Instance" ],
     [ "Buffer", "classEngine_1_1Buffer.html", "classEngine_1_1Buffer" ],
+    [ "Image", "classEngine_1_1Image.html", "classEngine_1_1Image" ],
     [ "Pipeline", "classEngine_1_1Pipeline.html", "classEngine_1_1Pipeline" ],
     [ "PipelineLayout", "classEngine_1_1PipelineLayout.html", "classEngine_1_1PipelineLayout" ],
     [ "Shader", "classEngine_1_1Shader.html", "classEngine_1_1Shader" ],
@@ -55,6 +57,10 @@ var namespaceEngine =
     ] ],
     [ "fromVkFormat", "namespaceEngine.html#a412b200f7a06be8f3862ced7aa918dfa", null ],
     [ "operator&", "namespaceEngine.html#a0faf4011b340ba10ddebfe8f96ad5b5d", null ],
+    [ "operator&", "namespaceEngine.html#a984bdd0ce0837ce0fff389040b917929", null ],
+    [ "operator&", "namespaceEngine.html#a374fa46606ad386f6065dff54bb7470b", null ],
     [ "operator|", "namespaceEngine.html#a7bf598350ddfac19f6f0fb51830bad2c", null ],
+    [ "operator|", "namespaceEngine.html#a837fe5962d2843ff04e06c483ae9e3e9", null ],
+    [ "operator|", "namespaceEngine.html#aba86835c7b59f8bcf5acebcf92377bc9", null ],
     [ "toVkFormat", "namespaceEngine.html#a7ed7f462c4a4899334b2aacfa1b72fb1", null ]
 ];

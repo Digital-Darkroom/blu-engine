@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['cleanup_0',['cleanUp',['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()'],['../classEngine_1_1Renderer.html#afb66c5dfbd75173e4c6bc9742c7c52a8',1,'Engine::Renderer::cleanUp()'],['../classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5',1,'Engine::Swapchain::cleanUp()']]],
+  ['cleanup_0',['cleanUp',['../classEngine_1_1AudioSink.html#afdea7f158bf2b85f1ec023dcd3e9cd9a',1,'Engine::AudioSink::cleanUp()'],['../classEngine_1_1Platform.html#a65d343a35cf87d6c7b371d8bd3954069',1,'Engine::Platform::cleanUp()'],['../classEngine_1_1Window.html#a2bc4018d11c6ba0fd6a0311881758290',1,'Engine::Window::cleanUp()'],['../classEngine_1_1Renderer.html#afb66c5dfbd75173e4c6bc9742c7c52a8',1,'Engine::Renderer::cleanUp()'],['../classEngine_1_1Swapchain.html#a73916a9fc043a35fbe43e645fb11f4f5',1,'Engine::Swapchain::cleanUp()']]],
   ['clipboardgettext_1',['clipboardGetText',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#aa7b05667b8a1e9e2dad2e1b8ee92ff84',1,'org::libsdl::app::SDLActivity']]],
   ['clipboardhastext_2',['clipboardHasText',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#ae0ed30242d903f293d4de86a4a8ddcea',1,'org::libsdl::app::SDLActivity']]],
   ['clipboardsettext_3',['clipboardSetText',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a86bdb0a0511998a7022f217fe0318005',1,'org::libsdl::app::SDLActivity']]],
@@ -16,11 +16,12 @@ var searchData=
   ['createdevice_13',['createDevice',['../classEngine_1_1Device.html#af2a38f4b4de9c4317898d544831d5043',1,'Engine::Device']]],
   ['createfence_14',['createFence',['../classEngine_1_1Fence.html#a488e5d4f3e5fa96125818a691460dc86',1,'Engine::Fence']]],
   ['creategraphicspipeline_15',['createGraphicsPipeline',['../classEngine_1_1Pipeline.html#a5add6e6f94b284d13cc280d80ea0d3e1',1,'Engine::Pipeline']]],
-  ['createinstance_16',['createInstance',['../classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87',1,'Engine::Instance']]],
-  ['createpipelinelayout_17',['createPipelineLayout',['../classEngine_1_1PipelineLayout.html#a781bfb42475faf017c6c78a5ecc38ad9',1,'Engine::PipelineLayout']]],
-  ['createsdlsurface_18',['createSDLSurface',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a35c8be590014d26c26b31d2e46ffb024',1,'org::libsdl::app::SDLActivity']]],
-  ['createshader_19',['createShader',['../classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5',1,'Engine::Shader']]],
-  ['createswapchain_20',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]],
-  ['critical_21',['critical',['../namespaceEngine_1_1Logger.html#a2b179f198ec38c7c55e6e283b8e8ea93',1,'Engine::Logger']]],
-  ['cvar_22',['CVar',['../classEngine_1_1CVar.html#aba2082981cd2b36f2a5820868804b264',1,'Engine::CVar']]]
+  ['createimage_16',['createImage',['../classEngine_1_1Image.html#a5ad16b698f97aa013507133428de3bb0',1,'Engine::Image']]],
+  ['createinstance_17',['createInstance',['../classEngine_1_1Instance.html#a11169bee19a62094f1d99fd0635ebc87',1,'Engine::Instance']]],
+  ['createpipelinelayout_18',['createPipelineLayout',['../classEngine_1_1PipelineLayout.html#a781bfb42475faf017c6c78a5ecc38ad9',1,'Engine::PipelineLayout']]],
+  ['createsdlsurface_19',['createSDLSurface',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a35c8be590014d26c26b31d2e46ffb024',1,'org::libsdl::app::SDLActivity']]],
+  ['createshader_20',['createShader',['../classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5',1,'Engine::Shader']]],
+  ['createswapchain_21',['createSwapchain',['../classEngine_1_1Swapchain.html#a07e9f4eb761983a8d2c9e41c6fe38307',1,'Engine::Swapchain']]],
+  ['critical_22',['critical',['../namespaceEngine_1_1Logger.html#a2b179f198ec38c7c55e6e283b8e8ea93',1,'Engine::Logger']]],
+  ['cvar_23',['CVar',['../classEngine_1_1CVar.html#aba2082981cd2b36f2a5820868804b264',1,'Engine::CVar']]]
 ];

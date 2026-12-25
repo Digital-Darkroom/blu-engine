@@ -11,6 +11,7 @@ var searchData=
   ['requestpermission_8',['requestPermission',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a075d6b4b8a202d4deadadc16091e3451',1,'org::libsdl::app::SDLActivity']]],
   ['requestquit_9',['requestQuit',['../classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b',1,'Engine::Application']]],
   ['reset_10',['reset',['../classEngine_1_1FramePacer.html#a1cae47b69848d521e38728b036ffe41a',1,'Engine::FramePacer::reset()'],['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer::reset()']]],
-  ['resumenativethread_11',['resumeNativeThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a092495984b11f7c2be808e6e64666ab1',1,'org::libsdl::app::SDLActivity']]],
-  ['run_12',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application::run()'],['../classorg_1_1libsdl_1_1app_1_1HIDDeviceUSB_1_1InputThread.html#ac24b825dc3548aeee55e796ea550cf7e',1,'org.libsdl.app.HIDDeviceUSB.InputThread.run()']]]
+  ['resume_11',['resume',['../classEngine_1_1AudioSink.html#a579cd89bcd566a4508920299d492aed2',1,'Engine::AudioSink']]],
+  ['resumenativethread_12',['resumeNativeThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a092495984b11f7c2be808e6e64666ab1',1,'org::libsdl::app::SDLActivity']]],
+  ['run_13',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application::run()'],['../classorg_1_1libsdl_1_1app_1_1HIDDeviceUSB_1_1InputThread.html#ac24b825dc3548aeee55e796ea550cf7e',1,'org.libsdl.app.HIDDeviceUSB.InputThread.run()']]]
 ];

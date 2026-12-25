@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "dependencies": [
         "glm",
-        "tbb",
+        "enkits",
         "spdlog",
         "mimalloc",
         {
@@ -18,8 +18,13 @@
             "name": "sdl3",
             "features": [
                 "wayland",
+                "wayland-libdecor",
+                "pulseaudio",
+                "pipewire",
                 "alsa",
-                "dbus"
+                "jack",
+                "dbus",
+                "udev"
             ],
             "platform": "linux"
         },
@@ -39,6 +44,7 @@
                 "freetype"
             ]
         },
+        "fribidi",
         "ktx",
         "assimp",
         "meshoptimizer",
@@ -48,7 +54,8 @@
         "joltphysics",
         "sol2",
         "openxr-loader",
-        "magic-enum"
+        "magic-enum",
+        "yoga"
     ],
     "features": {
         "vulkan": {
@@ -90,10 +97,6 @@
                 },
                 {
                     "name": "d3d12-memory-allocator",
-                    "platform": "windows"
-                },
-                {
-                    "name": "dstorage",
                     "platform": "windows"
                 }
             ]

@@ -1,0 +1,7 @@
+<map id="Engine::Window::init" name="Engine::Window::init">
+<area shape="rect" id="Node000001" title="Creates SDL Window." alt="" coords="5,5,147,32"/>
+<area shape="rect" id="Node000002" href="$namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9" title=" " alt="" coords="195,5,337,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,16,182,19,176,19,147,21"/>
+<area shape="rect" id="Node000003" href="$namespaceEngine_1_1Logger.html#a48a4181d899e1c31cf4e7d6db39dd435" title="Logs text." alt="" coords="385,5,529,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="337,16,372,19,367,19,337,21"/>
+</map>

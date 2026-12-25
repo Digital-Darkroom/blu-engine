@@ -28,16 +28,16 @@ namespace Engine {
                                                        void* userData) {
             switch (severity) {
                 case vk::DebugUtilsMessageSeverityFlagBitsEXT::eVerbose:
-                    Logger::debug("Validation layer: type {}, msg: {}", vk::to_string(type), callbackData->pMessage);
+                    Logger::debug("Validation layer: type: {}, msg: {}", vk::to_string(type), callbackData->pMessage);
                     break;
                 case vk::DebugUtilsMessageSeverityFlagBitsEXT::eInfo:
-                    Logger::info("Validation layer: type {}, msg: {}", vk::to_string(type), callbackData->pMessage);
+                    Logger::info("Validation layer: type: {}, msg: {}", vk::to_string(type), callbackData->pMessage);
                     break;
                 case vk::DebugUtilsMessageSeverityFlagBitsEXT::eWarning:
-                    Logger::warn("Validation layer: type {}, msg: {}", vk::to_string(type), callbackData->pMessage);
+                    Logger::warn("Validation layer: type: {}, msg: {}", vk::to_string(type), callbackData->pMessage);
                     break;
                 case vk::DebugUtilsMessageSeverityFlagBitsEXT::eError:
-                    Logger::error("Validation layer: type {}, msg: {}", vk::to_string(type), callbackData->pMessage);
+                    Logger::error("Validation layer: type: {}, msg: {}", vk::to_string(type), callbackData->pMessage);
                     break;
             }
 

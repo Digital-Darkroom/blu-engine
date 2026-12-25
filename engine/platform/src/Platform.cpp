@@ -19,7 +19,7 @@ namespace Engine {
      * @return False on failure
      */
     bool Platform::init() {
-        if (!SDL_Init(SDL_INIT_VIDEO)) {
+        if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO)) {
             Logger::error("Error initializing platform: {}", SDL_GetError());
             return false;
         }

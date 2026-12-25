@@ -9,5 +9,5 @@ var searchData=
   ['uniform_5fbuffer_6',['UNIFORM_BUFFER',['../classEngine_1_1DescriptorSetLayout.html#ad34c643e83c01b357e49269295abceb8a8d0be820da8f4fe5aa49e0ef3065ca29',1,'Engine::DescriptorSetLayout']]],
   ['unmap_7',['unmap',['../classEngine_1_1Buffer.html#a9cc0c36fceeb409d9fdb71f87a3ddc69',1,'Engine::Buffer']]],
   ['update_8',['update',['../classEngine_1_1Application.html#a7f3058ad205602e142cc52e9eeec6f2f',1,'Engine::Application']]],
-  ['usage_9',['usage',['../structEngine_1_1Buffer_1_1BufferInfo.html#a20e46e0fdf4893c20b1e48e7bbb20c10',1,'Engine::Buffer::BufferInfo::usage'],['../structEngine_1_1Buffer_1_1Impl.html#adba32bb7b5317c45c6002aa8f6a88b33',1,'Engine::Buffer::Impl::usage']]]
+  ['usage_9',['usage',['../structEngine_1_1Buffer_1_1BufferInfo.html#a20e46e0fdf4893c20b1e48e7bbb20c10',1,'Engine::Buffer::BufferInfo::usage'],['../structEngine_1_1Image_1_1ImageInfo.html#a1de1525e155386778774740c0dac7655',1,'Engine::Image::ImageInfo::usage'],['../structEngine_1_1Buffer_1_1Impl.html#adba32bb7b5317c45c6002aa8f6a88b33',1,'Engine::Buffer::Impl::usage']]]
 ];

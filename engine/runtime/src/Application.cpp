@@ -1,6 +1,7 @@
 #include <Application.hpp>
 #include <Platform.hpp>
 #include <Renderer.hpp>
+#include <audio/AudioSink.hpp>
 #include <console/CVarRegistry.hpp>
 #include <events/EventBus.hpp>
 #include <events/impl/platform/WindowCloseEvent.hpp>
@@ -9,24 +10,25 @@
 #include <time/FramePacer.hpp>
 #include <time/StepTimer.hpp>
 #include <window/Window.hpp>
+
+#include <memory>
 #ifdef _WIN32
-#include <mimalloc-new-delete.h>
-#include <mimalloc-override.h>
+#    include <mimalloc-new-delete.h>
+#    include <mimalloc-override.h>
 #endif
 
 namespace Engine {
     struct Application::Impl {
-        explicit Impl(const Application::Config& config) :
-            window({
-                    .title = config.title,
-            }) {}
-
         Platform platform;
         Window window;
         Renderer renderer;
+        AudioSink sink;
     };
 
-    Application::Application(Config config) : impl(std::make_unique<Impl>(config)), config(config) {}
+    Application::Application(Config config)
+        : impl(std::make_unique<Impl>()),
+          config(config) {
+    }
 
     Application::~Application() = default;
 
@@ -51,19 +53,27 @@ namespace Engine {
             return 1;
         }
 
-        if (!impl->window.init()) {
+        if (!impl->window.init({config.title})) {
             Logger::error("Failed to initialize window");
             Logger::shutdown();
             return 1;
         }
 
-        if (!impl->renderer.init(impl->window, {.applicationName = config.title.c_str(),
-                                                .applicationVersionMajor = config.versionMajor,
-                                                .applicationVersionMinor = config.versionMinor,
-                                                .applicationVersionPatch = config.versionPatch})) {
+        if (!impl->renderer.init(
+                impl->window,
+                {.applicationName = config.title.c_str(),
+                 .applicationVersionMajor = config.versionMajor,
+                 .applicationVersionMinor = config.versionMinor,
+                 .applicationVersionPatch = config.versionPatch}
+            )) {
             Logger::error("Failed to initialize renderer");
             Logger::shutdown();
             return 1;
+        }
+
+        if (!impl->sink.init({.sampleRate = 48'000, .channels = 2})) {
+            Logger::error("Failed to initialize audio sink");
+            Logger::shutdown();
         }
 
         if (!init()) {
@@ -72,7 +82,9 @@ namespace Engine {
             return 1;
         }
 
-        auto maxFps = CVarRegistry::getInstance().getCVarByName<uint32_t>("max_fps")->getValue();
+        auto maxFps = CVarRegistry::getInstance()
+                          .getCVarByName<uint32_t>("max_fps")
+                          ->getValue();
 
         running = true;
         StepTimer timer(config.tickRate);
@@ -103,5 +115,7 @@ namespace Engine {
         return 0;
     }
 
-    void Application::onEvent(const WindowCloseEvent& windowCloseEvent) { requestQuit(); }
+    void Application::onEvent(const WindowCloseEvent& windowCloseEvent) {
+        requestQuit();
+    }
 } // namespace Engine

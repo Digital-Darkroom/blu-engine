@@ -52,7 +52,7 @@ var NAVTREE =
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", "functions_func" ],
-        [ "Variables", "functions_vars.html", null ],
+        [ "Variables", "functions_vars.html", "functions_vars" ],
         [ "Enumerations", "functions_enum.html", null ],
         [ "Related Symbols", "functions_rela.html", null ]
       ] ]
@@ -71,13 +71,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "Application_8cpp.html",
-"classEngine_1_1Buffer.html#a748bdf514b6122e75119d87daf9cecdaab50339a10e1de285ac99d4c3990b8693",
-"classEngine_1_1Instance.html#a0f947f9527af191e65480fb4be481219",
-"classorg_1_1libsdl_1_1app_1_1HIDDeviceManager.html#a0e3d294a1b0519d2fc3ac034198de42d",
-"classorg_1_1libsdl_1_1app_1_1SDLActivity.html#acc4f861961788275f557b73efe73314f",
-"functions_func.html",
-"structEngine_1_1Device_1_1Impl.html#a88692869943a82f5ed87bcdeef789232",
-"structEngine_1_1Window_1_1Config.html#a1434b44d24b940e0aec6e224fd5a1d41"
+"classEngine_1_1Buffer.html#a0b964cc6d0aeea8ef9c9430b9299b969",
+"classEngine_1_1Fence.html#a98d7858d9b8a382df55d0051cc0e53cd",
+"classEngine_1_1Shader.html#aa5a02727133e41e6d868b0af9f5640f5",
+"classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a86bdb0a0511998a7022f217fe0318005",
+"dir_03823cc201884078cbbe3f70a73c1344.html",
+"namespaceEngine_1_1Logger.html#afba9199f0c1a857bea56398d87f44dc5a902b0d55fddef6f8d651fe1035b7d4bd",
+"structEngine_1_1MouseButtonEvent.html#a9b6e6648fa0a0a1182b220e9ca562f4f"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

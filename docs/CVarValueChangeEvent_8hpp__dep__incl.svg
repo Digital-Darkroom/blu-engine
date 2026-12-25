@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 590;
+var viewWidth = 609;
 var viewHeight = 256;
 var sectionId = 'dynsection-1';
 </script>
@@ -59,10 +59,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="433.62,-248 277.38,-248 277.38,-204 433.62,-204 433.62,-248"/>
-<text xml:space="preserve" text-anchor="start" x="285.38" y="-234.5" font-family="Helvetica,sans-Serif" font-size="10.00">core/include/events</text>
-<text xml:space="preserve" text-anchor="start" x="285.38" y="-222.5" font-family="Helvetica,sans-Serif" font-size="10.00">/impl/console/CVarValueChange</text>
-<text xml:space="preserve" text-anchor="middle" x="355.5" y="-210.5" font-family="Helvetica,sans-Serif" font-size="10.00">Event.hpp</text>
+<polygon fill="#999999" stroke="#666666" points="507.62,-248 351.38,-248 351.38,-204 507.62,-204 507.62,-248"/>
+<text xml:space="preserve" text-anchor="start" x="359.38" y="-234.5" font-family="Helvetica,sans-Serif" font-size="10.00">core/include/events</text>
+<text xml:space="preserve" text-anchor="start" x="359.38" y="-222.5" font-family="Helvetica,sans-Serif" font-size="10.00">/impl/console/CVarValueChange</text>
+<text xml:space="preserve" text-anchor="middle" x="429.5" y="-210.5" font-family="Helvetica,sans-Serif" font-size="10.00">Event.hpp</text>
 </a>
 </g>
 </g>
@@ -80,8 +80,8 @@ var sectionId = 'dynsection-1';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M330.61,-195.13C322.86,-185.83 314.64,-175.97 308.11,-168.13"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="327.76,-197.18 336.85,-202.62 333.14,-192.7 327.76,-197.18"/>
+<path fill="none" stroke="#63b8ff" d="M379.55,-198.16C360.93,-188.16 340.43,-177.14 324.34,-168.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="377.86,-201.23 388.33,-202.88 381.17,-195.06 377.86,-201.23"/>
 </a>
 </g>
 </g>
@@ -99,8 +99,27 @@ var sectionId = 'dynsection-1';
 <g id="edge9_Node000001_Node000008" class="edge">
 <title>Node1&#45;&gt;Node8</title>
 <g id="a_edge9_Node000001_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.32,-195.99C395.13,-186.44 405.64,-176.21 413.95,-168.13"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="383.11,-193.25 378.39,-202.73 388,-198.27 383.11,-193.25"/>
+<path fill="none" stroke="#63b8ff" d="M429.5,-192.53C429.5,-184.02 429.5,-175.24 429.5,-168.13"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="426,-192.27 429.5,-202.27 433,-192.27 426,-192.27"/>
+</a>
+</g>
+</g>
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="Window_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="601.38,-168 497.62,-168 497.62,-136 601.38,-136 601.38,-168"/>
+<text xml:space="preserve" text-anchor="start" x="505.62" y="-154.5" font-family="Helvetica,sans-Serif" font-size="10.00">platform/src/window</text>
+<text xml:space="preserve" text-anchor="middle" x="549.5" y="-142.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Window.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node10 -->
+<g id="edge11_Node000001_Node000010" class="edge">
+<title>Node1&#45;&gt;Node10</title>
+<g id="a_edge11_Node000001_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M474.7,-197.88C491.24,-187.95 509.4,-177.06 523.67,-168.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="473.25,-194.67 466.48,-202.81 476.85,-200.67 473.25,-194.67"/>
 </a>
 </g>
 </g>

@@ -1,11 +1,13 @@
 <map id="Engine::Application::Impl" name="Engine::Application::Impl">
-<area shape="rect" id="Node000001" title=" " alt="" coords="139,196,272,239"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="195,196,328,239"/>
 <area shape="rect" id="Node000002" href="$classEngine_1_1Platform.html" title=" " alt="" coords="5,97,124,124"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,131,147,170,180,195,175,196,144,174,93,136"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,130,167,170,217,195,212,196,164,174,96,135"/>
 <area shape="rect" id="Node000003" href="$classEngine_1_1Window.html" title=" " alt="" coords="148,97,264,124"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,137,208,197,203,194,204,141"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,136,240,171,253,196,248,195,235,173,218,140"/>
 <area shape="rect" id="Node000004" href="$classEngine_1_1Renderer.html" title=" " alt="" coords="289,97,411,124"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,133,236,198,233,193,318,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="332,135,281,198,278,193,327,137"/>
 <area shape="rect" id="Node000005" href="$classEngine_1_1EventListener.html" title=" " alt="" coords="266,5,434,48"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="351,61,352,98,348,96,348,66"/>
+<area shape="rect" id="Node000006" href="$classEngine_1_1AudioSink.html" title=" " alt="" coords="435,97,563,124"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="465,131,380,174,321,198,319,193,378,170,460,132"/>
 </map>

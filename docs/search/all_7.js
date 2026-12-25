@@ -8,7 +8,7 @@ var searchData=
   ['handleresume_5',['handleResume',['../classorg_1_1libsdl_1_1app_1_1SDLSurface.html#a04433b10ed9c98750448a2c2c4e03876',1,'org::libsdl::app::SDLSurface']]],
   ['hardware_20interface_6',['RHI (render hardware interface)',['../dir_46bae50ec1f8241f22f1d852f0961d6b.html#autotoc_md7',1,'']]],
   ['hasswapchaincolorspace_7',['hasSwapchainColorSpace',['../structEngine_1_1Instance_1_1Impl.html#a5307cab1fa709dd0da82b46778b99c63',1,'Engine::Instance::Impl']]],
-  ['height_8',['height',['../structEngine_1_1WindowResizeEvent.html#a356eaec58505b770b7c2c88da5964d61',1,'Engine::WindowResizeEvent::height'],['../structEngine_1_1Window_1_1Config.html#a1434b44d24b940e0aec6e224fd5a1d41',1,'Engine::Window::Config::height']]],
+  ['height_8',['height',['../structEngine_1_1WindowResizeEvent.html#a356eaec58505b770b7c2c88da5964d61',1,'Engine::WindowResizeEvent::height'],['../structEngine_1_1Window_1_1Config.html#a1434b44d24b940e0aec6e224fd5a1d41',1,'Engine::Window::Config::height'],['../structEngine_1_1Image_1_1ImageInfo.html#a54460cea12c5f40f08f8ebee157b1855',1,'Engine::Image::ImageInfo::height']]],
   ['hiddevice_9',['HIDDevice',['../interfaceorg_1_1libsdl_1_1app_1_1HIDDevice.html',1,'org::libsdl::app']]],
   ['hiddevice_2ejava_10',['HIDDevice.java',['../HIDDevice_8java.html',1,'']]],
   ['hiddeviceblesteamcontroller_2ejava_11',['HIDDeviceBLESteamController.java',['../HIDDeviceBLESteamController_8java.html',1,'']]],

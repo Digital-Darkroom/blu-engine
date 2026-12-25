@@ -24,9 +24,10 @@ var searchData=
   ['requestquit_21',['requestQuit',['../classEngine_1_1Application.html#a5e32d734f4add8c91c30080d06ce332b',1,'Engine::Application']]],
   ['reset_22',['reset',['../classEngine_1_1FramePacer.html#a1cae47b69848d521e38728b036ffe41a',1,'Engine::FramePacer::reset()'],['../classEngine_1_1StepTimer.html#a2234919e80571a174fad61e4f218eec7',1,'Engine::StepTimer::reset()']]],
   ['resizable_23',['resizable',['../structEngine_1_1Window_1_1Config.html#a881afe291eccd7200292dcf219c04276',1,'Engine::Window::Config']]],
-  ['resumed_24',['RESUMED',['../enumorg_1_1libsdl_1_1app_1_1SDLActivity_1_1NativeState.html#a2072e249e179dbfad35452528038b313',1,'org::libsdl::app::SDLActivity::NativeState']]],
-  ['resumenativethread_25',['resumeNativeThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a092495984b11f7c2be808e6e64666ab1',1,'org::libsdl::app::SDLActivity']]],
-  ['rhi_20render_20hardware_20interface_26',['RHI (render hardware interface)',['../dir_46bae50ec1f8241f22f1d852f0961d6b.html#autotoc_md7',1,'']]],
-  ['run_27',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application::run()'],['../classorg_1_1libsdl_1_1app_1_1HIDDeviceUSB_1_1InputThread.html#ac24b825dc3548aeee55e796ea550cf7e',1,'org.libsdl.app.HIDDeviceUSB.InputThread.run()']]],
-  ['runtime_28',['Runtime',['../dir_ccefa4bb736f38ca0efc8c5e8641d48d.html#autotoc_md8',1,'']]]
+  ['resume_24',['resume',['../classEngine_1_1AudioSink.html#a579cd89bcd566a4508920299d492aed2',1,'Engine::AudioSink']]],
+  ['resumed_25',['RESUMED',['../enumorg_1_1libsdl_1_1app_1_1SDLActivity_1_1NativeState.html#a2072e249e179dbfad35452528038b313',1,'org::libsdl::app::SDLActivity::NativeState']]],
+  ['resumenativethread_26',['resumeNativeThread',['../classorg_1_1libsdl_1_1app_1_1SDLActivity.html#a092495984b11f7c2be808e6e64666ab1',1,'org::libsdl::app::SDLActivity']]],
+  ['rhi_20render_20hardware_20interface_27',['RHI (render hardware interface)',['../dir_46bae50ec1f8241f22f1d852f0961d6b.html#autotoc_md7',1,'']]],
+  ['run_28',['run',['../classEngine_1_1Application.html#ae1189acb1389c1e13f268c6c3db5277b',1,'Engine::Application::run()'],['../classorg_1_1libsdl_1_1app_1_1HIDDeviceUSB_1_1InputThread.html#ac24b825dc3548aeee55e796ea550cf7e',1,'org.libsdl.app.HIDDeviceUSB.InputThread.run()']]],
+  ['runtime_29',['Runtime',['../dir_ccefa4bb736f38ca0efc8c5e8641d48d.html#autotoc_md8',1,'']]]
 ];

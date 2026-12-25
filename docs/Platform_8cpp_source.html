@@ -109,7 +109,7 @@ $(function(){initNavTree('Platform_8cpp_source.html','',''); });
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceEngine.html">Engine</a> {</div>
 <div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919">   21</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classEngine_1_1Platform.html#a8e602b569b0d10f13efee65b2173f919">Platform::init</a>() {</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordflow">if</span> (!SDL_Init(SDL_INIT_VIDEO)) {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordflow">if</span> (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO)) {</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>            <a class="code hl_function" href="namespaceEngine_1_1Logger.html#aad80461340cd27664f1515dd64fddeb9">Logger::error</a>(<span class="stringliteral">&quot;Error initializing platform: {}&quot;</span>, SDL_GetError());</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        }</div>
